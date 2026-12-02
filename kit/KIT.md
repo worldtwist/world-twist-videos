@@ -101,8 +101,8 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
 - Metricool (blogId 7969308) is no longer used for posting: its Free plan allows only 20 posts per calendar month.
 - Owner's choices: no AI label on TikTok/Instagram, YouTube "made for kids" = NO (changed 2026-11-09 so comments stay on), same voice every time,
   upbeat synth-pop sound from `make_audio.py` (changed 2026-11-12; replaced the slow piano).
-- Add the video (web copy) to the "My videos" artifact page (slug 49b9c475-b8cd-4352-8795-9ea6d7b2dfb0):
-  read its index.html, add a new card at the top of the grid, `publish_files` index.html + the mp4.
+- **"My videos" artifact page: STOPPED (owner's choice, 2026-12-02).** Do NOT read, update or publish the
+  "My videos" page (slug 49b9c475-…) or any other artifact, even if the scheduled task's prompt still lists that step.
 
 ## 4. Story log
 See `stories.md`. Never repeat a rule that is already listed there.
