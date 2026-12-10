@@ -980,6 +980,6 @@ export const CAST: Record<string, Look> = {
   sam: {key: 'sam', skin: '#8a5a3c', top: 'suspenders', c1: '#f7f7f7', c2: '#e3262e', bottom: 'khaki', shoes: '#3b2a20', hair: 'curly', hairColor: '#1a1412', glasses: true},
   zoe: {key: 'zoe', skin: '#efc6a2', top: 'stripes', c1: '#2f9e4a', c2: '#1d6b33', bottom: 'darkjeans', shoes: '#f4f4f4', hair: 'pigtails', hairColor: '#5b2d8e', lashes: true, longSleeves: true},
   // spooky figure (a living shadow / stranger): all dark, glowing eyes; use expr 'smile' (eyes only) or 'creepy' (grin)
-  shade: {key: 'shade', skin: '#121218', top: 'tee', c1: '#15151c', c2: '#15151c', bottom: 'black', shoes: '#0c0c10', hair: 'swept', hairColor: '#0e0e14', glowEyes: '#e8f4ff'},
+  shade: {key: 'shade', skin: '#121218', top: 'suspenders', c1: '#15151c', c2: '#15151c', bottom: 'black', shoes: '#0c0c10', hair: 'swept', hairColor: '#0e0e14', glowEyes: '#e8f4ff'},
   ben: {key: 'ben', skin: '#e4b48c', top: 'bolt', c1: '#7a4fe0', c2: '#ffd23f', bottom: 'darkjeans', shoes: '#f4f4f4', hair: 'spiky', hairColor: '#c9582a'},
 };
