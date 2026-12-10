@@ -1,0 +1,15 @@
+[
+ {"id":"hook",    "text":"In this world... when you stay mad at someone, a wall grows between you."},
+ {"id":"friends", "text":"Mia and Zoe were best friends. They did everything together."},
+ {"id":"fight",   "text":"Until one day, they had a silly fight about who won a race."},
+ {"id":"wall1",   "text":"Nobody said sorry. And a little wall popped up between them."},
+ {"id":"taller",  "text":"The longer they stayed mad, the taller the wall grew."},
+ {"id":"lunch",   "text":"By lunch, they couldn't even see each other. They both ate alone."},
+ {"id":"leo",     "text":"Leo asked Mia, \"Do you even remember who won?\""},
+ {"id":"missed",  "text":"She didn't. She just missed her best friend."},
+ {"id":"knock",   "text":"So she knocked on the wall and said, \"Zoe, I'm sorry.\""},
+ {"id":"too",     "text":"Then a little voice on the other side said, \"I'm sorry too!\""},
+ {"id":"crumble", "text":"The whole wall came tumbling down."},
+ {"id":"hug",     "text":"They hugged and laughed, and nobody could remember who won."},
+ {"id":"end",     "text":"In this world, walls are easy to build. But one sorry can knock them down."}
+]

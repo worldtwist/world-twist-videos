@@ -1,0 +1,1818 @@
+{
+ "title": "In this world... when you stay mad at someone, a wall grows between you.",
+ "fps": 30,
+ "frames": 1622,
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "frames": 163,
+   "start": 0.0,
+   "dur": 5.433,
+   "wordsLocal": [
+    {
+     "w": "In",
+     "s": 0.16
+    },
+    {
+     "w": "this",
+     "s": 0.31
+    },
+    {
+     "w": "world",
+     "s": 0.69
+    },
+    {
+     "w": "when",
+     "s": 1.86
+    },
+    {
+     "w": "you",
+     "s": 2.04
+    },
+    {
+     "w": "stay",
+     "s": 2.22
+    },
+    {
+     "w": "mad",
+     "s": 2.45
+    },
+    {
+     "w": "at",
+     "s": 2.65
+    },
+    {
+     "w": "someone",
+     "s": 2.79
+    },
+    {
+     "w": "a",
+     "s": 3.44
+    },
+    {
+     "w": "wall",
+     "s": 3.52
+    },
+    {
+     "w": "grows",
+     "s": 3.85
+    },
+    {
+     "w": "between",
+     "s": 4.24
+    },
+    {
+     "w": "you",
+     "s": 4.54
+    }
+   ]
+  },
+  {
+   "id": "friends",
+   "from": 163,
+   "frames": 126,
+   "start": 5.433,
+   "dur": 4.2,
+   "wordsLocal": [
+    {
+     "w": "Mia",
+     "s": 0.18
+    },
+    {
+     "w": "and",
+     "s": 0.36
+    },
+    {
+     "w": "Zoe",
+     "s": 0.6
+    },
+    {
+     "w": "were",
+     "s": 0.84
+    },
+    {
+     "w": "best",
+     "s": 1.16
+    },
+    {
+     "w": "friends",
+     "s": 1.5
+    },
+    {
+     "w": "They",
+     "s": 2.28
+    },
+    {
+     "w": "did",
+     "s": 2.48
+    },
+    {
+     "w": "everything",
+     "s": 2.63
+    },
+    {
+     "w": "together",
+     "s": 3.14
+    }
+   ]
+  },
+  {
+   "id": "fight",
+   "from": 289,
+   "frames": 123,
+   "start": 9.633,
+   "dur": 4.1,
+   "wordsLocal": [
+    {
+     "w": "Until",
+     "s": 0.25
+    },
+    {
+     "w": "one",
+     "s": 0.49
+    },
+    {
+     "w": "day",
+     "s": 0.71
+    },
+    {
+     "w": "they",
+     "s": 1.38
+    },
+    {
+     "w": "had",
+     "s": 1.42
+    },
+    {
+     "w": "a",
+     "s": 1.6
+    },
+    {
+     "w": "silly",
+     "s": 1.67
+    },
+    {
+     "w": "fight",
+     "s": 2.04
+    },
+    {
+     "w": "about",
+     "s": 2.46
+    },
+    {
+     "w": "who",
+     "s": 2.76
+    },
+    {
+     "w": "won",
+     "s": 2.91
+    },
+    {
+     "w": "a",
+     "s": 3.08
+    },
+    {
+     "w": "race",
+     "s": 3.13
+    }
+   ]
+  },
+  {
+   "id": "wall1",
+   "from": 412,
+   "frames": 132,
+   "start": 13.733,
+   "dur": 4.4,
+   "wordsLocal": [
+    {
+     "w": "Nobody",
+     "s": 0.18
+    },
+    {
+     "w": "said",
+     "s": 0.75
+    },
+    {
+     "w": "sorry",
+     "s": 1.17
+    },
+    {
+     "w": "And",
+     "s": 1.82
+    },
+    {
+     "w": "a",
+     "s": 1.97
+    },
+    {
+     "w": "little",
+     "s": 2.02
+    },
+    {
+     "w": "wall",
+     "s": 2.33
+    },
+    {
+     "w": "popped",
+     "s": 2.6
+    },
+    {
+     "w": "up",
+     "s": 2.94
+    },
+    {
+     "w": "between",
+     "s": 3.11
+    },
+    {
+     "w": "them",
+     "s": 3.48
+    }
+   ]
+  },
+  {
+   "id": "taller",
+   "from": 544,
+   "frames": 114,
+   "start": 18.133,
+   "dur": 3.8,
+   "wordsLocal": [
+    {
+     "w": "The",
+     "s": 0.18
+    },
+    {
+     "w": "longer",
+     "s": 0.32
+    },
+    {
+     "w": "they",
+     "s": 0.71
+    },
+    {
+     "w": "stayed",
+     "s": 0.97
+    },
+    {
+     "w": "mad",
+     "s": 1.35
+    },
+    {
+     "w": "the",
+     "s": 1.77
+    },
+    {
+     "w": "taller",
+     "s": 1.89
+    },
+    {
+     "w": "the",
+     "s": 2.23
+    },
+    {
+     "w": "wall",
+     "s": 2.4
+    },
+    {
+     "w": "grew",
+     "s": 2.62
+    }
+   ]
+  },
+  {
+   "id": "lunch",
+   "from": 658,
+   "frames": 123,
+   "start": 21.933,
+   "dur": 4.1,
+   "wordsLocal": [
+    {
+     "w": "By",
+     "s": 0.16
+    },
+    {
+     "w": "lunch",
+     "s": 0.22
+    },
+    {
+     "w": "they",
+     "s": 0.59
+    },
+    {
+     "w": "couldn't",
+     "s": 0.79
+    },
+    {
+     "w": "even",
+     "s": 1.22
+    },
+    {
+     "w": "see",
+     "s": 1.43
+    },
+    {
+     "w": "each",
+     "s": 1.59
+    },
+    {
+     "w": "other",
+     "s": 1.8
+    },
+    {
+     "w": "They",
+     "s": 2.28
+    },
+    {
+     "w": "both",
+     "s": 2.55
+    },
+    {
+     "w": "ate",
+     "s": 2.81
+    },
+    {
+     "w": "alone",
+     "s": 3.02
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "from": 781,
+   "frames": 105,
+   "start": 26.033,
+   "dur": 3.5,
+   "wordsLocal": [
+    {
+     "w": "Leo",
+     "s": 0.23
+    },
+    {
+     "w": "asked",
+     "s": 0.42
+    },
+    {
+     "w": "Mia",
+     "s": 0.95
+    },
+    {
+     "w": "Do",
+     "s": 1.49
+    },
+    {
+     "w": "you",
+     "s": 1.6
+    },
+    {
+     "w": "even",
+     "s": 1.77
+    },
+    {
+     "w": "remember",
+     "s": 1.99
+    },
+    {
+     "w": "who",
+     "s": 2.44
+    },
+    {
+     "w": "won",
+     "s": 2.61
+    }
+   ]
+  },
+  {
+   "id": "missed",
+   "from": 886,
+   "frames": 91,
+   "start": 29.533,
+   "dur": 3.033,
+   "wordsLocal": [
+    {
+     "w": "She",
+     "s": 0.19
+    },
+    {
+     "w": "didn't",
+     "s": 0.3
+    },
+    {
+     "w": "She",
+     "s": 0.87
+    },
+    {
+     "w": "just",
+     "s": 0.96
+    },
+    {
+     "w": "missed",
+     "s": 1.22
+    },
+    {
+     "w": "her",
+     "s": 1.56
+    },
+    {
+     "w": "best",
+     "s": 1.74
+    },
+    {
+     "w": "friend",
+     "s": 2.01
+    }
+   ]
+  },
+  {
+   "id": "knock",
+   "from": 977,
+   "frames": 116,
+   "start": 32.567,
+   "dur": 3.867,
+   "wordsLocal": [
+    {
+     "w": "So",
+     "s": 0.19
+    },
+    {
+     "w": "she",
+     "s": 0.24
+    },
+    {
+     "w": "knocked",
+     "s": 0.42
+    },
+    {
+     "w": "on",
+     "s": 0.85
+    },
+    {
+     "w": "the",
+     "s": 0.97
+    },
+    {
+     "w": "wall",
+     "s": 1.15
+    },
+    {
+     "w": "and",
+     "s": 1.39
+    },
+    {
+     "w": "said",
+     "s": 1.58
+    },
+    {
+     "w": "Zoe",
+     "s": 2.03
+    },
+    {
+     "w": "I'm",
+     "s": 2.38
+    },
+    {
+     "w": "sorry",
+     "s": 2.56
+    }
+   ]
+  },
+  {
+   "id": "too",
+   "from": 1093,
+   "frames": 121,
+   "start": 36.433,
+   "dur": 4.033,
+   "wordsLocal": [
+    {
+     "w": "Then",
+     "s": 0.17
+    },
+    {
+     "w": "a",
+     "s": 0.33
+    },
+    {
+     "w": "little",
+     "s": 0.38
+    },
+    {
+     "w": "voice",
+     "s": 0.7
+    },
+    {
+     "w": "on",
+     "s": 0.96
+    },
+    {
+     "w": "the",
+     "s": 1.06
+    },
+    {
+     "w": "other",
+     "s": 1.22
+    },
+    {
+     "w": "side",
+     "s": 1.48
+    },
+    {
+     "w": "said",
+     "s": 1.75
+    },
+    {
+     "w": "I'm",
+     "s": 2.51
+    },
+    {
+     "w": "sorry",
+     "s": 2.72
+    },
+    {
+     "w": "too",
+     "s": 3.03
+    }
+   ]
+  },
+  {
+   "id": "crumble",
+   "from": 1214,
+   "frames": 92,
+   "start": 40.467,
+   "dur": 3.067,
+   "wordsLocal": [
+    {
+     "w": "The",
+     "s": 0.17
+    },
+    {
+     "w": "whole",
+     "s": 0.31
+    },
+    {
+     "w": "wall",
+     "s": 0.63
+    },
+    {
+     "w": "came",
+     "s": 0.91
+    },
+    {
+     "w": "tumbling",
+     "s": 1.16
+    },
+    {
+     "w": "down",
+     "s": 1.64
+    }
+   ]
+  },
+  {
+   "id": "hug",
+   "from": 1306,
+   "frames": 128,
+   "start": 43.533,
+   "dur": 4.267,
+   "wordsLocal": [
+    {
+     "w": "They",
+     "s": 0.16
+    },
+    {
+     "w": "hugged",
+     "s": 0.42
+    },
+    {
+     "w": "and",
+     "s": 0.87
+    },
+    {
+     "w": "laughed",
+     "s": 1.09
+    },
+    {
+     "w": "and",
+     "s": 1.67
+    },
+    {
+     "w": "nobody",
+     "s": 1.86
+    },
+    {
+     "w": "could",
+     "s": 2.34
+    },
+    {
+     "w": "remember",
+     "s": 2.6
+    },
+    {
+     "w": "who",
+     "s": 3.05
+    },
+    {
+     "w": "won",
+     "s": 3.22
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "from": 1434,
+   "frames": 188,
+   "start": 47.8,
+   "dur": 6.267,
+   "wordsLocal": [
+    {
+     "w": "In",
+     "s": 0.16
+    },
+    {
+     "w": "this",
+     "s": 0.29
+    },
+    {
+     "w": "world",
+     "s": 0.63
+    },
+    {
+     "w": "walls",
+     "s": 1.21
+    },
+    {
+     "w": "are",
+     "s": 1.62
+    },
+    {
+     "w": "easy",
+     "s": 1.88
+    },
+    {
+     "w": "to",
+     "s": 2.22
+    },
+    {
+     "w": "build",
+     "s": 2.39
+    },
+    {
+     "w": "But",
+     "s": 2.97
+    },
+    {
+     "w": "one",
+     "s": 3.17
+    },
+    {
+     "w": "sorry",
+     "s": 3.37
+    },
+    {
+     "w": "can",
+     "s": 3.7
+    },
+    {
+     "w": "knock",
+     "s": 3.9
+    },
+    {
+     "w": "them",
+     "s": 4.26
+    },
+    {
+     "w": "down",
+     "s": 4.5
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "s": 0.16,
+   "e": 0.31,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "this",
+   "s": 0.31,
+   "e": 0.69,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "world",
+   "s": 0.69,
+   "e": 1.41,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "when",
+   "s": 1.86,
+   "e": 2.04,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "you",
+   "s": 2.04,
+   "e": 2.22,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "stay",
+   "s": 2.22,
+   "e": 2.45,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "mad",
+   "s": 2.45,
+   "e": 2.65,
+   "k": "r",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "at",
+   "s": 2.65,
+   "e": 2.79,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "someone",
+   "s": 2.79,
+   "e": 3.44,
+   "k": null,
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "a",
+   "s": 3.44,
+   "e": 3.52,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "wall",
+   "s": 3.52,
+   "e": 3.85,
+   "k": "o",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "grows",
+   "s": 3.85,
+   "e": 4.24,
+   "k": "r",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "between",
+   "s": 4.24,
+   "e": 4.54,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "you",
+   "s": 4.54,
+   "e": 4.83,
+   "k": null,
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "Mia",
+   "s": 5.613,
+   "e": 5.793,
+   "k": null,
+   "end": false,
+   "scene": "friends"
+  },
+  {
+   "w": "and",
+   "s": 5.793,
+   "e": 6.033,
+   "k": null,
+   "end": false,
+   "scene": "friends"
+  },
+  {
+   "w": "Zoe",
+   "s": 6.033,
+   "e": 6.273,
+   "k": null,
+   "end": false,
+   "scene": "friends"
+  },
+  {
+   "w": "were",
+   "s": 6.273,
+   "e": 6.593,
+   "k": null,
+   "end": false,
+   "scene": "friends"
+  },
+  {
+   "w": "best",
+   "s": 6.593,
+   "e": 6.933,
+   "k": null,
+   "end": false,
+   "scene": "friends"
+  },
+  {
+   "w": "friends",
+   "s": 6.933,
+   "e": 7.713,
+   "k": "g",
+   "end": true,
+   "scene": "friends"
+  },
+  {
+   "w": "They",
+   "s": 7.713,
+   "e": 7.913,
+   "k": null,
+   "end": false,
+   "scene": "friends"
+  },
+  {
+   "w": "did",
+   "s": 7.913,
+   "e": 8.063,
+   "k": null,
+   "end": false,
+   "scene": "friends"
+  },
+  {
+   "w": "everything",
+   "s": 8.063,
+   "e": 8.573,
+   "k": null,
+   "end": false,
+   "scene": "friends"
+  },
+  {
+   "w": "together",
+   "s": 8.573,
+   "e": 9.173,
+   "k": "g",
+   "end": true,
+   "scene": "friends"
+  },
+  {
+   "w": "Until",
+   "s": 9.883,
+   "e": 10.123,
+   "k": null,
+   "end": false,
+   "scene": "fight"
+  },
+  {
+   "w": "one",
+   "s": 10.123,
+   "e": 10.343,
+   "k": null,
+   "end": false,
+   "scene": "fight"
+  },
+  {
+   "w": "day",
+   "s": 10.343,
+   "e": 11.013,
+   "k": null,
+   "end": true,
+   "scene": "fight"
+  },
+  {
+   "w": "they",
+   "s": 11.013,
+   "e": 11.053,
+   "k": null,
+   "end": false,
+   "scene": "fight"
+  },
+  {
+   "w": "had",
+   "s": 11.053,
+   "e": 11.233,
+   "k": null,
+   "end": false,
+   "scene": "fight"
+  },
+  {
+   "w": "a",
+   "s": 11.233,
+   "e": 11.303,
+   "k": null,
+   "end": false,
+   "scene": "fight"
+  },
+  {
+   "w": "silly",
+   "s": 11.303,
+   "e": 11.673,
+   "k": "y",
+   "end": false,
+   "scene": "fight"
+  },
+  {
+   "w": "fight",
+   "s": 11.673,
+   "e": 12.093,
+   "k": "r",
+   "end": false,
+   "scene": "fight"
+  },
+  {
+   "w": "about",
+   "s": 12.093,
+   "e": 12.393,
+   "k": null,
+   "end": false,
+   "scene": "fight"
+  },
+  {
+   "w": "who",
+   "s": 12.393,
+   "e": 12.543,
+   "k": null,
+   "end": false,
+   "scene": "fight"
+  },
+  {
+   "w": "won",
+   "s": 12.543,
+   "e": 12.713,
+   "k": null,
+   "end": false,
+   "scene": "fight"
+  },
+  {
+   "w": "a",
+   "s": 12.713,
+   "e": 12.763,
+   "k": null,
+   "end": false,
+   "scene": "fight"
+  },
+  {
+   "w": "race",
+   "s": 12.763,
+   "e": 13.193,
+   "k": "y",
+   "end": true,
+   "scene": "fight"
+  },
+  {
+   "w": "Nobody",
+   "s": 13.913,
+   "e": 14.483,
+   "k": null,
+   "end": false,
+   "scene": "wall1"
+  },
+  {
+   "w": "said",
+   "s": 14.483,
+   "e": 14.903,
+   "k": null,
+   "end": false,
+   "scene": "wall1"
+  },
+  {
+   "w": "sorry",
+   "s": 14.903,
+   "e": 15.553,
+   "k": "g",
+   "end": true,
+   "scene": "wall1"
+  },
+  {
+   "w": "And",
+   "s": 15.553,
+   "e": 15.703,
+   "k": null,
+   "end": false,
+   "scene": "wall1"
+  },
+  {
+   "w": "a",
+   "s": 15.703,
+   "e": 15.753,
+   "k": null,
+   "end": false,
+   "scene": "wall1"
+  },
+  {
+   "w": "little",
+   "s": 15.753,
+   "e": 16.063,
+   "k": null,
+   "end": false,
+   "scene": "wall1"
+  },
+  {
+   "w": "wall",
+   "s": 16.063,
+   "e": 16.333,
+   "k": "o",
+   "end": false,
+   "scene": "wall1"
+  },
+  {
+   "w": "popped",
+   "s": 16.333,
+   "e": 16.673,
+   "k": "o",
+   "end": false,
+   "scene": "wall1"
+  },
+  {
+   "w": "up",
+   "s": 16.673,
+   "e": 16.843,
+   "k": null,
+   "end": false,
+   "scene": "wall1"
+  },
+  {
+   "w": "between",
+   "s": 16.843,
+   "e": 17.213,
+   "k": null,
+   "end": false,
+   "scene": "wall1"
+  },
+  {
+   "w": "them",
+   "s": 17.213,
+   "e": 17.573,
+   "k": null,
+   "end": true,
+   "scene": "wall1"
+  },
+  {
+   "w": "The",
+   "s": 18.313,
+   "e": 18.453,
+   "k": null,
+   "end": false,
+   "scene": "taller"
+  },
+  {
+   "w": "longer",
+   "s": 18.453,
+   "e": 18.843,
+   "k": null,
+   "end": false,
+   "scene": "taller"
+  },
+  {
+   "w": "they",
+   "s": 18.843,
+   "e": 19.103,
+   "k": null,
+   "end": false,
+   "scene": "taller"
+  },
+  {
+   "w": "stayed",
+   "s": 19.103,
+   "e": 19.483,
+   "k": null,
+   "end": false,
+   "scene": "taller"
+  },
+  {
+   "w": "mad",
+   "s": 19.483,
+   "e": 19.903,
+   "k": "r",
+   "end": true,
+   "scene": "taller"
+  },
+  {
+   "w": "the",
+   "s": 19.903,
+   "e": 20.023,
+   "k": null,
+   "end": false,
+   "scene": "taller"
+  },
+  {
+   "w": "taller",
+   "s": 20.023,
+   "e": 20.363,
+   "k": "r",
+   "end": false,
+   "scene": "taller"
+  },
+  {
+   "w": "the",
+   "s": 20.363,
+   "e": 20.533,
+   "k": null,
+   "end": false,
+   "scene": "taller"
+  },
+  {
+   "w": "wall",
+   "s": 20.533,
+   "e": 20.753,
+   "k": "o",
+   "end": false,
+   "scene": "taller"
+  },
+  {
+   "w": "grew",
+   "s": 20.753,
+   "e": 21.173,
+   "k": "r",
+   "end": true,
+   "scene": "taller"
+  },
+  {
+   "w": "By",
+   "s": 22.093,
+   "e": 22.153,
+   "k": null,
+   "end": false,
+   "scene": "lunch"
+  },
+  {
+   "w": "lunch",
+   "s": 22.153,
+   "e": 22.523,
+   "k": null,
+   "end": true,
+   "scene": "lunch"
+  },
+  {
+   "w": "they",
+   "s": 22.523,
+   "e": 22.723,
+   "k": null,
+   "end": false,
+   "scene": "lunch"
+  },
+  {
+   "w": "couldn't",
+   "s": 22.723,
+   "e": 23.153,
+   "k": null,
+   "end": false,
+   "scene": "lunch"
+  },
+  {
+   "w": "even",
+   "s": 23.153,
+   "e": 23.363,
+   "k": null,
+   "end": false,
+   "scene": "lunch"
+  },
+  {
+   "w": "see",
+   "s": 23.363,
+   "e": 23.523,
+   "k": null,
+   "end": false,
+   "scene": "lunch"
+  },
+  {
+   "w": "each",
+   "s": 23.523,
+   "e": 23.733,
+   "k": null,
+   "end": false,
+   "scene": "lunch"
+  },
+  {
+   "w": "other",
+   "s": 23.733,
+   "e": 24.213,
+   "k": null,
+   "end": true,
+   "scene": "lunch"
+  },
+  {
+   "w": "They",
+   "s": 24.213,
+   "e": 24.483,
+   "k": null,
+   "end": false,
+   "scene": "lunch"
+  },
+  {
+   "w": "both",
+   "s": 24.483,
+   "e": 24.743,
+   "k": null,
+   "end": false,
+   "scene": "lunch"
+  },
+  {
+   "w": "ate",
+   "s": 24.743,
+   "e": 24.953,
+   "k": null,
+   "end": false,
+   "scene": "lunch"
+  },
+  {
+   "w": "alone",
+   "s": 24.953,
+   "e": 25.523,
+   "k": "b",
+   "end": true,
+   "scene": "lunch"
+  },
+  {
+   "w": "Leo",
+   "s": 26.263,
+   "e": 26.453,
+   "k": null,
+   "end": false,
+   "scene": "leo"
+  },
+  {
+   "w": "asked",
+   "s": 26.453,
+   "e": 26.983,
+   "k": null,
+   "end": false,
+   "scene": "leo"
+  },
+  {
+   "w": "Mia",
+   "s": 26.983,
+   "e": 27.523,
+   "k": null,
+   "end": true,
+   "scene": "leo"
+  },
+  {
+   "w": "Do",
+   "s": 27.523,
+   "e": 27.633,
+   "k": null,
+   "end": false,
+   "scene": "leo"
+  },
+  {
+   "w": "you",
+   "s": 27.633,
+   "e": 27.803,
+   "k": null,
+   "end": false,
+   "scene": "leo"
+  },
+  {
+   "w": "even",
+   "s": 27.803,
+   "e": 28.023,
+   "k": null,
+   "end": false,
+   "scene": "leo"
+  },
+  {
+   "w": "remember",
+   "s": 28.023,
+   "e": 28.473,
+   "k": "y",
+   "end": false,
+   "scene": "leo"
+  },
+  {
+   "w": "who",
+   "s": 28.473,
+   "e": 28.643,
+   "k": null,
+   "end": false,
+   "scene": "leo"
+  },
+  {
+   "w": "won",
+   "s": 28.643,
+   "e": 29.073,
+   "k": null,
+   "end": false,
+   "scene": "leo"
+  },
+  {
+   "w": "She",
+   "s": 29.723,
+   "e": 29.833,
+   "k": null,
+   "end": false,
+   "scene": "missed"
+  },
+  {
+   "w": "didn't",
+   "s": 29.833,
+   "e": 30.403,
+   "k": null,
+   "end": true,
+   "scene": "missed"
+  },
+  {
+   "w": "She",
+   "s": 30.403,
+   "e": 30.493,
+   "k": null,
+   "end": false,
+   "scene": "missed"
+  },
+  {
+   "w": "just",
+   "s": 30.493,
+   "e": 30.753,
+   "k": null,
+   "end": false,
+   "scene": "missed"
+  },
+  {
+   "w": "missed",
+   "s": 30.753,
+   "e": 31.093,
+   "k": "b",
+   "end": false,
+   "scene": "missed"
+  },
+  {
+   "w": "her",
+   "s": 31.093,
+   "e": 31.273,
+   "k": null,
+   "end": false,
+   "scene": "missed"
+  },
+  {
+   "w": "best",
+   "s": 31.273,
+   "e": 31.543,
+   "k": null,
+   "end": false,
+   "scene": "missed"
+  },
+  {
+   "w": "friend",
+   "s": 31.543,
+   "e": 31.933,
+   "k": "g",
+   "end": true,
+   "scene": "missed"
+  },
+  {
+   "w": "So",
+   "s": 32.757,
+   "e": 32.807,
+   "k": null,
+   "end": false,
+   "scene": "knock"
+  },
+  {
+   "w": "she",
+   "s": 32.807,
+   "e": 32.987,
+   "k": null,
+   "end": false,
+   "scene": "knock"
+  },
+  {
+   "w": "knocked",
+   "s": 32.987,
+   "e": 33.417,
+   "k": "y",
+   "end": false,
+   "scene": "knock"
+  },
+  {
+   "w": "on",
+   "s": 33.417,
+   "e": 33.537,
+   "k": null,
+   "end": false,
+   "scene": "knock"
+  },
+  {
+   "w": "the",
+   "s": 33.537,
+   "e": 33.717,
+   "k": null,
+   "end": false,
+   "scene": "knock"
+  },
+  {
+   "w": "wall",
+   "s": 33.717,
+   "e": 33.957,
+   "k": "o",
+   "end": false,
+   "scene": "knock"
+  },
+  {
+   "w": "and",
+   "s": 33.957,
+   "e": 34.147,
+   "k": null,
+   "end": false,
+   "scene": "knock"
+  },
+  {
+   "w": "said",
+   "s": 34.147,
+   "e": 34.597,
+   "k": null,
+   "end": true,
+   "scene": "knock"
+  },
+  {
+   "w": "Zoe",
+   "s": 34.597,
+   "e": 34.947,
+   "k": null,
+   "end": true,
+   "scene": "knock"
+  },
+  {
+   "w": "I'm",
+   "s": 34.947,
+   "e": 35.127,
+   "k": null,
+   "end": false,
+   "scene": "knock"
+  },
+  {
+   "w": "sorry",
+   "s": 35.127,
+   "e": 35.687,
+   "k": "g",
+   "end": false,
+   "scene": "knock"
+  },
+  {
+   "w": "Then",
+   "s": 36.603,
+   "e": 36.763,
+   "k": null,
+   "end": false,
+   "scene": "too"
+  },
+  {
+   "w": "a",
+   "s": 36.763,
+   "e": 36.813,
+   "k": null,
+   "end": false,
+   "scene": "too"
+  },
+  {
+   "w": "little",
+   "s": 36.813,
+   "e": 37.133,
+   "k": null,
+   "end": false,
+   "scene": "too"
+  },
+  {
+   "w": "voice",
+   "s": 37.133,
+   "e": 37.393,
+   "k": null,
+   "end": false,
+   "scene": "too"
+  },
+  {
+   "w": "on",
+   "s": 37.393,
+   "e": 37.493,
+   "k": null,
+   "end": false,
+   "scene": "too"
+  },
+  {
+   "w": "the",
+   "s": 37.493,
+   "e": 37.653,
+   "k": null,
+   "end": false,
+   "scene": "too"
+  },
+  {
+   "w": "other",
+   "s": 37.653,
+   "e": 37.913,
+   "k": null,
+   "end": false,
+   "scene": "too"
+  },
+  {
+   "w": "side",
+   "s": 37.913,
+   "e": 38.183,
+   "k": null,
+   "end": false,
+   "scene": "too"
+  },
+  {
+   "w": "said",
+   "s": 38.183,
+   "e": 38.943,
+   "k": null,
+   "end": true,
+   "scene": "too"
+  },
+  {
+   "w": "I'm",
+   "s": 38.943,
+   "e": 39.153,
+   "k": null,
+   "end": false,
+   "scene": "too"
+  },
+  {
+   "w": "sorry",
+   "s": 39.153,
+   "e": 39.463,
+   "k": "g",
+   "end": false,
+   "scene": "too"
+  },
+  {
+   "w": "too",
+   "s": 39.463,
+   "e": 39.913,
+   "k": null,
+   "end": false,
+   "scene": "too"
+  },
+  {
+   "w": "The",
+   "s": 40.637,
+   "e": 40.777,
+   "k": null,
+   "end": false,
+   "scene": "crumble"
+  },
+  {
+   "w": "whole",
+   "s": 40.777,
+   "e": 41.097,
+   "k": null,
+   "end": false,
+   "scene": "crumble"
+  },
+  {
+   "w": "wall",
+   "s": 41.097,
+   "e": 41.377,
+   "k": "o",
+   "end": false,
+   "scene": "crumble"
+  },
+  {
+   "w": "came",
+   "s": 41.377,
+   "e": 41.627,
+   "k": null,
+   "end": false,
+   "scene": "crumble"
+  },
+  {
+   "w": "tumbling",
+   "s": 41.627,
+   "e": 42.107,
+   "k": "y",
+   "end": false,
+   "scene": "crumble"
+  },
+  {
+   "w": "down",
+   "s": 42.107,
+   "e": 42.587,
+   "k": null,
+   "end": true,
+   "scene": "crumble"
+  },
+  {
+   "w": "They",
+   "s": 43.693,
+   "e": 43.953,
+   "k": null,
+   "end": false,
+   "scene": "hug"
+  },
+  {
+   "w": "hugged",
+   "s": 43.953,
+   "e": 44.403,
+   "k": "g",
+   "end": false,
+   "scene": "hug"
+  },
+  {
+   "w": "and",
+   "s": 44.403,
+   "e": 44.623,
+   "k": null,
+   "end": false,
+   "scene": "hug"
+  },
+  {
+   "w": "laughed",
+   "s": 44.623,
+   "e": 45.203,
+   "k": "g",
+   "end": true,
+   "scene": "hug"
+  },
+  {
+   "w": "and",
+   "s": 45.203,
+   "e": 45.393,
+   "k": null,
+   "end": false,
+   "scene": "hug"
+  },
+  {
+   "w": "nobody",
+   "s": 45.393,
+   "e": 45.873,
+   "k": null,
+   "end": false,
+   "scene": "hug"
+  },
+  {
+   "w": "could",
+   "s": 45.873,
+   "e": 46.133,
+   "k": null,
+   "end": false,
+   "scene": "hug"
+  },
+  {
+   "w": "remember",
+   "s": 46.133,
+   "e": 46.583,
+   "k": "y",
+   "end": false,
+   "scene": "hug"
+  },
+  {
+   "w": "who",
+   "s": 46.583,
+   "e": 46.753,
+   "k": null,
+   "end": false,
+   "scene": "hug"
+  },
+  {
+   "w": "won",
+   "s": 46.753,
+   "e": 47.103,
+   "k": null,
+   "end": true,
+   "scene": "hug"
+  },
+  {
+   "w": "In",
+   "s": 47.96,
+   "e": 48.09,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "this",
+   "s": 48.09,
+   "e": 48.43,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "world",
+   "s": 48.43,
+   "e": 49.01,
+   "k": null,
+   "end": true,
+   "scene": "end"
+  },
+  {
+   "w": "walls",
+   "s": 49.01,
+   "e": 49.42,
+   "k": "o",
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "are",
+   "s": 49.42,
+   "e": 49.68,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "easy",
+   "s": 49.68,
+   "e": 50.02,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "to",
+   "s": 50.02,
+   "e": 50.19,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "build",
+   "s": 50.19,
+   "e": 50.77,
+   "k": null,
+   "end": true,
+   "scene": "end"
+  },
+  {
+   "w": "But",
+   "s": 50.77,
+   "e": 50.97,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "one",
+   "s": 50.97,
+   "e": 51.17,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "sorry",
+   "s": 51.17,
+   "e": 51.5,
+   "k": "g",
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "can",
+   "s": 51.5,
+   "e": 51.7,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "knock",
+   "s": 51.7,
+   "e": 52.06,
+   "k": "g",
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "them",
+   "s": 52.06,
+   "e": 52.3,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "down",
+   "s": 52.3,
+   "e": 52.62,
+   "k": null,
+   "end": true,
+   "scene": "end"
+  }
+ ]
+}

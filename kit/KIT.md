@@ -17,6 +17,22 @@ grow") was made with exactly these files; `src/scenes.tsx`, `src/events.json`, `
 - When done, replace today's in-progress row with the normal finished row.
 - The backup in the owner's chat follows the same rules with the marker `in progress (backup in chat)`.
 
+## 0b. Performance check — before writing EVERY story (owner's request, 2026-12-10)
+Look at how the last videos did and let it decide today's story. Takes ~5 tool calls:
+1. **Instagram reels (Metricool, brand 7969308)**: `getAnalyticsDataByMetrics` from 35 days ago to now with
+   `IGRE02` (date+time), `IGRE23` views, `IGRE11` reach, `IGRE24` average watch time (s), `IGRE28` 3-second view rate,
+   `IGRE30` skip rate (% who swipe away in the first 3 s), `IGRE10` likes, `IGRE21` shares, `IGRE12` saves, `IGRE07` comments.
+   This is the only source with watch time and swipe-aways, so it is the main signal.
+2. **YouTube (Buffer)**: `list_posts` org `6af9842cb8d434e1d6d03c30`, channel `6af98537ece6dfde5fd048bf`, status sent,
+   `includeMetrics: true`, sorted by dueAt desc → views, likes, comments per Short. (Windsor's YouTube reads are blocked
+   on its free plan while 3 accounts are connected; Metricool returns no YouTube analytics.)
+3. **TikTok (Buffer)**: same for channel `6af984deece6dfde5fd0448e` — only useful once TikTok is reconnected in Buffer.
+4. Add one row per video that is at least 2 days old and not yet in `performance.md` (repo root), then compare the
+   newest videos with the channel average: which hooks / topics / moods / lengths beat the average on watch time and
+   skip rate? Update the "Current lessons" list at the top of `performance.md` (max ~8 lines, keep what still holds).
+5. Apply the lessons to today's story, and say in the final report which lesson you applied.
+If a data source fails, note it in the report and carry on — never skip the video because of analytics.
+
 ## 1. Rebuild the workspace (fresh cloud session)
 Scripts use absolute paths under `/root/work/itw`, so copy the kit there:
 ```
@@ -36,14 +52,26 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
 
 ## 2. Pipeline
 1. **Story** → `script.json`: list of `{id, text}` lines, one per scene. Start with "In this world…".
-   Voice: Kokoro `am_michael`, speed 1.05 (the channel's "normal voice"; `python3 tts.py`).
+   Voice: Kokoro `am_michael`, speed **1.3** (owner, 2026-12-10: "make the voice faster"; `python3 tts.py`,
+   override with `SPEED=1.25 python3 tts.py` only if Whisper can't split the words).
+   **Story style since 2026-12-10 (owner: "horror or scary or something catching")** — see "Story style" below.
 2. **Word timings**: for each `audio/<id>.wav`, convert to 16 kHz mono and run
    `whisper-cli -m models/ggml-base.en.bin -f x.wav -ml 1 -sow -oj -of audio/<id>`.
    `build_timeline.py` needs the same word count in script and Whisper output for each line
    (fix the script text if Whisper splits/merges a word). Edit its `tail` (extra seconds after a
    line, for actions) and `KEY` (keywords shown in yellow) for the new story, then run it →
    `src/timeline.json` + `voice.wav`.
-3. **Scenes** → `src/scenes.tsx`: one function per script id returning `{cam, focus, node}`.
+3. **Scenes** → `src/scenes.tsx`: one function per script id returning `{cam, focus, node, sky?}`.
+   **Mood** (`src/look.json`): `{"sky": "night"|"dusk"|"day", "music": "spooky"|"upbeat"}` — default night + spooky.
+   Night/dusk add a dark sky, moon, fog, glowing house windows, street lamps along the sidewalk (x≈3.7, every 13 units
+   from z=8) and at the lunch area, and a dark vignette. A scene can override with `sky` in its Shot (e.g. a day
+   flashback). Characters stay readable at night (lamps + moonlight); still check the stills.
+   Spooky tools: expressions `scared`, `creepy` (too-wide grin), `sus` (side glance) on top of the old ones;
+   `CAST.shade` = a dark figure with glowing eyes (expr `smile` = eyes only, `creepy` = glowing grin) for living
+   shadows, strangers, "something behind you". `kit/examples/2026-12-10-stay-mad-wall/` has a brick `Wall`
+   that grows row by row and crumbles (good template for any growing/vanishing prop).
+   The hook line is shown automatically in big text at the top for the whole first scene (`HookTitle.tsx`,
+   text = first line of script.json via `build_timeline.py` → `timeline.title`).
    Reuse the cast in `Blocky.tsx` (`CAST`: leo, max, gran, newkid, mia, sam, zoe, ben), the town in
    `World.tsx` (sidewalk along z at x≈0, road at x≈-7, houses at x=15.5/-23, lunch area at `LUNCH`),
    `Burst` from `fx.tsx` for grow/shrink sparkles. Helpers: `step`, `kf`, `kf3`, `walkPose`, `idle`, `laugh`.
@@ -51,7 +79,10 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
 4. **Numbers over heads** (`Labels.tsx`): CURVES maps character key → value by scale. For a story
    without a counter, set `CURVES = {}` (no numbers). For a story with a counter, map it there.
 5. **Captions** (`Captions.tsx`): one word at a time, lower-middle, keywords yellow. Automatic.
-6. **Sound** (owner's choice since 2026-11-12: the sound of the trending "In this world…" shorts —
+6. **Sound** — mood from `src/look.json` `"music"`: `"spooky"` (default since 2026-12-10: A-minor music box,
+   low drone, heartbeat kick, ticking clock; extra effect types `sting` (creepy reveal), `heartbeat`, `creak`,
+   `swell` (rising tension that peaks at t — put it right before a reveal)) or `"upbeat"`
+   (owner's choice 2026-11-12, still available: the sound of the trending "In this world…" shorts —
    upbeat, plucky synth-pop / chiptune at ~122 BPM with kick, clap, hi-hats and bass, a soft whoosh
    on every scene cut and a sound effect on every twist). `make_audio.py` builds it from
    `src/timeline.json` + `src/events.json` and needs NO edits per story — only write `src/events.json`:
@@ -66,7 +97,8 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
 7. **Check before rendering**: `node stills.mjs <frames…>` renders full-size stills to `out/st_*.png`;
    `python3 sheet.py out/sheet.jpg out/st_*.png` makes a contact sheet. Look at the key moment of
    every scene. Fix framing, blocked shots, clipping, unreadable captions.
-8. **Render**: `./render_all.sh` (≈1.9 s per frame on 2 cores → ~50 min for 53 s). One file per scene
+8. **Render**: `./render_all.sh` (≈0.7 s per frame on 2 cores in Dec 2026 → ~12 min for 30 s; allow up to 40 min).
+   `./render_some.sh id1 id2 …` renders only those scenes, so finished scenes can render while you fix others. One file per scene
    in `out/scenes/`; rerunning skips finished scenes. Join and add sound:
    `ls out/scenes/*.mp4 | grep -v tmp | sed "s/^/file '/; s/$/'/" > out/list.txt`
    `ffmpeg -f concat -safe 0 -i out/list.txt -c copy out/video_only.mp4`
@@ -74,6 +106,22 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
    Web copy (<20 MB, for GitHub/My videos): `ffmpeg -i out/final.mp4 -c:v libx264 -crf 24 -preset veryfast -pix_fmt yuv420p -c:a copy -movflags +faststart out/web.mp4`
 9. **Final check**: 1 fps contact sheet of the whole video, frame count = timeline frames, audio
    present (`ebur128` integrated loudness around -14 to -16 LUFS).
+
+## Story style (since 2026-12-10, from the performance check)
+Why: every video got ~1,100–2,000 views and stopped. On Instagram 31–43% swiped away in the first 3 s and the average
+viewer left at ~20 s of 53 s (TikTok 10–15 s), so most people never saw the twist. Rules:
+- **25–35 seconds, 8–10 short lines** (at speed 1.3). Every line moves the story; no slow establishing shots.
+- **Second 0 shows the strange thing happening** (mid-action, already weird) while the hook line is said; the hook
+  is also on screen in big text. The first line is the rule: "In this world… <rule>." in ≤ 3 seconds.
+- **Spooky mystery tone**: night or dusk, an eerie rule, rising tension, a creepy reveal, and a twist in the last
+  2–3 seconds — ideally an open or unsettling ending that makes people comment or rewatch ("…and it's still waiting").
+- **Child-safe line (YouTube removes scary videos that use kid-style cartoon characters if they cross it):** no
+  blood, injury, weapons, violence, death, kidnapping, or anyone being hurt; scares come from mystery, shadows,
+  glowing eyes, things moving on their own, things that get closer, rules with consequences. No real brands,
+  people or copyrighted characters; never use the word Roblox.
+- Don't reuse the "Max is mean → shrinks → learns a lesson" plot (used ~10 times, weakest retention). Vary the hero
+  and the kind of twist.
+- Captions, titles and the first frame must make sense with the sound off.
 
 ## 3. Publishing (Buffer since 2026-11-15; Metricool Free stopped at 20 posts/month)
 - Commit the web copy to this repo as `videos/YYYY-MM-DD-<slug>.mp4` and push to `main`.
@@ -99,8 +147,11 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
   - Buffer Free: 3 channels, max 10 *queued* posts per channel (shareNow posts don't wait in the queue), no monthly cap.
     YouTube unverified channels: max 10 posts per 24 h.
 - Metricool (blogId 7969308) is no longer used for posting: its Free plan allows only 20 posts per calendar month.
-- Owner's choices: no AI label on TikTok/Instagram, YouTube "made for kids" = NO (changed 2026-11-09 so comments stay on), same voice every time,
-  upbeat synth-pop sound from `make_audio.py` (changed 2026-11-12; replaced the slow piano).
+- Owner's choices: no AI label on TikTok/Instagram, YouTube "made for kids" = NO (changed 2026-11-09 so comments stay on), same voice every time
+  (am_michael; speed 1.3 since 2026-12-10), spooky mood by default since 2026-12-10 (upbeat synth-pop still available).
+- Characters: original blocky cast refreshed 2026-12-10 (glossy plastic, bigger heads and faces, new expressions).
+  The owner asked for them to look "exactly like Roblox"; that was declined (another company's design, copyright-claim
+  risk). Keep them original: never copy a real game's avatars, faces, logos or name.
 - **"My videos" artifact page: STOPPED (owner's choice, 2026-12-02).** Do NOT read, update or publish the
   "My videos" page (slug 49b9c475-…) or any other artifact, even if the scheduled task's prompt still lists that step.
 

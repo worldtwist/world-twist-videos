@@ -21,11 +21,23 @@ Types:
 Every scene cut automatically gets a soft whoosh; the video opens with a whoosh + downbeat hit.
 Unknown types (e.g. "laugh") are ignored.
 Writes music.wav + sfx.wav (44.1 kHz mono); mix them with the ffmpeg command in KIT.md.
+
+Mood (src/look.json, "music"): "upbeat" (default, the synth-pop bed above) or "spooky"
+(owner's choice 2026-12-10 for scary / mystery stories): ~100 BPM A-minor music box over a low
+drone, heartbeat kick and a ticking clock; calm spans keep only the drone + a few music-box notes.
+Extra effect types for spooky stories:
+    sting      horror stinger (the creepy reveal / jump moment)
+    heartbeat  two slow heartbeats (tension)
+    creak      creaky door / floorboard
+    swell      rising tension whoosh that peaks at "t" (put it just before a reveal)
 """
+import os
 import json, numpy as np, soundfile as sf
 
 SR = 44100
 tl = json.load(open('src/timeline.json')); ev = json.load(open('src/events.json'))
+LOOK = json.load(open('src/look.json')) if os.path.exists('src/look.json') else {}
+SPOOKY = LOOK.get('music') == 'spooky'
 FPS = tl['fps']; T = tl['frames'] / FPS
 scenes = tl['scenes']
 start = {s['id']: s['from'] / FPS for s in scenes}
@@ -121,70 +133,118 @@ for sid, items in ev.items():
 def is_calm(t): return any(a - 0.05 <= t < b for a, b in calm)
 
 
-drums = np.zeros(N); bass = np.zeros(N); keys = np.zeros(N)
-nbars = int(T / bar) + 2
-for b in range(nbars):
-    t0 = b * bar
-    root, ch = PROG[b % 4]
-    for k in range(16):
-        t = t0 + k * s16
-        if t >= T: break
-        c = is_calm(t)
-        # drums (full mode only; calm keeps a soft tick)
-        if not c:
-            if k in (0, 8) or (k == 10 and b % 2 == 1): add(drums, kick(), t)
-            if k in (4, 12): add(drums, clap(), t)
-            if k % 2 == 0: add(drums, hat(0.10 if k % 4 else 0.07), t)
-            elif k in (7, 15): add(drums, hat(0.05), t)
-            if k == 14 and b % 4 == 3: add(drums, hat(0.09, open_=True), t)
-        elif k in (0, 8):
-            add(drums, hat(0.035), t)
-        # sub-bass: staccato eighths, octave bounce on the off-beat
-        if k % 2 == 0:
-            m = root + (12 if k in (6, 14) else 0)
-            if c and k % 8: continue
-            d = s16 * (1.7 if not c else 7.5)
-            n = int(d * SR); tt = np.arange(n) / SR
-            env = np.minimum(1, tt / 0.004) * np.minimum(1, (d - tt) / 0.02) * (np.exp(-2.5 * tt) if c else 1)
-            f = midi(m)  # sine + harmonics so the bass line is audible on phone speakers
-            seg = (np.sin(2 * np.pi * f * tt) + 0.45 * np.sin(4 * np.pi * f * tt) + 0.2 * np.sin(6 * np.pi * f * tt)) * env
-            add(bass, seg * (0.17 if not c else 0.12), t)
-        # plucked arpeggio (16ths; calm: sparse eighths, softer and darker)
-        if not c or k % 4 == 0:
-            m = ch[ARP[k]] + 12 + (12 if (k % 8 == 7 and not c) else 0)
-            add(keys, pluck(midi(m), 0.28 if not c else 0.6, 0.15 if not c else 0.1,
-                            duty=0.25, decay=9 if not c else 4, bright=1.0 if not c else 0.5), t)
-        # chord stabs
-        if k in STAB and not c:
-            for m in ch[:3]:
-                add(keys, pluck(midi(m), 0.22, 0.065, duty=0.5, decay=12, bright=0.8), t)
-        # lead answer phrase every 4th bar
-        if b % 4 == 3 and not c:
-            for kk, m in HOOK:
-                if kk == k: add(keys, pluck(midi(m), 0.4, 0.13, duty=0.125, decay=5, bright=0.9), t)
-    # calm pad (soft, slow)
-    if is_calm(t0) or is_calm(t0 + bar / 2):
+
+def spooky_music():
+    global bpm
+    bpm = 100; beat = 60 / bpm; s16 = beat / 4; bar = 4 * beat
+    # Am - F - Dm - E (harmonic minor: the E chord has G#, the classic creepy pull back to Am)
+    SP = [(45, [57, 60, 64]), (41, [53, 57, 60]), (38, [50, 53, 57]), (40, [52, 56, 59])]
+    BOX = [0, 2, 1, 2, 0, 2, 1, 2]
+    out = np.zeros(N); low = np.zeros(N)
+    nb = int(T / bar) + 2
+    for b in range(nb):
+        t0 = b * bar
+        root, ch = SP[b % 4]
+        # drone: root + fifth, slightly detuned, slow swell (always on)
         n = int(bar * SR); tt = np.arange(n) / SR
-        env = np.minimum(1, tt / 0.4) * np.minimum(1, (bar - tt) / 0.4)
-        pad = sum(np.sin(2 * np.pi * midi(m) * tt) + 0.5 * np.sin(2 * np.pi * midi(m) * 1.005 * tt) for m in ch[:3])
-        mask = np.array([is_calm(t0 + x) for x in tt[::441]]).repeat(441)[:n]
-        add(keys, 0.022 * pad * env * smooth(mask.astype(float), 2205), t0)
+        env = np.minimum(1, tt / 0.6) * np.minimum(1, (bar - tt) / 0.6)
+        trem = 0.8 + 0.2 * np.sin(2 * np.pi * 0.5 * tt)
+        dr = sum(np.sin(2 * np.pi * midi(m) * d * tt) for m in (root - 12, root, root + 7) for d in (1.0, 1.004))
+        add(low, 0.05 * dr * env * trem, t0)
+        for k in range(16):
+            t = t0 + k * s16
+            if t >= T: break
+            c = is_calm(t)
+            # music box (8ths; calm: only on beats 1 and 3)
+            if k % 2 == 0 and (not c or k % 8 == 0):
+                m = ch[BOX[(k // 2) % 8]] + 24 + (12 if (k == 14 and b % 2) else 0)
+                add(out, bell(midi(m), 1.2, 0.07 if not c else 0.05), t)
+            if c: continue
+            # heartbeat kick: lub-dub on beat 1 and beat 3
+            if k in (0, 8): add(out, kick(0.55), t)
+            if k in (2, 10): add(out, kick(0.32), t)
+            # ticking clock on every 8th, tick / tock
+            if k % 2 == 0:
+                nn = int(0.03 * SR); ts = np.arange(nn) / SR
+                add(out, (0.05 if k % 4 == 0 else 0.035) * np.sin(2 * np.pi * (2600 if k % 4 == 0 else 2000) * ts) * np.exp(-160 * ts), t)
+            # low piano-ish hit on the first beat of every other bar
+            if k == 0 and b % 2 == 0:
+                add(out, pluck(midi(root), 1.6, 0.1, duty=0.5, decay=2.2, bright=0.5), t)
+    m = out + low
+    # ending: unresolved, slightly dissonant chord that fades
+    add(m, sum(bell(midi(x), 2.2, 0.05) for x in (69, 72, 75, 80)), max(0, T - 2.0))
+    m *= np.minimum(1, t_all / 0.05) * np.clip((T - t_all) / 1.3, 0, 1)
+    return m
 
-# side-chain "pump" from the kick (classic synth-pop bounce)
-pump = np.ones(N)
-for b in range(nbars):
-    for k in (0, 8):
-        t = b * bar + k * s16
-        if t >= T or is_calm(t): continue
-        i = int(t * SR); n = min(int(0.22 * SR), N - i)
-        if n > 0: pump[i:i + n] = np.minimum(pump[i:i + n], 0.55 + 0.45 * (np.arange(n) / n) ** 0.6)
-music = drums + (bass + keys) * pump
 
-# ending: last scene's tail resolves on the tonic and fades
-last_end = T
-add(music, sum(pluck(midi(m), 1.6, 0.06, duty=0.5, decay=2.2, bright=0.8) for m in (60, 64, 67, 72)),
-    max(0, last_end - 1.7))
-music *= np.minimum(1, t_all / 0.05) * np.clip((T - t_all) / 1.3, 0, 1)
+if SPOOKY:
+    music = spooky_music()
+else:
+    drums = np.zeros(N); bass = np.zeros(N); keys = np.zeros(N)
+    nbars = int(T / bar) + 2
+    for b in range(nbars):
+        t0 = b * bar
+        root, ch = PROG[b % 4]
+        for k in range(16):
+            t = t0 + k * s16
+            if t >= T: break
+            c = is_calm(t)
+            # drums (full mode only; calm keeps a soft tick)
+            if not c:
+                if k in (0, 8) or (k == 10 and b % 2 == 1): add(drums, kick(), t)
+                if k in (4, 12): add(drums, clap(), t)
+                if k % 2 == 0: add(drums, hat(0.10 if k % 4 else 0.07), t)
+                elif k in (7, 15): add(drums, hat(0.05), t)
+                if k == 14 and b % 4 == 3: add(drums, hat(0.09, open_=True), t)
+            elif k in (0, 8):
+                add(drums, hat(0.035), t)
+            # sub-bass: staccato eighths, octave bounce on the off-beat
+            if k % 2 == 0:
+                m = root + (12 if k in (6, 14) else 0)
+                if c and k % 8: continue
+                d = s16 * (1.7 if not c else 7.5)
+                n = int(d * SR); tt = np.arange(n) / SR
+                env = np.minimum(1, tt / 0.004) * np.minimum(1, (d - tt) / 0.02) * (np.exp(-2.5 * tt) if c else 1)
+                f = midi(m)  # sine + harmonics so the bass line is audible on phone speakers
+                seg = (np.sin(2 * np.pi * f * tt) + 0.45 * np.sin(4 * np.pi * f * tt) + 0.2 * np.sin(6 * np.pi * f * tt)) * env
+                add(bass, seg * (0.17 if not c else 0.12), t)
+            # plucked arpeggio (16ths; calm: sparse eighths, softer and darker)
+            if not c or k % 4 == 0:
+                m = ch[ARP[k]] + 12 + (12 if (k % 8 == 7 and not c) else 0)
+                add(keys, pluck(midi(m), 0.28 if not c else 0.6, 0.15 if not c else 0.1,
+                                duty=0.25, decay=9 if not c else 4, bright=1.0 if not c else 0.5), t)
+            # chord stabs
+            if k in STAB and not c:
+                for m in ch[:3]:
+                    add(keys, pluck(midi(m), 0.22, 0.065, duty=0.5, decay=12, bright=0.8), t)
+            # lead answer phrase every 4th bar
+            if b % 4 == 3 and not c:
+                for kk, m in HOOK:
+                    if kk == k: add(keys, pluck(midi(m), 0.4, 0.13, duty=0.125, decay=5, bright=0.9), t)
+        # calm pad (soft, slow)
+        if is_calm(t0) or is_calm(t0 + bar / 2):
+            n = int(bar * SR); tt = np.arange(n) / SR
+            env = np.minimum(1, tt / 0.4) * np.minimum(1, (bar - tt) / 0.4)
+            pad = sum(np.sin(2 * np.pi * midi(m) * tt) + 0.5 * np.sin(2 * np.pi * midi(m) * 1.005 * tt) for m in ch[:3])
+            mask = np.array([is_calm(t0 + x) for x in tt[::441]]).repeat(441)[:n]
+            add(keys, 0.022 * pad * env * smooth(mask.astype(float), 2205), t0)
+
+    # side-chain "pump" from the kick (classic synth-pop bounce)
+    pump = np.ones(N)
+    for b in range(nbars):
+        for k in (0, 8):
+            t = b * bar + k * s16
+            if t >= T or is_calm(t): continue
+            i = int(t * SR); n = min(int(0.22 * SR), N - i)
+            if n > 0: pump[i:i + n] = np.minimum(pump[i:i + n], 0.55 + 0.45 * (np.arange(n) / n) ** 0.6)
+    music = drums + (bass + keys) * pump
+
+    # ending: last scene's tail resolves on the tonic and fades
+    last_end = T
+    add(music, sum(pluck(midi(m), 1.6, 0.06, duty=0.5, decay=2.2, bright=0.8) for m in (60, 64, 67, 72)),
+        max(0, last_end - 1.7))
+    music *= np.minimum(1, t_all / 0.05) * np.clip((T - t_all) / 1.3, 0, 1)
+
 
 # ---------- sound effects ----------
 sfx = np.zeros(N)
@@ -247,9 +307,43 @@ def sparkle_fx():
     return out
 
 
+def sting_fx():
+    out = np.zeros(int(1.6 * SR)); n = len(out); t = np.arange(n) / SR
+    out += 0.5 * np.sin(2 * np.pi * (45 + 30 * np.exp(-8 * t)) * t) * np.exp(-3.5 * t)      # low boom
+    out += 0.25 * hp_noise(n) * np.exp(-12 * t)                                             # hit
+    for m in (84, 85, 90, 91):                                                              # dissonant cluster
+        out += 0.06 * np.sin(2 * np.pi * midi(m) * t * (1 + 0.003 * np.sin(2 * np.pi * 6 * t))) * np.exp(-2.2 * t)
+    return out
+
+
+def heartbeat_fx():
+    out = np.zeros(int(1.7 * SR))
+    for d, a in ((0, 0.9), (0.22, 0.6), (0.85, 0.9), (1.07, 0.6)):
+        add(out, kick(a), d)
+    return out
+
+
+def creak_fx():
+    n = int(0.9 * SR); t = np.arange(n) / SR
+    f = 180 + 60 * np.sin(2 * np.pi * 1.3 * t) + 25 * np.sin(2 * np.pi * 7 * t)
+    saw = 2 * ((np.cumsum(f) / SR) % 1) - 1
+    grit = (np.floor(t * 45) % 2) * 0.5 + 0.5
+    return 0.18 * saw * grit * np.sin(np.pi * t / t[-1])
+
+
+def swell_fx(dur=1.4):
+    n = int(dur * SR); t = np.arange(n) / SR
+    x = smooth(noise(n), 6) * (t / dur) ** 2.2
+    tone = np.sin(2 * np.pi * np.cumsum(200 + 700 * (t / dur) ** 2) / SR) * (t / dur) ** 3
+    return 0.35 * x + 0.12 * tone
+
+
 # opening: whoosh into a downbeat hit
-add(sfx, whoosh(0.3, 0.4), 0.0)
-add(sfx, 0.25 * hp_noise(int(0.6 * SR)) * np.exp(-6 * np.arange(int(0.6 * SR)) / SR), 0.0)
+if SPOOKY:
+    add(sfx, sting_fx() * 0.8, 0.0)
+else:
+    add(sfx, whoosh(0.3, 0.4), 0.0)
+    add(sfx, 0.25 * hp_noise(int(0.6 * SR)) * np.exp(-6 * np.arange(int(0.6 * SR)) / SR), 0.0)
 # soft whoosh on every scene cut (peak lands on the cut)
 for s in scenes[1:]:
     add(sfx, whoosh(0.34, 0.3), start[s['id']] - 0.2)
@@ -268,6 +362,10 @@ for sid, items in ev.items():
         elif typ == 'ding': add(sfx, ding_fx(), at)
         elif typ == 'sparkle': add(sfx, sparkle_fx(), at)
         elif typ == 'whoosh': add(sfx, whoosh(), at - 0.15)
+        elif typ == 'sting': add(sfx, sting_fx(), at)
+        elif typ == 'heartbeat': add(sfx, heartbeat_fx(), at)
+        elif typ == 'creak': add(sfx, creak_fx(), at)
+        elif typ == 'swell': add(sfx, swell_fx(), at - 1.4)
 
 # levels: music peak 0.5 (the ffmpeg mix ducks it under the voice), sfx peak 0.8
 music *= 0.5 / max(1e-9, np.abs(music).max())

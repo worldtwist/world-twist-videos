@@ -6,11 +6,14 @@ import * as THREE from 'three';
 import '@fontsource/nunito/900.css';
 import timeline from './timeline.json';
 import {SCENES} from './scenes';
-import {World} from './World';
+import {World, Sky} from './World';
+import look from './look.json';
+import {HookTitle} from './HookTitle';
 import {Captions} from './Captions';
 import {Labels} from './Labels';
 import {V3} from './util';
 
+const LOOK = look as {sky?: Sky};
 const scenes = (timeline as any).scenes as {id: string; from: number; frames: number; dur: number}[];
 
 const CameraRig: React.FC<{pos: V3; look: V3; fov?: number}> = ({pos, look, fov = 50}) => {
@@ -37,15 +40,20 @@ export const Video: React.FC = () => {
   const sc = scenes.find((s) => frame >= s.from && frame < s.from + s.frames) ?? scenes[scenes.length - 1];
   const t = (frame - sc.from) / fps;
   const shot = SCENES[sc.id](t);
+  const sky: Sky = shot.sky ?? LOOK.sky ?? 'day';
   return (
     <AbsoluteFill style={{backgroundColor: '#5d9ef0'}}>
       <ThreeCanvas width={width} height={height} shadows flat gl={{antialias: true, preserveDrawingBuffer: true}} camera={{fov: 50, position: [0, 3, 15]}}>
         <CameraRig {...shot.cam} />
-        <World focus={shot.focus} hideTable={sc.id === 'push'} />
+        <World focus={shot.focus} hideTable={sc.id === 'push'} sky={sky} />
         {shot.node}
       </ThreeCanvas>
+      {sky !== 'day' && (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 60% at 50% 42%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.6) 100%)'}} />
+      )}
       <Labels shot={shot} before={SCENES[sc.id](t - 0.6)} after={SCENES[sc.id](t + 0.6)} width={width} height={height} />
       <Captions />
+      <HookTitle />
     </AbsoluteFill>
   );
 };

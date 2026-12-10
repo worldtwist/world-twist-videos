@@ -19,8 +19,8 @@ const Cam: React.FC<{pos: [number, number, number]; look: [number, number, numbe
 export const Lineup: React.FC = () => {
   const f = useCurrentFrame();
   const {width, height} = useVideoConfig();
-  const names = Object.keys(CAST);
-  const exprs: Expr[] = ['smile', 'smug', 'tired', 'grin', 'smile', 'shock', 'laugh', 'mean'];
+  const names = Object.keys(CAST).filter((n) => n !== 'shade');
+  const exprs: Expr[] = f >= 5 ? ['scared', 'scared', 'shock', 'scared', 'scared', 'sus', 'shock', 'scared'] : ['smile', 'sus', 'tired', 'scared', 'grin', 'shock', 'creepy', 'mean'];
   // frame 0: front of all, frame 1: close-up of 4 left, frame 2: close of 4 right, frame 3: back view
   const views: [number, number, number][][] = [
     [[0, 3.6, 24], [0, 3.0, 0]],
@@ -35,11 +35,12 @@ export const Lineup: React.FC = () => {
     <AbsoluteFill>
       <ThreeCanvas width={width} height={height} shadows flat gl={{antialias: true, preserveDrawingBuffer: true}}>
         <Cam pos={v[0]} look={v[1]} />
-        <World focus={[LUNCH[0], 0, LUNCH[2] + 13]} hideTable />
+        <World focus={[LUNCH[0], 0, LUNCH[2] + 13]} hideTable sky={f >= 5 ? 'night' : 'day'} />
         <group position={[LUNCH[0], 0, LUNCH[2] + 13]}>
         {names.map((n, i) => (
           <Blocky key={n} look={CAST[n]} pos={[(i - 3.5) * 3.6, 0, 0]} rotY={f === 4 ? 2.5 : 0} expr={exprs[i]} scale={1} />
         ))}
+        {f >= 5 && <Blocky look={CAST.shade} pos={[-7.2, 0, -3.4]} expr={f === 6 ? 'creepy' : 'smile'} scale={1.3} />}
         </group>
       </ThreeCanvas>
     </AbsoluteFill>

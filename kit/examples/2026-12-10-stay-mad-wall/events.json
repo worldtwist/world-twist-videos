@@ -1,0 +1,15 @@
+{
+ "hook": [{"t": 3.52, "type": "pop"}, {"t": 3.95, "type": "thud"}],
+ "friends": [{"t": 3.12, "type": "pop"}],
+ "fight": [{"t": 0.1, "type": "whoosh"}, {"t": 2.0, "type": "thud"}],
+ "wall1": [{"t": 0.9, "type": "whoosh"}, {"t": 2.32, "type": "pop"}],
+ "taller": [{"t": 0.9, "type": "thud"}, {"t": 1.9, "type": "thud"}, {"t": 2.6, "type": "drop"}],
+ "lunch": [{"type": "calm"}],
+ "leo": [{"type": "calm"}],
+ "missed": [{"type": "calm"}],
+ "knock": [{"t": 0, "type": "calm", "until": 2.5}, {"t": 0.5, "type": "thud"}, {"t": 0.92, "type": "thud"}, {"t": 2.58, "type": "sparkle"}],
+ "too": [{"t": 2.62, "type": "pop"}, {"t": 2.86, "type": "pop"}, {"t": 3.1, "type": "ding"}],
+ "crumble": [{"t": 0.55, "type": "thud"}, {"t": 1.25, "type": "sparkle"}],
+ "hug": [{"t": 0.42, "type": "grow"}],
+ "end": [{"t": 3.37, "type": "ding"}]
+}

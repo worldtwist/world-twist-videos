@@ -6,6 +6,7 @@ import {add, clamp, easeIn, kf, kf3, step, V3} from './util';
 
 export interface Shot {
   cam: {pos: V3; look: V3; fov?: number};
+  sky?: 'day' | 'dusk' | 'night'; // optional per-shot override of src/look.json
   focus: V3;
   node: React.ReactNode;
 }

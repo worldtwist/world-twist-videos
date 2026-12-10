@@ -3,7 +3,7 @@ import React from 'react';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import {rng, V3} from './util';
 
-export type Expr = 'smile' | 'grin' | 'sad' | 'smug' | 'shock' | 'mean' | 'laugh' | 'tired';
+export type Expr = 'smile' | 'grin' | 'sad' | 'smug' | 'shock' | 'mean' | 'laugh' | 'tired' | 'scared' | 'creepy' | 'sus';
 export type Hair = 'messy' | 'swept' | 'bun' | 'cap' | 'ponytail' | 'curly' | 'pigtails' | 'spiky';
 export type Top = 'hoodie' | 'jacket' | 'dress' | 'suspenders' | 'tee' | 'stripes' | 'cardigan' | 'bolt';
 export type Bottom = 'jeans' | 'darkjeans' | 'khaki' | 'black' | 'skirt' | 'longskirt';
@@ -25,6 +25,7 @@ export interface Look {
   glasses?: boolean;
   blush?: boolean;
   lashes?: boolean;
+  glowEyes?: string; // spooky figures: eyes drawn in this colour and glowing, no mouth
 }
 
 export interface Pose {
@@ -47,7 +48,7 @@ const matCache = new Map<string, THREE.Material>();
 export const mat = (color: string) => {
   let m = matCache.get(color);
   if (!m) {
-    m = new THREE.MeshStandardMaterial({color, roughness: 0.62, metalness: 0});
+    m = new THREE.MeshPhysicalMaterial({color, roughness: 0.5, metalness: 0, clearcoat: 0.55, clearcoatRoughness: 0.32});
     matCache.set(color, m);
   }
   return m;
@@ -56,7 +57,7 @@ const hairMat = (color: string) => {
   const k = 'hair' + color;
   let m = matCache.get(k);
   if (!m) {
-    m = new THREE.MeshStandardMaterial({color, roughness: 0.42, metalness: 0});
+    m = new THREE.MeshPhysicalMaterial({color, roughness: 0.36, metalness: 0, clearcoat: 0.7, clearcoatRoughness: 0.25});
     matCache.set(k, m);
   }
   return m;
@@ -84,7 +85,7 @@ const texMatCache = new Map<THREE.Texture, THREE.Material>();
 const texMat = (t: THREE.Texture) => {
   let m = texMatCache.get(t);
   if (!m) {
-    m = new THREE.MeshStandardMaterial({map: t, roughness: 0.66, metalness: 0});
+    m = new THREE.MeshPhysicalMaterial({map: t, roughness: 0.55, metalness: 0, clearcoat: 0.4, clearcoatRoughness: 0.4});
     texMatCache.set(t, m);
   }
   return m;
@@ -495,7 +496,7 @@ const torsoMats = (L: Look) => {
 // ---------------------------------------------------------------- faces
 const faceCache = new Map<string, THREE.Material>();
 const faceMaterial = (expr: Expr, L: Look) => {
-  const key = `${expr}|${L.blush}|${L.glasses}|${L.lashes}`;
+  const key = `${expr}|${L.blush}|${L.glasses}|${L.lashes}|${L.glowEyes}`;
   let m = faceCache.get(key);
   if (m) return m;
   const c = document.createElement('canvas');
@@ -503,7 +504,11 @@ const faceMaterial = (expr: Expr, L: Look) => {
   const g = c.getContext('2d')!;
   g.lineCap = 'round';
   g.lineJoin = 'round';
-  const ink = '#141010';
+  const ink = L.glowEyes ?? '#141010';
+  // features drawn 30% bigger than before so faces read on a phone screen
+  g.translate(128, 132);
+  g.scale(1.3, 1.3);
+  g.translate(-128, -134);
   const EY = 118;
   const EX = [96, 160];
   // eyes
@@ -535,15 +540,60 @@ const faceMaterial = (expr: Expr, L: Look) => {
       g.moveTo(x - 14, EY + 1);
       g.lineTo(x + 14, EY + 1);
       g.stroke();
+    } else if (expr === 'scared') {
+      // big white eyes, tiny shaking pupils
+      g.fillStyle = '#ffffff';
+      g.beginPath();
+      g.ellipse(x, EY, 17, 20, 0, 0, Math.PI * 2);
+      g.fill();
+      g.lineWidth = 5;
+      g.stroke();
+      g.fillStyle = ink;
+      g.beginPath();
+      g.arc(x + s * 2, EY + 2, 5.5, 0, Math.PI * 2);
+      g.fill();
+    } else if (expr === 'creepy') {
+      // flat, staring eyes
+      g.beginPath();
+      g.ellipse(x, EY + 2, 12, 12, 0, 0, Math.PI * 2);
+      g.fill();
+      g.fillStyle = '#ffffff';
+      g.beginPath();
+      g.arc(x, EY + 2, 2.4, 0, Math.PI * 2);
+      g.fill();
+      g.fillStyle = ink;
+      g.lineWidth = 6;
+      g.beginPath();
+      g.moveTo(x - 15, EY - 6);
+      g.lineTo(x + 15, EY - 6);
+      g.stroke();
+    } else if (expr === 'sus') {
+      // narrowed eyes glancing sideways
+      g.fillStyle = '#ffffff';
+      g.beginPath();
+      g.ellipse(x, EY + 3, 14, 9, 0, 0, Math.PI * 2);
+      g.fill();
+      g.fillStyle = ink;
+      g.beginPath();
+      g.arc(x + 7, EY + 4, 7, 0, Math.PI * 2);
+      g.fill();
+      g.lineWidth = 6;
+      g.beginPath();
+      g.moveTo(x - 16, EY - 5);
+      g.lineTo(x + 16, EY - 3);
+      g.stroke();
     } else {
-      const ry = expr === 'shock' ? 17 : 14;
-      const rx = expr === 'shock' ? 11 : 9;
+      const ry = expr === 'shock' ? 20 : 17;
+      const rx = expr === 'shock' ? 13.5 : 11.5;
       g.beginPath();
       g.ellipse(x, EY, rx, ry, 0, 0, Math.PI * 2);
       g.fill();
       g.fillStyle = '#ffffff';
       g.beginPath();
-      g.arc(x - 3, EY - 6, 3.6, 0, Math.PI * 2);
+      g.arc(x - 4, EY - 7, 4.6, 0, Math.PI * 2);
+      g.fill();
+      g.beginPath();
+      g.arc(x + 4, EY + 7, 2.2, 0, Math.PI * 2);
       g.fill();
     }
     if (L.lashes && expr !== 'laugh' && expr !== 'grin') {
@@ -567,9 +617,15 @@ const faceMaterial = (expr: Expr, L: Look) => {
     } else if (expr === 'smug') {
       g.moveTo(x - s * 14, EY - 22);
       g.lineTo(x + s * 15, EY - 24);
-    } else if (expr === 'sad' || expr === 'tired') {
-      g.moveTo(x - s * 14, EY - 28);
-      g.lineTo(x + s * 15, EY - 17);
+    } else if (expr === 'sad' || expr === 'tired' || expr === 'scared') {
+      g.moveTo(x - s * 14, EY - (expr === 'scared' ? 34 : 28));
+      g.lineTo(x + s * 15, EY - (expr === 'scared' ? 26 : 17));
+    } else if (expr === 'sus') {
+      g.moveTo(x - s * 15, EY - 16);
+      g.lineTo(x + s * 15, EY - 20);
+    } else if (expr === 'creepy') {
+      g.moveTo(x - s * 14, EY - 20);
+      g.lineTo(x + s * 15, EY - 22);
     } else if (expr === 'shock') {
       g.arc(x, EY - 22, 14, Math.PI * 1.15, Math.PI * 1.85);
     } else {
@@ -577,7 +633,7 @@ const faceMaterial = (expr: Expr, L: Look) => {
     }
     g.stroke();
   });
-  if (L.blush || expr === 'laugh' || expr === 'grin') {
+  if (!L.glowEyes && (L.blush || expr === 'laugh' || expr === 'grin')) {
     g.fillStyle = 'rgba(255,105,120,0.38)';
     g.beginPath();
     g.ellipse(74, 150, 15, 8, 0, 0, Math.PI * 2);
@@ -585,6 +641,7 @@ const faceMaterial = (expr: Expr, L: Look) => {
     g.fill();
   }
   // mouth
+  if (L.glowEyes && expr !== 'creepy') g.globalAlpha = 0;
   g.strokeStyle = ink;
   g.fillStyle = ink;
   g.lineWidth = 6;
@@ -619,6 +676,33 @@ const faceMaterial = (expr: Expr, L: Look) => {
     g.beginPath();
     g.ellipse(128, MY + 6, 9, 12, 0, 0, Math.PI * 2);
     g.fill();
+  } else if (expr === 'scared') {
+    // wobbly open mouth
+    g.beginPath();
+    g.moveTo(104, MY + 8);
+    for (let i = 0; i <= 8; i++) g.lineTo(104 + i * 6, MY + 8 + (i % 2 ? -5 : 4));
+    g.stroke();
+  } else if (expr === 'creepy') {
+    // too-wide grin
+    g.beginPath();
+    g.moveTo(78, MY - 10);
+    g.quadraticCurveTo(128, MY + 34, 178, MY - 10);
+    g.quadraticCurveTo(128, MY + 12, 78, MY - 10);
+    g.fill();
+    g.strokeStyle = '#ffffff';
+    g.lineWidth = 3;
+    for (let i = 1; i < 8; i++) {
+      const xx = 78 + i * 12.5;
+      g.beginPath();
+      g.moveTo(xx, MY - 6 + Math.abs(i - 4) * -1.5);
+      g.lineTo(xx, MY + 12 - Math.abs(i - 4) * 3);
+      g.stroke();
+    }
+  } else if (expr === 'sus') {
+    g.beginPath();
+    g.moveTo(110, MY + 6);
+    g.lineTo(146, MY + 2);
+    g.stroke();
   }
   if (L.glasses) {
     g.strokeStyle = '#151515';
@@ -637,6 +721,11 @@ const faceMaterial = (expr: Expr, L: Look) => {
   t.colorSpace = THREE.SRGBColorSpace;
   t.anisotropy = 8;
   m = new THREE.MeshStandardMaterial({map: t, transparent: true, roughness: 0.6, polygonOffset: true, polygonOffsetFactor: -2});
+  if (L.glowEyes) {
+    (m as THREE.MeshStandardMaterial).emissive = new THREE.Color('#ffffff');
+    (m as THREE.MeshStandardMaterial).emissiveMap = t;
+    (m as THREE.MeshStandardMaterial).emissiveIntensity = 2.2;
+  }
   faceCache.set(key, m);
   return m;
 };
@@ -871,7 +960,7 @@ export const Blocky: React.FC<CharProps> = ({look: L, pos, rotY = 0, scale = 1, 
           {boxR && <LunchBox />}
         </group>
         <Mesh g={G.box} m={skinM} p={[0, 4.06, 0]} s={[0.6, 0.2, 0.5]} />
-        <group position={[0, 4.72, 0]} rotation={[pose.headNod ?? 0, pose.headTurn ?? 0, pose.headTilt ?? 0]}>
+        <group position={[0, 4.8, 0]} rotation={[pose.headNod ?? 0, pose.headTurn ?? 0, pose.headTilt ?? 0]} scale={1.12}>
           <Mesh g={G.head} m={skinM} />
           <mesh geometry={G.face} material={faceMaterial(expr, L)} position={[0, -0.04, 0.636]} />
           <HairPiece L={L} />
@@ -890,5 +979,7 @@ export const CAST: Record<string, Look> = {
   mia: {key: 'mia', skin: '#f6d6bd', top: 'dress', c1: '#ffc6dd', c2: '#e2324a', bottom: 'skirt', socks: '#ffb3cf', shoes: '#c81e3a', hair: 'ponytail', hairColor: '#f2c94c', accent: '#ff5fa2', lashes: true, blush: true},
   sam: {key: 'sam', skin: '#8a5a3c', top: 'suspenders', c1: '#f7f7f7', c2: '#e3262e', bottom: 'khaki', shoes: '#3b2a20', hair: 'curly', hairColor: '#1a1412', glasses: true},
   zoe: {key: 'zoe', skin: '#efc6a2', top: 'stripes', c1: '#2f9e4a', c2: '#1d6b33', bottom: 'darkjeans', shoes: '#f4f4f4', hair: 'pigtails', hairColor: '#5b2d8e', lashes: true, longSleeves: true},
+  // spooky figure (a living shadow / stranger): all dark, glowing eyes; use expr 'smile' (eyes only) or 'creepy' (grin)
+  shade: {key: 'shade', skin: '#121218', top: 'tee', c1: '#15151c', c2: '#15151c', bottom: 'black', shoes: '#0c0c10', hair: 'swept', hairColor: '#0e0e14', glowEyes: '#e8f4ff'},
   ben: {key: 'ben', skin: '#e4b48c', top: 'bolt', c1: '#7a4fe0', c2: '#ffd23f', bottom: 'darkjeans', shoes: '#f4f4f4', hair: 'spiky', hairColor: '#c9582a'},
 };
