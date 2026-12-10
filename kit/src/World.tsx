@@ -174,7 +174,8 @@ const windowNight = new THREE.MeshStandardMaterial({color: '#ffcf6e', emissive: 
 
 /** street lamps along the sidewalk and around the lunch area (dusk / night only) */
 const LAMPS: V3[] = [
-  ...Array.from({length: 16}, (_, k) => [3.7, 0, 8 - k * 13] as V3),
+  // (no lamp at z=-44: it stood in the path to the house at z=-45)
+  ...Array.from({length: 16}, (_, k) => [3.7, 0, 8 - k * 13] as V3).filter((_, k) => k !== 4),
   [LUNCH[0] - 6.5, 0, LUNCH[2] + 10],
   [LUNCH[0] + 6.5, 0, LUNCH[2] + 10],
 ];

@@ -1,0 +1,11 @@
+[
+ {"id":"hook",   "text":"In this world... every night at nine, the fog comes. And it takes anyone still outside."},
+ {"id":"bully",  "text":"Max, the town bully, just laughed."},
+ {"id":"block",  "text":"Just before nine, he blocked the new kid's way home."},
+ {"id":"fog",    "text":"Then the fog came."},
+ {"id":"trip",   "text":"Max ran... tripped... and the fog crawled over his feet."},
+ {"id":"doors",  "text":"Every door slammed shut. Except one."},
+ {"id":"save",   "text":"The new kid ran back, pulled Max up, and pushed him through the door."},
+ {"id":"taken",  "text":"The door closed. And the fog took the new kid instead."},
+ {"id":"end",    "text":"Now every night at nine, Max leaves his door open... just a crack."}
+]

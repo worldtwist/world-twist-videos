@@ -1,0 +1,1170 @@
+{
+ "title": "In this world... every night at nine, the fog comes. And it takes anyone still outside.",
+ "fps": 30,
+ "frames": 946,
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "frames": 164,
+   "start": 0.0,
+   "dur": 5.467,
+   "wordsLocal": [
+    {
+     "w": "In",
+     "s": 0.09
+    },
+    {
+     "w": "this",
+     "s": 0.17
+    },
+    {
+     "w": "world",
+     "s": 0.4
+    },
+    {
+     "w": "every",
+     "s": 1.25
+    },
+    {
+     "w": "night",
+     "s": 1.34
+    },
+    {
+     "w": "at",
+     "s": 1.63
+    },
+    {
+     "w": "nine",
+     "s": 1.74
+    },
+    {
+     "w": "the",
+     "s": 2.15
+    },
+    {
+     "w": "fog",
+     "s": 2.44
+    },
+    {
+     "w": "comes",
+     "s": 2.73
+    },
+    {
+     "w": "And",
+     "s": 3.23
+    },
+    {
+     "w": "it",
+     "s": 3.4
+    },
+    {
+     "w": "takes",
+     "s": 3.54
+    },
+    {
+     "w": "anyone",
+     "s": 4.13
+    },
+    {
+     "w": "still",
+     "s": 4.17
+    },
+    {
+     "w": "outside",
+     "s": 4.41
+    }
+   ]
+  },
+  {
+   "id": "bully",
+   "from": 164,
+   "frames": 66,
+   "start": 5.467,
+   "dur": 2.2,
+   "wordsLocal": [
+    {
+     "w": "Max",
+     "s": 0.11
+    },
+    {
+     "w": "the",
+     "s": 0.24
+    },
+    {
+     "w": "town",
+     "s": 0.42
+    },
+    {
+     "w": "bully",
+     "s": 0.66
+    },
+    {
+     "w": "just",
+     "s": 0.97
+    },
+    {
+     "w": "laughed",
+     "s": 1.2
+    }
+   ]
+  },
+  {
+   "id": "block",
+   "from": 230,
+   "frames": 92,
+   "start": 7.667,
+   "dur": 3.067,
+   "wordsLocal": [
+    {
+     "w": "Just",
+     "s": 0.1
+    },
+    {
+     "w": "before",
+     "s": 0.3
+    },
+    {
+     "w": "nine",
+     "s": 0.65
+    },
+    {
+     "w": "he",
+     "s": 1.09
+    },
+    {
+     "w": "blocked",
+     "s": 1.13
+    },
+    {
+     "w": "the",
+     "s": 1.52
+    },
+    {
+     "w": "new",
+     "s": 1.68
+    },
+    {
+     "w": "kid's",
+     "s": 1.84
+    },
+    {
+     "w": "way",
+     "s": 2.11
+    },
+    {
+     "w": "home",
+     "s": 2.27
+    }
+   ]
+  },
+  {
+   "id": "fog",
+   "from": 322,
+   "frames": 57,
+   "start": 10.733,
+   "dur": 1.9,
+   "wordsLocal": [
+    {
+     "w": "Then",
+     "s": 0.13
+    },
+    {
+     "w": "the",
+     "s": 0.45
+    },
+    {
+     "w": "fog",
+     "s": 0.55
+    },
+    {
+     "w": "came",
+     "s": 0.75
+    }
+   ]
+  },
+  {
+   "id": "trip",
+   "from": 379,
+   "frames": 103,
+   "start": 12.633,
+   "dur": 3.433,
+   "wordsLocal": [
+    {
+     "w": "Max",
+     "s": 0.11
+    },
+    {
+     "w": "ran",
+     "s": 0.31
+    },
+    {
+     "w": "tripped",
+     "s": 0.67
+    },
+    {
+     "w": "and",
+     "s": 1.41
+    },
+    {
+     "w": "the",
+     "s": 1.52
+    },
+    {
+     "w": "fog",
+     "s": 1.66
+    },
+    {
+     "w": "crawled",
+     "s": 1.8
+    },
+    {
+     "w": "over",
+     "s": 2.14
+    },
+    {
+     "w": "his",
+     "s": 2.33
+    },
+    {
+     "w": "feet",
+     "s": 2.47
+    }
+   ]
+  },
+  {
+   "id": "doors",
+   "from": 482,
+   "frames": 78,
+   "start": 16.067,
+   "dur": 2.6,
+   "wordsLocal": [
+    {
+     "w": "Every",
+     "s": 0.1
+    },
+    {
+     "w": "door",
+     "s": 0.4
+    },
+    {
+     "w": "slammed",
+     "s": 0.67
+    },
+    {
+     "w": "shut",
+     "s": 1.42
+    },
+    {
+     "w": "Except",
+     "s": 1.42
+    },
+    {
+     "w": "one",
+     "s": 1.83
+    }
+   ]
+  },
+  {
+   "id": "save",
+   "from": 560,
+   "frames": 120,
+   "start": 18.667,
+   "dur": 4.0,
+   "wordsLocal": [
+    {
+     "w": "The",
+     "s": 0.11
+    },
+    {
+     "w": "new",
+     "s": 0.28
+    },
+    {
+     "w": "kid",
+     "s": 0.51
+    },
+    {
+     "w": "ran",
+     "s": 0.72
+    },
+    {
+     "w": "back",
+     "s": 0.94
+    },
+    {
+     "w": "pulled",
+     "s": 1.43
+    },
+    {
+     "w": "Max",
+     "s": 1.83
+    },
+    {
+     "w": "up",
+     "s": 2.05
+    },
+    {
+     "w": "and",
+     "s": 2.22
+    },
+    {
+     "w": "pushed",
+     "s": 2.38
+    },
+    {
+     "w": "him",
+     "s": 2.66
+    },
+    {
+     "w": "through",
+     "s": 2.74
+    },
+    {
+     "w": "the",
+     "s": 3.02
+    },
+    {
+     "w": "door",
+     "s": 3.14
+    }
+   ]
+  },
+  {
+   "id": "taken",
+   "from": 680,
+   "frames": 109,
+   "start": 22.667,
+   "dur": 3.633,
+   "wordsLocal": [
+    {
+     "w": "The",
+     "s": 0.11
+    },
+    {
+     "w": "door",
+     "s": 0.26
+    },
+    {
+     "w": "closed",
+     "s": 0.53
+    },
+    {
+     "w": "And",
+     "s": 1.13
+    },
+    {
+     "w": "the",
+     "s": 1.25
+    },
+    {
+     "w": "fog",
+     "s": 1.4
+    },
+    {
+     "w": "took",
+     "s": 1.55
+    },
+    {
+     "w": "the",
+     "s": 1.75
+    },
+    {
+     "w": "new",
+     "s": 1.91
+    },
+    {
+     "w": "kid",
+     "s": 2.09
+    },
+    {
+     "w": "instead",
+     "s": 2.21
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "from": 789,
+   "frames": 157,
+   "start": 26.3,
+   "dur": 5.233,
+   "wordsLocal": [
+    {
+     "w": "Now",
+     "s": 0.11
+    },
+    {
+     "w": "every",
+     "s": 0.24
+    },
+    {
+     "w": "night",
+     "s": 0.54
+    },
+    {
+     "w": "at",
+     "s": 0.84
+    },
+    {
+     "w": "nine",
+     "s": 0.96
+    },
+    {
+     "w": "Max",
+     "s": 1.27
+    },
+    {
+     "w": "leaves",
+     "s": 1.53
+    },
+    {
+     "w": "his",
+     "s": 1.98
+    },
+    {
+     "w": "door",
+     "s": 2.21
+    },
+    {
+     "w": "open",
+     "s": 2.51
+    },
+    {
+     "w": "just",
+     "s": 2.95
+    },
+    {
+     "w": "a",
+     "s": 3.17
+    },
+    {
+     "w": "crack",
+     "s": 3.18
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "s": 0.09,
+   "e": 0.17,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "this",
+   "s": 0.17,
+   "e": 0.4,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "world",
+   "s": 0.4,
+   "e": 1.0,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "every",
+   "s": 1.25,
+   "e": 1.34,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "night",
+   "s": 1.34,
+   "e": 1.63,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "at",
+   "s": 1.63,
+   "e": 1.74,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "nine",
+   "s": 1.74,
+   "e": 2.15,
+   "k": "y",
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "the",
+   "s": 2.15,
+   "e": 2.44,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "fog",
+   "s": 2.44,
+   "e": 2.73,
+   "k": "p",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "comes",
+   "s": 2.73,
+   "e": 3.23,
+   "k": null,
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "And",
+   "s": 3.23,
+   "e": 3.4,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "it",
+   "s": 3.4,
+   "e": 3.54,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "takes",
+   "s": 3.54,
+   "e": 4.13,
+   "k": "r",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "anyone",
+   "s": 4.13,
+   "e": 4.17,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "still",
+   "s": 4.17,
+   "e": 4.41,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "outside",
+   "s": 4.41,
+   "e": 5.02,
+   "k": "r",
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "Max",
+   "s": 5.577,
+   "e": 5.707,
+   "k": null,
+   "end": true,
+   "scene": "bully"
+  },
+  {
+   "w": "the",
+   "s": 5.707,
+   "e": 5.887,
+   "k": null,
+   "end": false,
+   "scene": "bully"
+  },
+  {
+   "w": "town",
+   "s": 5.887,
+   "e": 6.127,
+   "k": null,
+   "end": false,
+   "scene": "bully"
+  },
+  {
+   "w": "bully",
+   "s": 6.127,
+   "e": 6.437,
+   "k": "r",
+   "end": true,
+   "scene": "bully"
+  },
+  {
+   "w": "just",
+   "s": 6.437,
+   "e": 6.667,
+   "k": null,
+   "end": false,
+   "scene": "bully"
+  },
+  {
+   "w": "laughed",
+   "s": 6.667,
+   "e": 7.377,
+   "k": "r",
+   "end": true,
+   "scene": "bully"
+  },
+  {
+   "w": "Just",
+   "s": 7.767,
+   "e": 7.967,
+   "k": null,
+   "end": false,
+   "scene": "block"
+  },
+  {
+   "w": "before",
+   "s": 7.967,
+   "e": 8.317,
+   "k": null,
+   "end": false,
+   "scene": "block"
+  },
+  {
+   "w": "nine",
+   "s": 8.317,
+   "e": 8.757,
+   "k": "y",
+   "end": true,
+   "scene": "block"
+  },
+  {
+   "w": "he",
+   "s": 8.757,
+   "e": 8.797,
+   "k": null,
+   "end": false,
+   "scene": "block"
+  },
+  {
+   "w": "blocked",
+   "s": 8.797,
+   "e": 9.187,
+   "k": "r",
+   "end": false,
+   "scene": "block"
+  },
+  {
+   "w": "the",
+   "s": 9.187,
+   "e": 9.347,
+   "k": null,
+   "end": false,
+   "scene": "block"
+  },
+  {
+   "w": "new",
+   "s": 9.347,
+   "e": 9.507,
+   "k": null,
+   "end": false,
+   "scene": "block"
+  },
+  {
+   "w": "kid's",
+   "s": 9.507,
+   "e": 9.777,
+   "k": null,
+   "end": false,
+   "scene": "block"
+  },
+  {
+   "w": "way",
+   "s": 9.777,
+   "e": 9.937,
+   "k": null,
+   "end": false,
+   "scene": "block"
+  },
+  {
+   "w": "home",
+   "s": 9.937,
+   "e": 10.367,
+   "k": null,
+   "end": true,
+   "scene": "block"
+  },
+  {
+   "w": "Then",
+   "s": 10.863,
+   "e": 11.183,
+   "k": null,
+   "end": false,
+   "scene": "fog"
+  },
+  {
+   "w": "the",
+   "s": 11.183,
+   "e": 11.283,
+   "k": null,
+   "end": false,
+   "scene": "fog"
+  },
+  {
+   "w": "fog",
+   "s": 11.283,
+   "e": 11.483,
+   "k": "p",
+   "end": false,
+   "scene": "fog"
+  },
+  {
+   "w": "came",
+   "s": 11.483,
+   "e": 11.793,
+   "k": null,
+   "end": true,
+   "scene": "fog"
+  },
+  {
+   "w": "Max",
+   "s": 12.743,
+   "e": 12.943,
+   "k": null,
+   "end": false,
+   "scene": "trip"
+  },
+  {
+   "w": "ran",
+   "s": 12.943,
+   "e": 13.303,
+   "k": null,
+   "end": false,
+   "scene": "trip"
+  },
+  {
+   "w": "tripped",
+   "s": 13.303,
+   "e": 14.043,
+   "k": "r",
+   "end": false,
+   "scene": "trip"
+  },
+  {
+   "w": "and",
+   "s": 14.043,
+   "e": 14.153,
+   "k": null,
+   "end": false,
+   "scene": "trip"
+  },
+  {
+   "w": "the",
+   "s": 14.153,
+   "e": 14.293,
+   "k": null,
+   "end": false,
+   "scene": "trip"
+  },
+  {
+   "w": "fog",
+   "s": 14.293,
+   "e": 14.433,
+   "k": "p",
+   "end": false,
+   "scene": "trip"
+  },
+  {
+   "w": "crawled",
+   "s": 14.433,
+   "e": 14.773,
+   "k": "p",
+   "end": false,
+   "scene": "trip"
+  },
+  {
+   "w": "over",
+   "s": 14.773,
+   "e": 14.963,
+   "k": null,
+   "end": false,
+   "scene": "trip"
+  },
+  {
+   "w": "his",
+   "s": 14.963,
+   "e": 15.103,
+   "k": null,
+   "end": false,
+   "scene": "trip"
+  },
+  {
+   "w": "feet",
+   "s": 15.103,
+   "e": 15.493,
+   "k": null,
+   "end": true,
+   "scene": "trip"
+  },
+  {
+   "w": "Every",
+   "s": 16.167,
+   "e": 16.467,
+   "k": null,
+   "end": false,
+   "scene": "doors"
+  },
+  {
+   "w": "door",
+   "s": 16.467,
+   "e": 16.737,
+   "k": "y",
+   "end": false,
+   "scene": "doors"
+  },
+  {
+   "w": "slammed",
+   "s": 16.737,
+   "e": 17.487,
+   "k": "r",
+   "end": false,
+   "scene": "doors"
+  },
+  {
+   "w": "shut",
+   "s": 17.487,
+   "e": 17.487,
+   "k": null,
+   "end": true,
+   "scene": "doors"
+  },
+  {
+   "w": "Except",
+   "s": 17.487,
+   "e": 17.897,
+   "k": "y",
+   "end": false,
+   "scene": "doors"
+  },
+  {
+   "w": "one",
+   "s": 17.897,
+   "e": 18.127,
+   "k": "y",
+   "end": true,
+   "scene": "doors"
+  },
+  {
+   "w": "The",
+   "s": 18.777,
+   "e": 18.947,
+   "k": null,
+   "end": false,
+   "scene": "save"
+  },
+  {
+   "w": "new",
+   "s": 18.947,
+   "e": 19.177,
+   "k": null,
+   "end": false,
+   "scene": "save"
+  },
+  {
+   "w": "kid",
+   "s": 19.177,
+   "e": 19.387,
+   "k": null,
+   "end": false,
+   "scene": "save"
+  },
+  {
+   "w": "ran",
+   "s": 19.387,
+   "e": 19.607,
+   "k": null,
+   "end": false,
+   "scene": "save"
+  },
+  {
+   "w": "back",
+   "s": 19.607,
+   "e": 20.097,
+   "k": null,
+   "end": true,
+   "scene": "save"
+  },
+  {
+   "w": "pulled",
+   "s": 20.097,
+   "e": 20.497,
+   "k": "g",
+   "end": false,
+   "scene": "save"
+  },
+  {
+   "w": "Max",
+   "s": 20.497,
+   "e": 20.717,
+   "k": null,
+   "end": false,
+   "scene": "save"
+  },
+  {
+   "w": "up",
+   "s": 20.717,
+   "e": 20.887,
+   "k": null,
+   "end": true,
+   "scene": "save"
+  },
+  {
+   "w": "and",
+   "s": 20.887,
+   "e": 21.047,
+   "k": null,
+   "end": false,
+   "scene": "save"
+  },
+  {
+   "w": "pushed",
+   "s": 21.047,
+   "e": 21.327,
+   "k": "g",
+   "end": false,
+   "scene": "save"
+  },
+  {
+   "w": "him",
+   "s": 21.327,
+   "e": 21.407,
+   "k": null,
+   "end": false,
+   "scene": "save"
+  },
+  {
+   "w": "through",
+   "s": 21.407,
+   "e": 21.687,
+   "k": null,
+   "end": false,
+   "scene": "save"
+  },
+  {
+   "w": "the",
+   "s": 21.687,
+   "e": 21.807,
+   "k": null,
+   "end": false,
+   "scene": "save"
+  },
+  {
+   "w": "door",
+   "s": 21.807,
+   "e": 22.027,
+   "k": "y",
+   "end": true,
+   "scene": "save"
+  },
+  {
+   "w": "The",
+   "s": 22.777,
+   "e": 22.927,
+   "k": null,
+   "end": false,
+   "scene": "taken"
+  },
+  {
+   "w": "door",
+   "s": 22.927,
+   "e": 23.197,
+   "k": "y",
+   "end": false,
+   "scene": "taken"
+  },
+  {
+   "w": "closed",
+   "s": 23.197,
+   "e": 23.797,
+   "k": null,
+   "end": true,
+   "scene": "taken"
+  },
+  {
+   "w": "And",
+   "s": 23.797,
+   "e": 23.917,
+   "k": null,
+   "end": false,
+   "scene": "taken"
+  },
+  {
+   "w": "the",
+   "s": 23.917,
+   "e": 24.067,
+   "k": null,
+   "end": false,
+   "scene": "taken"
+  },
+  {
+   "w": "fog",
+   "s": 24.067,
+   "e": 24.217,
+   "k": "p",
+   "end": false,
+   "scene": "taken"
+  },
+  {
+   "w": "took",
+   "s": 24.217,
+   "e": 24.417,
+   "k": "r",
+   "end": false,
+   "scene": "taken"
+  },
+  {
+   "w": "the",
+   "s": 24.417,
+   "e": 24.577,
+   "k": null,
+   "end": false,
+   "scene": "taken"
+  },
+  {
+   "w": "new",
+   "s": 24.577,
+   "e": 24.757,
+   "k": null,
+   "end": false,
+   "scene": "taken"
+  },
+  {
+   "w": "kid",
+   "s": 24.757,
+   "e": 24.877,
+   "k": null,
+   "end": false,
+   "scene": "taken"
+  },
+  {
+   "w": "instead",
+   "s": 24.877,
+   "e": 25.467,
+   "k": "r",
+   "end": true,
+   "scene": "taken"
+  },
+  {
+   "w": "Now",
+   "s": 26.41,
+   "e": 26.54,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "every",
+   "s": 26.54,
+   "e": 26.84,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "night",
+   "s": 26.84,
+   "e": 27.14,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "at",
+   "s": 27.14,
+   "e": 27.26,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "nine",
+   "s": 27.26,
+   "e": 27.57,
+   "k": "y",
+   "end": true,
+   "scene": "end"
+  },
+  {
+   "w": "Max",
+   "s": 27.57,
+   "e": 27.83,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "leaves",
+   "s": 27.83,
+   "e": 28.28,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "his",
+   "s": 28.28,
+   "e": 28.51,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "door",
+   "s": 28.51,
+   "e": 28.81,
+   "k": "y",
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "open",
+   "s": 28.81,
+   "e": 29.25,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "just",
+   "s": 29.25,
+   "e": 29.47,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "a",
+   "s": 29.47,
+   "e": 29.48,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "crack",
+   "s": 29.48,
+   "e": 29.86,
+   "k": "y",
+   "end": true,
+   "scene": "end"
+  }
+ ]
+}

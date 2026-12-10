@@ -68,7 +68,10 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
    flashback). Characters stay readable at night (lamps + moonlight); still check the stills.
    Spooky tools: expressions `scared`, `creepy` (too-wide grin), `sus` (side glance) on top of the old ones;
    `CAST.shade` = a dark figure with glowing eyes (expr `smile` = eyes only, `creepy` = glowing grin) for living
-   shadows, strangers, "something behind you". `kit/examples/2026-12-10-stay-mad-wall/` has a brick `Wall`
+   shadows, strangers, "something behind you". Any Look can get `glowEyes` (e.g. a pale "taken" version of a kid).
+   The fog example has `FogBank` (a rolling fog wall built from sprites), `Swallow` (fog closing in on one spot) and
+   a `Door` that opens and glows; keep fog BEHIND the characters and away from the camera or it washes the frame out.
+   The lamp at z=-44 was removed (it blocked the path to the house at z=-45). `kit/examples/2026-12-10-stay-mad-wall/` has a brick `Wall`
    that grows row by row and crumbles (good template for any growing/vanishing prop).
    The hook line is shown automatically in big text at the top for the whole first scene (`HookTitle.tsx`,
    text = first line of script.json via `build_timeline.py` → `timeline.title`).
@@ -113,12 +116,19 @@ viewer left at ~20 s of 53 s (TikTok 10–15 s), so most people never saw the tw
 - **25–35 seconds, 8–10 short lines** (at speed 1.3). Every line moves the story; no slow establishing shots.
 - **Second 0 shows the strange thing happening** (mid-action, already weird) while the hook line is said; the hook
   is also on screen in big text. The first line is the rule: "In this world… <rule>." in ≤ 3 seconds.
-- **Spooky mystery tone**: night or dusk, an eerie rule, rising tension, a creepy reveal, and a twist in the last
-  2–3 seconds — ideally an open or unsettling ending that makes people comment or rewatch ("…and it's still waiting").
+- **Spooky mystery tone**: night or dusk, an eerie rule, rising tension, a creepy reveal.
+- **The ending, EVERY video (owner's rule, 2026-12-10): the hero sacrifices himself.** The monster / curse comes to
+  take someone, and the hero gives himself up to save the others — his friends, everyone, or even the bully who was
+  mean to him (the strongest version). He is *taken* (swallowed by the fog, pulled into the shadows, frozen,
+  vanishes…), never hurt on screen. The last shot is creepy-sad and makes people comment or rewatch: something of
+  him left behind, his glowing eyes in the dark, a door left open for him. Example: `kit/examples/2026-12-10-fog-takes/`
+  (every night at nine the fog takes anyone outside; the new kid saves Max, his bully, and the fog takes him instead).
+- **Change everything else every time**: a new rule, a new monster (never reuse one from stories.md: the shadow that
+  steps closer and the nine o'clock fog are used), a new setting, a different hero and a different person saved.
 - **Child-safe line (YouTube removes scary videos that use kid-style cartoon characters if they cross it):** no
-  blood, injury, weapons, violence, death, kidnapping, or anyone being hurt; scares come from mystery, shadows,
-  glowing eyes, things moving on their own, things that get closer, rules with consequences. No real brands,
-  people or copyrighted characters; never use the word Roblox.
+  blood, injury, weapons, violence or on-screen death; being taken is a magical vanish, never pain. Scares come from
+  mystery, shadows, fog, glowing eyes, things moving on their own, things that get closer, rules with consequences.
+  No real brands, people or copyrighted characters; never use the word Roblox.
 - Don't reuse the "Max is mean → shrinks → learns a lesson" plot (used ~10 times, weakest retention). Vary the hero
   and the kind of twist.
 - Captions, titles and the first frame must make sense with the sound off.
