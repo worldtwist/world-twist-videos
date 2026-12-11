@@ -71,6 +71,11 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
    shadows, strangers, "something behind you". Any Look can get `glowEyes` (e.g. a pale "taken" version of a kid).
    The fog example has `FogBank` (a rolling fog wall built from sprites), `Swallow` (fog closing in on one spot) and
    a `Door` that opens and glows; keep fog BEHIND the characters and away from the camera or it washes the frame out.
+   `kit/examples/2026-12-11-snowman-blink/` has a blocky `Snowman` (glowing eyes, creepy grin, glasses option),
+   snow on the ground + falling flakes (`snowy()` wrapper), `SnowPuff`, and uses two Shot fields that every scene can set:
+   `dark` (0..1: every street lamp and window goes out and the light dims, for "the lights went out") and `black`
+   (a black frame over the picture, e.g. a blink). Its camera notes: the frame is narrow (≈29° wide), so look slightly
+   below the heads to keep faces above the captions; in scene 1 keep the monster's face below the hook title (~top 30%).
    The lamp at z=-44 was removed (it blocked the path to the house at z=-45). `kit/examples/2026-12-10-stay-mad-wall/` has a brick `Wall`
    that grows row by row and crumbles (good template for any growing/vanishing prop).
    The hook line is shown automatically in big text at the top for the whole first scene (`HookTitle.tsx`,
@@ -124,7 +129,7 @@ viewer left at ~20 s of 53 s (TikTok 10–15 s), so most people never saw the tw
   him left behind, his glowing eyes in the dark, a door left open for him. Example: `kit/examples/2026-12-10-fog-takes/`
   (every night at nine the fog takes anyone outside; the new kid saves Max, his bully, and the fog takes him instead).
 - **Change everything else every time**: a new rule, a new monster (never reuse one from stories.md: the shadow that
-  steps closer and the nine o'clock fog are used), a new setting, a different hero and a different person saved.
+  steps closer, the nine o'clock fog and the snowman that moves when nobody looks are used), a new setting, a different hero and a different person saved.
 - **Child-safe line (YouTube removes scary videos that use kid-style cartoon characters if they cross it):** no
   blood, injury, weapons, violence or on-screen death; being taken is a magical vanish, never pain. Scares come from
   mystery, shadows, fog, glowing eyes, things moving on their own, things that get closer, rules with consequences.

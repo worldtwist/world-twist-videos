@@ -45,12 +45,13 @@ export const Video: React.FC = () => {
     <AbsoluteFill style={{backgroundColor: '#5d9ef0'}}>
       <ThreeCanvas width={width} height={height} shadows flat gl={{antialias: true, preserveDrawingBuffer: true}} camera={{fov: 50, position: [0, 3, 15]}}>
         <CameraRig {...shot.cam} />
-        <World focus={shot.focus} hideTable={sc.id === 'push'} sky={sky} />
+        <World focus={shot.focus} hideTable={sc.id === 'push'} sky={sky} dark={shot.dark ?? 0} />
         {shot.node}
       </ThreeCanvas>
       {sky !== 'day' && (
         <AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 60% at 50% 42%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.6) 100%)'}} />
       )}
+      {(shot.black ?? 0) > 0 && <AbsoluteFill style={{backgroundColor: '#000', opacity: shot.black}} />}
       <Labels shot={shot} before={SCENES[sc.id](t - 0.6)} after={SCENES[sc.id](t + 0.6)} width={width} height={height} />
       <Captions />
       <HookTitle />

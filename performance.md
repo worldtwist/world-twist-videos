@@ -2,13 +2,14 @@
 
 Updated before every video by the daily task (KIT.md section 0b). Numbers are lifetime totals at the time of the check.
 
-## Current lessons (2026-12-10)
-- Every video lands in the same 1,100–2,000-view test batch on YouTube and Instagram and stops: none has been pushed further. The bottleneck is retention, not the topic.
-- Instagram: 31–43% swipe away in the first 3 s; average watch ~20 s of ~53 s (38–45%); TikTok 10–15 s. Most viewers never reach the twist at the end.
-- December got worse than November (skip 37% vs 31%, watch 20 s vs 24 s, YouTube ~1,300 vs ~1,470 views).
-- Best holds: the early colourful transformations (grey → colour 2026-11-11, flowers 2026-11-12: 33–34 s watched, 63–66%) and 2026-11-24 compare-shrink (30 s). Weakest: 2026-12-02 big head, 2026-12-03 angry red, 2026-12-08 mess follows, 2026-11-26 cheer (14–16 s). The 'Max is mean → shrinks → learns' plot has been used ~10 times.
-- Shares are rare; the two shared videos (2026-11-10 laugh-float 18, 2026-11-22 worry backpack 32) both had a relatable feeling, not just a lesson.
-- Changes from 2026-12-11: 25–35 s, voice speed 1.3, strange thing on screen from second 0 + hook in big text, spooky mystery mood with a creepy twist at the end, refreshed characters. Check whether skip rate drops below ~30% and watch % rises above ~50%.
+## Current lessons (2026-12-11)
+- Every old-style video landed in the same 1,100–2,000-view test batch on YouTube and Instagram and stopped. The bottleneck is retention, not the topic.
+- Instagram (old style, ~53 s): 31–43% swipe away in the first 3 s; average watch ~20 s (38–45%); TikTok 10–15 s. Most viewers never reached the twist. December was worse than November (skip 37% vs 31%, watch 20 s vs 24 s).
+- Best holds of the old style: the colourful transformations (2026-11-11, 2026-11-12: 33–34 s, 63–66%) and 2026-11-24 compare-shrink (30 s). Weakest: big head, angry red, mess follows, cheer (14–16 s). 'Max is mean → shrinks → learns' was used ~10 times: retired.
+- Shares are rare; the two shared videos (2026-11-10 laugh-float 18, 2026-11-22 worry backpack 32) had a relatable feeling, not just a lesson.
+- Early signal for the new spooky shorts (YouTube, <24 h old at the 2026-12-11 check): shadow-step 1,307 views / 17 likes (28 s), fog-takes 1,157 / 24 likes (32 s, sacrifice ending) vs 1,148 / 17 for the 54 s classic posted the same morning. Fog-takes has the best like rate of the day (2.1% vs 1.3–1.5%): the hero saving someone who was mean to him lands. Instagram numbers for 2026-12-10 were not in Metricool yet.
+- Comments are ~0 on every video (max 2): end on an open, unresolved image (can he come back?) and ask that in the caption.
+- Keep from 2026-12-10 on: 25–35 s, voice 1.3, the monster on screen with glowing eyes at second 0 + hook in big text, spooky mood, sacrifice ending. Next check: does IG skip rate drop below ~30% and watch % rise above ~50%?
 
 ## Per video
 | Date | Video | Length (s) | IG views | IG avg watch (s) | IG watch % | IG skip 3 s % | IG likes | IG shares | YT views | YT likes |

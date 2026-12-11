@@ -144,6 +144,9 @@ const MOOD = {
   night: {fog: '#0a0f24', near: 20, far: 105, sky: '#7d93e0', ground: '#1b2340', hemi: 0.62, amb: 0.12, sun: '#a9bdff', sunI: 1.0, cloud: '#323a64'},
 };
 const SkyCtx = createContext<Sky>('day');
+const DarkCtx = createContext<number>(0);
+const bulbOff = new THREE.MeshStandardMaterial({color: '#3a3a40', roughness: 0.6});
+const windowOff = new THREE.MeshStandardMaterial({color: '#141826', roughness: 0.5});
 const glowTex = canvasTex(128, 128, (g) => {
   const gr = g.createRadialGradient(64, 64, 0, 64, 64, 64);
   gr.addColorStop(0, 'rgba(255,230,170,1)');
@@ -179,15 +182,18 @@ const LAMPS: V3[] = [
   [LUNCH[0] - 6.5, 0, LUNCH[2] + 10],
   [LUNCH[0] + 6.5, 0, LUNCH[2] + 10],
 ];
-const Lamp: React.FC<{p: V3; lit: boolean}> = ({p, lit}) => (
+const Lamp: React.FC<{p: V3; lit: boolean}> = ({p, lit}) => {
+  const off = useContext(DarkCtx) > 0.5;
+  return (
   <group position={p}>
     <mesh geometry={GEO.box} material={mat('#2b2d35')} position={[0, 3.2, 0]} scale={[0.22, 6.4, 0.22]} castShadow />
     <mesh geometry={GEO.box} material={mat('#2b2d35')} position={[-0.55, 6.35, 0]} scale={[1.3, 0.16, 0.16]} />
-    <mesh geometry={GEO.box} material={bulbMat} position={[-1.1, 6.1, 0]} scale={[0.55, 0.35, 0.55]} />
-    <sprite material={glowMat} position={[-1.1, 6.0, 0]} scale={[4.2, 4.2, 1]} />
-    {lit && <pointLight position={[-1.1, 5.6, 0]} color="#ffc27a" intensity={70} distance={22} decay={2} />}
+    <mesh geometry={GEO.box} material={off ? bulbOff : bulbMat} position={[-1.1, 6.1, 0]} scale={[0.55, 0.35, 0.55]} />
+    {!off && <sprite material={glowMat} position={[-1.1, 6.0, 0]} scale={[4.2, 4.2, 1]} />}
+    {lit && !off && <pointLight position={[-1.1, 5.6, 0]} color="#ffc27a" intensity={70} distance={22} decay={2} />}
   </group>
-);
+  );
+};
 const Lamps: React.FC<{focus: V3}> = ({focus}) => {
   const near = [...LAMPS].sort((a, b) => Math.hypot(a[0] - focus[0], a[2] - focus[2]) - Math.hypot(b[0] - focus[0], b[2] - focus[2])).slice(0, 3);
   return (
@@ -219,6 +225,7 @@ const B: React.FC<{p: V3; s: V3; c: string; r?: V3; round?: boolean}> = ({p, s, 
 
 const House: React.FC<{p: V3; rotY: number; wall: string; roof: string; door: string}> = ({p, rotY, wall, roof, door}) => {
   const sky = useContext(SkyCtx);
+  const off = useContext(DarkCtx) > 0.5;
   return (
   <group position={p} rotation-y={rotY}>
     <B p={[0, 3.5, 0]} s={[10, 7, 8]} c={wall} />
@@ -229,7 +236,7 @@ const House: React.FC<{p: V3; rotY: number; wall: string; roof: string; door: st
     {[-3.2, 3.2].map((x) => (
       <group key={x} position={[x, 3.6, 4.02]}>
         <B p={[0, 0, 0]} s={[2.4, 2.2, 0.16]} c="#ffffff" />
-        {sky === 'day' ? <B p={[0, 0, 0.06]} s={[2.0, 1.8, 0.1]} c="#8fd3ff" /> : <mesh geometry={GEO.box} material={windowNight} position={[0, 0, 0.06]} scale={[2.0, 1.8, 0.1]} />}
+        {sky === 'day' ? <B p={[0, 0, 0.06]} s={[2.0, 1.8, 0.1]} c="#8fd3ff" /> : <mesh geometry={GEO.box} material={off ? windowOff : windowNight} position={[0, 0, 0.06]} scale={[2.0, 1.8, 0.1]} />}
         <B p={[0, 0, 0.12]} s={[0.12, 1.8, 0.06]} c="#ffffff" />
       </group>
     ))}
@@ -314,9 +321,11 @@ const LunchArea: React.FC<{hideTable?: boolean}> = ({hideTable}) => (
   </group>
 );
 
-export const Lights: React.FC<{focus: V3; sky?: Sky}> = ({focus, sky = 'day'}) => {
+export const Lights: React.FC<{focus: V3; sky?: Sky; dark?: number}> = ({focus, sky = 'day', dark = 0}) => {
   const target = useMemo(() => new THREE.Object3D(), []);
-  const M = MOOD[sky];
+  const k = 1 - 0.72 * dark;
+  const M0 = MOOD[sky];
+  const M = {...M0, hemi: M0.hemi * k, amb: M0.amb * k, sunI: M0.sunI * k};
   return (
     <>
       <hemisphereLight args={[M.sky, M.ground, M.hemi]} />
@@ -342,7 +351,7 @@ export const Lights: React.FC<{focus: V3; sky?: Sky}> = ({focus, sky = 'day'}) =
   );
 };
 
-export const World: React.FC<{focus: V3; hideTable?: boolean; sky?: Sky}> = ({focus, hideTable, sky = 'day'}) => {
+export const World: React.FC<{focus: V3; hideTable?: boolean; sky?: Sky; dark?: number}> = ({focus, hideTable, sky = 'day', dark = 0}) => {
   const {scene} = useThree();
   useLayoutEffect(() => {
     const M = MOOD[sky];
@@ -361,7 +370,8 @@ export const World: React.FC<{focus: V3; hideTable?: boolean; sky?: Sky}> = ({fo
   return (
     <>
       <SkyCtx.Provider value={sky}>
-      <Lights focus={focus} sky={sky} />
+      <DarkCtx.Provider value={dark}>
+      <Lights focus={focus} sky={sky} dark={dark} />
       <Clouds sky={sky} />
       {sky !== 'day' && <Lamps focus={focus} />}
       {sky === 'night' && <sprite material={moonMat} position={[focus[0] - 45, 62, focus[2] - 120]} scale={[30, 30, 1]} />}
@@ -397,6 +407,7 @@ export const World: React.FC<{focus: V3; hideTable?: boolean; sky?: Sky}> = ({fo
         <Tree key={'l' + k} p={[-13, 0, 15 - k * 11]} seed={k + 40} s={1.1} />
       ))}
       <LunchArea hideTable={hideTable} />
+      </DarkCtx.Provider>
       </SkyCtx.Provider>
     </>
   );

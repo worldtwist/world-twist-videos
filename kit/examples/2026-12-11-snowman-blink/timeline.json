@@ -1,0 +1,1155 @@
+{
+ "title": "In this world... the snowman only moves when nobody is looking.",
+ "fps": 30,
+ "frames": 954,
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "frames": 123,
+   "start": 0.0,
+   "dur": 4.1,
+   "wordsLocal": [
+    {
+     "w": "In",
+     "s": 0.12
+    },
+    {
+     "w": "this",
+     "s": 0.21
+    },
+    {
+     "w": "world",
+     "s": 0.51
+    },
+    {
+     "w": "the",
+     "s": 1.31
+    },
+    {
+     "w": "snowman",
+     "s": 1.49
+    },
+    {
+     "w": "only",
+     "s": 1.92
+    },
+    {
+     "w": "moves",
+     "s": 2.17
+    },
+    {
+     "w": "when",
+     "s": 2.51
+    },
+    {
+     "w": "nobody",
+     "s": 2.72
+    },
+    {
+     "w": "is",
+     "s": 3.05
+    },
+    {
+     "w": "looking",
+     "s": 3.15
+    }
+   ]
+  },
+  {
+   "id": "tease",
+   "from": 123,
+   "frames": 84,
+   "start": 4.1,
+   "dur": 2.8,
+   "wordsLocal": [
+    {
+     "w": "Zoe",
+     "s": 0.14
+    },
+    {
+     "w": "laughed",
+     "s": 0.23
+    },
+    {
+     "w": "at",
+     "s": 0.66
+    },
+    {
+     "w": "Sam",
+     "s": 0.77
+    },
+    {
+     "w": "for",
+     "s": 0.91
+    },
+    {
+     "w": "being",
+     "s": 1.14
+    },
+    {
+     "w": "scared",
+     "s": 1.37
+    },
+    {
+     "w": "of",
+     "s": 1.72
+    },
+    {
+     "w": "a",
+     "s": 1.83
+    },
+    {
+     "w": "snowman",
+     "s": 1.88
+    }
+   ]
+  },
+  {
+   "id": "dark",
+   "from": 207,
+   "frames": 75,
+   "start": 6.9,
+   "dur": 2.5,
+   "wordsLocal": [
+    {
+     "w": "Then",
+     "s": 0.12
+    },
+    {
+     "w": "every",
+     "s": 0.3
+    },
+    {
+     "w": "light",
+     "s": 0.51
+    },
+    {
+     "w": "on",
+     "s": 0.76
+    },
+    {
+     "w": "the",
+     "s": 0.86
+    },
+    {
+     "w": "street",
+     "s": 1.01
+    },
+    {
+     "w": "went",
+     "s": 1.32
+    },
+    {
+     "w": "out",
+     "s": 1.51
+    }
+   ]
+  },
+  {
+   "id": "behind",
+   "from": 282,
+   "frames": 95,
+   "start": 9.4,
+   "dur": 3.167,
+   "wordsLocal": [
+    {
+     "w": "When",
+     "s": 0.11
+    },
+    {
+     "w": "they",
+     "s": 0.32
+    },
+    {
+     "w": "came",
+     "s": 0.58
+    },
+    {
+     "w": "back",
+     "s": 0.83
+    },
+    {
+     "w": "on",
+     "s": 1.1
+    },
+    {
+     "w": "it",
+     "s": 1.41
+    },
+    {
+     "w": "was",
+     "s": 1.46
+    },
+    {
+     "w": "right",
+     "s": 1.61
+    },
+    {
+     "w": "behind",
+     "s": 1.9
+    },
+    {
+     "w": "them",
+     "s": 2.18
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "from": 377,
+   "frames": 83,
+   "start": 12.567,
+   "dur": 2.767,
+   "wordsLocal": [
+    {
+     "w": "Everyone",
+     "s": 0.08
+    },
+    {
+     "w": "ran",
+     "s": 0.63
+    },
+    {
+     "w": "Zoe",
+     "s": 1.06
+    },
+    {
+     "w": "slipped",
+     "s": 1.22
+    },
+    {
+     "w": "on",
+     "s": 1.6
+    },
+    {
+     "w": "the",
+     "s": 1.71
+    },
+    {
+     "w": "ice",
+     "s": 1.87
+    }
+   ]
+  },
+  {
+   "id": "stare",
+   "from": 460,
+   "frames": 92,
+   "start": 15.333,
+   "dur": 3.067,
+   "wordsLocal": [
+    {
+     "w": "Sam",
+     "s": 0.13
+    },
+    {
+     "w": "turned",
+     "s": 0.24
+    },
+    {
+     "w": "around",
+     "s": 0.59
+    },
+    {
+     "w": "and",
+     "s": 0.94
+    },
+    {
+     "w": "stared",
+     "s": 1.16
+    },
+    {
+     "w": "right",
+     "s": 1.46
+    },
+    {
+     "w": "into",
+     "s": 1.76
+    },
+    {
+     "w": "its",
+     "s": 2.0
+    },
+    {
+     "w": "eyes",
+     "s": 2.18
+    }
+   ]
+  },
+  {
+   "id": "shout",
+   "from": 552,
+   "frames": 67,
+   "start": 18.4,
+   "dur": 2.233,
+   "wordsLocal": [
+    {
+     "w": "Run",
+     "s": 0.09
+    },
+    {
+     "w": "Zoe",
+     "s": 0.22
+    },
+    {
+     "w": "I",
+     "s": 0.48
+    },
+    {
+     "w": "won't",
+     "s": 0.53
+    },
+    {
+     "w": "look",
+     "s": 0.79
+    },
+    {
+     "w": "away",
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "id": "blink",
+   "from": 619,
+   "frames": 127,
+   "start": 20.633,
+   "dur": 4.233,
+   "wordsLocal": [
+    {
+     "w": "He",
+     "s": 0.12
+    },
+    {
+     "w": "stared",
+     "s": 0.17
+    },
+    {
+     "w": "until",
+     "s": 0.51
+    },
+    {
+     "w": "everyone",
+     "s": 0.79
+    },
+    {
+     "w": "was",
+     "s": 1.24
+    },
+    {
+     "w": "safe",
+     "s": 1.48
+    },
+    {
+     "w": "inside",
+     "s": 1.63
+    },
+    {
+     "w": "Then",
+     "s": 2.16
+    },
+    {
+     "w": "he",
+     "s": 2.42
+    },
+    {
+     "w": "blinked",
+     "s": 2.55
+    }
+   ]
+  },
+  {
+   "id": "morning",
+   "from": 746,
+   "frames": 89,
+   "start": 24.867,
+   "dur": 2.967,
+   "wordsLocal": [
+    {
+     "w": "The",
+     "s": 0.1
+    },
+    {
+     "w": "next",
+     "s": 0.21
+    },
+    {
+     "w": "morning",
+     "s": 0.41
+    },
+    {
+     "w": "there",
+     "s": 0.93
+    },
+    {
+     "w": "were",
+     "s": 1.01
+    },
+    {
+     "w": "two",
+     "s": 1.21
+    },
+    {
+     "w": "snowmen",
+     "s": 1.36
+    },
+    {
+     "w": "on",
+     "s": 1.71
+    },
+    {
+     "w": "the",
+     "s": 1.81
+    },
+    {
+     "w": "lawn",
+     "s": 1.96
+    }
+   ]
+  },
+  {
+   "id": "glasses",
+   "from": 835,
+   "frames": 119,
+   "start": 27.833,
+   "dur": 3.967,
+   "wordsLocal": [
+    {
+     "w": "The",
+     "s": 0.15
+    },
+    {
+     "w": "little",
+     "s": 0.22
+    },
+    {
+     "w": "one",
+     "s": 0.55
+    },
+    {
+     "w": "was",
+     "s": 0.71
+    },
+    {
+     "w": "wearing",
+     "s": 0.87
+    },
+    {
+     "w": "Sam's",
+     "s": 1.26
+    },
+    {
+     "w": "glasses",
+     "s": 1.53
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "s": 0.12,
+   "e": 0.21,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "this",
+   "s": 0.21,
+   "e": 0.51,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "world",
+   "s": 0.51,
+   "e": 1.06,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "the",
+   "s": 1.31,
+   "e": 1.49,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "snowman",
+   "s": 1.49,
+   "e": 1.92,
+   "k": "y",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "only",
+   "s": 1.92,
+   "e": 2.17,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "moves",
+   "s": 2.17,
+   "e": 2.51,
+   "k": "y",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "when",
+   "s": 2.51,
+   "e": 2.72,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "nobody",
+   "s": 2.72,
+   "e": 3.05,
+   "k": "y",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "is",
+   "s": 3.05,
+   "e": 3.15,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "looking",
+   "s": 3.15,
+   "e": 3.55,
+   "k": "y",
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "Zoe",
+   "s": 4.24,
+   "e": 4.33,
+   "k": null,
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "laughed",
+   "s": 4.33,
+   "e": 4.76,
+   "k": "r",
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "at",
+   "s": 4.76,
+   "e": 4.87,
+   "k": null,
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "Sam",
+   "s": 4.87,
+   "e": 5.01,
+   "k": null,
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "for",
+   "s": 5.01,
+   "e": 5.24,
+   "k": null,
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "being",
+   "s": 5.24,
+   "e": 5.47,
+   "k": null,
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "scared",
+   "s": 5.47,
+   "e": 5.82,
+   "k": "p",
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "of",
+   "s": 5.82,
+   "e": 5.93,
+   "k": null,
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "a",
+   "s": 5.93,
+   "e": 5.98,
+   "k": null,
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "snowman",
+   "s": 5.98,
+   "e": 6.61,
+   "k": "y",
+   "end": true,
+   "scene": "tease"
+  },
+  {
+   "w": "Then",
+   "s": 7.02,
+   "e": 7.2,
+   "k": null,
+   "end": false,
+   "scene": "dark"
+  },
+  {
+   "w": "every",
+   "s": 7.2,
+   "e": 7.41,
+   "k": null,
+   "end": false,
+   "scene": "dark"
+  },
+  {
+   "w": "light",
+   "s": 7.41,
+   "e": 7.66,
+   "k": null,
+   "end": false,
+   "scene": "dark"
+  },
+  {
+   "w": "on",
+   "s": 7.66,
+   "e": 7.76,
+   "k": null,
+   "end": false,
+   "scene": "dark"
+  },
+  {
+   "w": "the",
+   "s": 7.76,
+   "e": 7.91,
+   "k": null,
+   "end": false,
+   "scene": "dark"
+  },
+  {
+   "w": "street",
+   "s": 7.91,
+   "e": 8.22,
+   "k": null,
+   "end": false,
+   "scene": "dark"
+  },
+  {
+   "w": "went",
+   "s": 8.22,
+   "e": 8.41,
+   "k": null,
+   "end": false,
+   "scene": "dark"
+  },
+  {
+   "w": "out",
+   "s": 8.41,
+   "e": 8.72,
+   "k": "r",
+   "end": true,
+   "scene": "dark"
+  },
+  {
+   "w": "When",
+   "s": 9.51,
+   "e": 9.72,
+   "k": null,
+   "end": false,
+   "scene": "behind"
+  },
+  {
+   "w": "they",
+   "s": 9.72,
+   "e": 9.98,
+   "k": null,
+   "end": false,
+   "scene": "behind"
+  },
+  {
+   "w": "came",
+   "s": 9.98,
+   "e": 10.23,
+   "k": null,
+   "end": false,
+   "scene": "behind"
+  },
+  {
+   "w": "back",
+   "s": 10.23,
+   "e": 10.5,
+   "k": null,
+   "end": false,
+   "scene": "behind"
+  },
+  {
+   "w": "on",
+   "s": 10.5,
+   "e": 10.81,
+   "k": null,
+   "end": false,
+   "scene": "behind"
+  },
+  {
+   "w": "it",
+   "s": 10.81,
+   "e": 10.86,
+   "k": null,
+   "end": false,
+   "scene": "behind"
+  },
+  {
+   "w": "was",
+   "s": 10.86,
+   "e": 11.01,
+   "k": null,
+   "end": false,
+   "scene": "behind"
+  },
+  {
+   "w": "right",
+   "s": 11.01,
+   "e": 11.3,
+   "k": null,
+   "end": false,
+   "scene": "behind"
+  },
+  {
+   "w": "behind",
+   "s": 11.3,
+   "e": 11.58,
+   "k": "r",
+   "end": false,
+   "scene": "behind"
+  },
+  {
+   "w": "them",
+   "s": 11.58,
+   "e": 11.97,
+   "k": null,
+   "end": true,
+   "scene": "behind"
+  },
+  {
+   "w": "Everyone",
+   "s": 12.647,
+   "e": 13.197,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "ran",
+   "s": 13.197,
+   "e": 13.627,
+   "k": "o",
+   "end": true,
+   "scene": "run"
+  },
+  {
+   "w": "Zoe",
+   "s": 13.627,
+   "e": 13.787,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "slipped",
+   "s": 13.787,
+   "e": 14.167,
+   "k": "r",
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "on",
+   "s": 14.167,
+   "e": 14.277,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "the",
+   "s": 14.277,
+   "e": 14.437,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "ice",
+   "s": 14.437,
+   "e": 14.787,
+   "k": null,
+   "end": true,
+   "scene": "run"
+  },
+  {
+   "w": "Sam",
+   "s": 15.463,
+   "e": 15.573,
+   "k": null,
+   "end": false,
+   "scene": "stare"
+  },
+  {
+   "w": "turned",
+   "s": 15.573,
+   "e": 15.923,
+   "k": null,
+   "end": false,
+   "scene": "stare"
+  },
+  {
+   "w": "around",
+   "s": 15.923,
+   "e": 16.273,
+   "k": null,
+   "end": false,
+   "scene": "stare"
+  },
+  {
+   "w": "and",
+   "s": 16.273,
+   "e": 16.493,
+   "k": null,
+   "end": false,
+   "scene": "stare"
+  },
+  {
+   "w": "stared",
+   "s": 16.493,
+   "e": 16.793,
+   "k": "y",
+   "end": false,
+   "scene": "stare"
+  },
+  {
+   "w": "right",
+   "s": 16.793,
+   "e": 17.093,
+   "k": null,
+   "end": false,
+   "scene": "stare"
+  },
+  {
+   "w": "into",
+   "s": 17.093,
+   "e": 17.333,
+   "k": null,
+   "end": false,
+   "scene": "stare"
+  },
+  {
+   "w": "its",
+   "s": 17.333,
+   "e": 17.513,
+   "k": null,
+   "end": false,
+   "scene": "stare"
+  },
+  {
+   "w": "eyes",
+   "s": 17.513,
+   "e": 17.793,
+   "k": "y",
+   "end": true,
+   "scene": "stare"
+  },
+  {
+   "w": "Run",
+   "s": 18.49,
+   "e": 18.62,
+   "k": null,
+   "end": true,
+   "scene": "shout"
+  },
+  {
+   "w": "Zoe",
+   "s": 18.62,
+   "e": 18.88,
+   "k": null,
+   "end": true,
+   "scene": "shout"
+  },
+  {
+   "w": "I",
+   "s": 18.88,
+   "e": 18.93,
+   "k": null,
+   "end": false,
+   "scene": "shout"
+  },
+  {
+   "w": "won't",
+   "s": 18.93,
+   "e": 19.19,
+   "k": "y",
+   "end": false,
+   "scene": "shout"
+  },
+  {
+   "w": "look",
+   "s": 19.19,
+   "e": 19.4,
+   "k": null,
+   "end": false,
+   "scene": "shout"
+  },
+  {
+   "w": "away",
+   "s": 19.4,
+   "e": 19.8,
+   "k": "y",
+   "end": true,
+   "scene": "shout"
+  },
+  {
+   "w": "He",
+   "s": 20.753,
+   "e": 20.803,
+   "k": null,
+   "end": false,
+   "scene": "blink"
+  },
+  {
+   "w": "stared",
+   "s": 20.803,
+   "e": 21.143,
+   "k": "y",
+   "end": false,
+   "scene": "blink"
+  },
+  {
+   "w": "until",
+   "s": 21.143,
+   "e": 21.423,
+   "k": null,
+   "end": false,
+   "scene": "blink"
+  },
+  {
+   "w": "everyone",
+   "s": 21.423,
+   "e": 21.873,
+   "k": null,
+   "end": false,
+   "scene": "blink"
+  },
+  {
+   "w": "was",
+   "s": 21.873,
+   "e": 22.113,
+   "k": null,
+   "end": false,
+   "scene": "blink"
+  },
+  {
+   "w": "safe",
+   "s": 22.113,
+   "e": 22.263,
+   "k": "g",
+   "end": false,
+   "scene": "blink"
+  },
+  {
+   "w": "inside",
+   "s": 22.263,
+   "e": 22.793,
+   "k": null,
+   "end": true,
+   "scene": "blink"
+  },
+  {
+   "w": "Then",
+   "s": 22.793,
+   "e": 23.053,
+   "k": null,
+   "end": false,
+   "scene": "blink"
+  },
+  {
+   "w": "he",
+   "s": 23.053,
+   "e": 23.183,
+   "k": null,
+   "end": false,
+   "scene": "blink"
+  },
+  {
+   "w": "blinked",
+   "s": 23.183,
+   "e": 23.863,
+   "k": "r",
+   "end": true,
+   "scene": "blink"
+  },
+  {
+   "w": "The",
+   "s": 24.967,
+   "e": 25.077,
+   "k": null,
+   "end": false,
+   "scene": "morning"
+  },
+  {
+   "w": "next",
+   "s": 25.077,
+   "e": 25.277,
+   "k": null,
+   "end": false,
+   "scene": "morning"
+  },
+  {
+   "w": "morning",
+   "s": 25.277,
+   "e": 25.797,
+   "k": null,
+   "end": true,
+   "scene": "morning"
+  },
+  {
+   "w": "there",
+   "s": 25.797,
+   "e": 25.877,
+   "k": null,
+   "end": false,
+   "scene": "morning"
+  },
+  {
+   "w": "were",
+   "s": 25.877,
+   "e": 26.077,
+   "k": null,
+   "end": false,
+   "scene": "morning"
+  },
+  {
+   "w": "two",
+   "s": 26.077,
+   "e": 26.227,
+   "k": "y",
+   "end": false,
+   "scene": "morning"
+  },
+  {
+   "w": "snowmen",
+   "s": 26.227,
+   "e": 26.577,
+   "k": "y",
+   "end": false,
+   "scene": "morning"
+  },
+  {
+   "w": "on",
+   "s": 26.577,
+   "e": 26.677,
+   "k": null,
+   "end": false,
+   "scene": "morning"
+  },
+  {
+   "w": "the",
+   "s": 26.677,
+   "e": 26.827,
+   "k": null,
+   "end": false,
+   "scene": "morning"
+  },
+  {
+   "w": "lawn",
+   "s": 26.827,
+   "e": 27.207,
+   "k": null,
+   "end": true,
+   "scene": "morning"
+  },
+  {
+   "w": "The",
+   "s": 27.983,
+   "e": 28.053,
+   "k": null,
+   "end": false,
+   "scene": "glasses"
+  },
+  {
+   "w": "little",
+   "s": 28.053,
+   "e": 28.383,
+   "k": null,
+   "end": false,
+   "scene": "glasses"
+  },
+  {
+   "w": "one",
+   "s": 28.383,
+   "e": 28.543,
+   "k": null,
+   "end": false,
+   "scene": "glasses"
+  },
+  {
+   "w": "was",
+   "s": 28.543,
+   "e": 28.703,
+   "k": null,
+   "end": false,
+   "scene": "glasses"
+  },
+  {
+   "w": "wearing",
+   "s": 28.703,
+   "e": 29.093,
+   "k": null,
+   "end": false,
+   "scene": "glasses"
+  },
+  {
+   "w": "Sam's",
+   "s": 29.093,
+   "e": 29.363,
+   "k": "y",
+   "end": false,
+   "scene": "glasses"
+  },
+  {
+   "w": "glasses",
+   "s": 29.363,
+   "e": 29.983,
+   "k": "y",
+   "end": true,
+   "scene": "glasses"
+  }
+ ]
+}

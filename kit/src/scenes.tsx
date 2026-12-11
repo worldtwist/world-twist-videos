@@ -9,6 +9,8 @@ export interface Shot {
   sky?: 'day' | 'dusk' | 'night'; // optional per-shot override of src/look.json
   focus: V3;
   node: React.ReactNode;
+  dark?: number; // 0..1: every street lamp and window goes out, light dims (see examples/2026-12-11-snowman-blink)
+  black?: number; // 0..1: black frame over the picture (a blink)
 }
 
 const PI = Math.PI;
