@@ -161,6 +161,9 @@ viewer left at ~20 s of 53 s (TikTok 10–15 s), so most people never saw the tw
     YouTube/TikTok take ~1-2 min, Instagram ~3 min. Status "error" has an `error` field: report it.
   - Buffer Free: 3 channels, max 10 *queued* posts per channel (shareNow posts don't wait in the queue), no monthly cap.
     YouTube unverified channels: max 10 posts per 24 h.
+    In practice the World twist YouTube channel refused a 4th Short inside a rolling 24 h (2026-12-11: three videos on
+    2026-12-10 at 09:30, 12:20, 13:10 → the 09:30 post failed "daily posting limit reached"; shareNow at 09:35 worked).
+    After a day with extra videos, retry a failed YouTube post with shareNow once the oldest one is 24 h old.
 - Metricool (blogId 7969308) is no longer used for posting: its Free plan allows only 20 posts per calendar month.
 - Owner's choices: no AI label on TikTok/Instagram, YouTube "made for kids" = NO (changed 2026-11-09 so comments stay on), same voice every time
   (am_michael; speed 1.3 since 2026-12-10), spooky mood by default since 2026-12-10 (upbeat synth-pop still available).
