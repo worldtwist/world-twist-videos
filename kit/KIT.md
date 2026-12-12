@@ -58,7 +58,8 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
 2. **Word timings**: for each `audio/<id>.wav`, convert to 16 kHz mono and run
    `whisper-cli -m models/ggml-base.en.bin -f x.wav -ml 1 -sow -oj -of audio/<id>`.
    `build_timeline.py` needs the same word count in script and Whisper output for each line
-   (fix the script text if Whisper splits/merges a word). Edit its `tail` (extra seconds after a
+   (fix the script text if Whisper splits/merges a word, or run `python3 fix_words.py`, which re-splits merged words by
+   character length; check a line with a long pause by hand). Edit its `tail` (extra seconds after a
    line, for actions) and `KEY` (keywords shown in yellow) for the new story, then run it →
    `src/timeline.json` + `voice.wav`.
 3. **Scenes** → `src/scenes.tsx`: one function per script id returning `{cam, focus, node, sky?}`.
@@ -76,6 +77,11 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
    `dark` (0..1: every street lamp and window goes out and the light dims, for "the lights went out") and `black`
    (a black frame over the picture, e.g. a blink). Its camera notes: the frame is narrow (≈29° wide), so look slightly
    below the heads to keep faces above the captions; in scene 1 keep the monster's face below the hook title (~top 30%).
+   `kit/examples/2026-12-12-moon-takes/` has a `Moon` with a face (canvas sprite: eyes open/closed, glowing pupils that
+   look around, creepy grin with teeth), `moonFor(cam, x, y, r)` (puts the moon at a chosen screen pixel and size, so it
+   never hides behind the hook title or captions), a `Beam` of moonlight (additive cylinders + ground spot + light + rising
+   motes) that lifts kids up, and two Shot fields: `noMoon` (hide the world's little moon) and `hideTable` (remove the picnic
+   table, open grass in front of the lunch stand; kids hide sitting against the stand's front at z≈40.25).
    The lamp at z=-44 was removed (it blocked the path to the house at z=-45). `kit/examples/2026-12-10-stay-mad-wall/` has a brick `Wall`
    that grows row by row and crumbles (good template for any growing/vanishing prop).
    The hook line is shown automatically in big text at the top for the whole first scene (`HookTitle.tsx`,
@@ -129,7 +135,7 @@ viewer left at ~20 s of 53 s (TikTok 10–15 s), so most people never saw the tw
   him left behind, his glowing eyes in the dark, a door left open for him. Example: `kit/examples/2026-12-10-fog-takes/`
   (every night at nine the fog takes anyone outside; the new kid saves Max, his bully, and the fog takes him instead).
 - **Change everything else every time**: a new rule, a new monster (never reuse one from stories.md: the shadow that
-  steps closer, the nine o'clock fog and the snowman that moves when nobody looks are used), a new setting, a different hero and a different person saved.
+  steps closer, the nine o'clock fog, the snowman that moves when nobody looks and the full moon that takes one kid are used), a new setting, a different hero and a different person saved.
 - **Child-safe line (YouTube removes scary videos that use kid-style cartoon characters if they cross it):** no
   blood, injury, weapons, violence or on-screen death; being taken is a magical vanish, never pain. Scares come from
   mystery, shadows, fog, glowing eyes, things moving on their own, things that get closer, rules with consequences.

@@ -1,0 +1,11 @@
+{
+ "hook": [{"t": 0.1, "type": "heartbeat"}, {"t": 0.3, "type": "sting"}, {"t": 1.2, "type": "whoosh"}, {"t": 2.25, "type": "heartbeat"}],
+ "hide": [{"t": 0.1, "type": "whoosh"}, {"t": 0.55, "type": "thud"}, {"t": 0.85, "type": "thud"}, {"t": 1.45, "type": "heartbeat"}],
+ "laugh": [{"t": 0.15, "type": "pop"}, {"t": 1.7, "type": "pop"}, {"t": 2.5, "type": "creak"}],
+ "found": [{"t": 0.05, "type": "whoosh"}, {"t": 0.5, "type": "swell"}, {"t": 0.55, "type": "thud"}, {"t": 0.57, "type": "sting"}],
+ "float": [{"t": 0.25, "type": "grow"}, {"t": 1.1, "type": "heartbeat"}, {"t": 2.2, "type": "heartbeat"}],
+ "hidden": [{"type": "calm"}, {"t": 0.15, "type": "heartbeat"}, {"t": 1.0, "type": "heartbeat"}],
+ "jump": [{"t": 0.35, "type": "whoosh"}, {"t": 0.85, "type": "whoosh"}, {"t": 1.6, "type": "push"}, {"t": 2.42, "type": "thud"}],
+ "takes": [{"type": "calm"}, {"t": 0.35, "type": "grow"}, {"t": 2.2, "type": "swell"}, {"t": 2.27, "type": "sting"}, {"t": 2.3, "type": "drop"}],
+ "wave": [{"type": "calm"}, {"t": 2.5, "type": "heartbeat"}, {"t": 4.9, "type": "swell"}, {"t": 5.1, "type": "sting"}]
+}

@@ -351,7 +351,7 @@ export const Lights: React.FC<{focus: V3; sky?: Sky; dark?: number}> = ({focus, 
   );
 };
 
-export const World: React.FC<{focus: V3; hideTable?: boolean; sky?: Sky; dark?: number}> = ({focus, hideTable, sky = 'day', dark = 0}) => {
+export const World: React.FC<{focus: V3; hideTable?: boolean; sky?: Sky; dark?: number; noMoon?: boolean}> = ({focus, hideTable, sky = 'day', dark = 0, noMoon}) => {
   const {scene} = useThree();
   useLayoutEffect(() => {
     const M = MOOD[sky];
@@ -374,7 +374,7 @@ export const World: React.FC<{focus: V3; hideTable?: boolean; sky?: Sky; dark?: 
       <Lights focus={focus} sky={sky} dark={dark} />
       <Clouds sky={sky} />
       {sky !== 'day' && <Lamps focus={focus} />}
-      {sky === 'night' && <sprite material={moonMat} position={[focus[0] - 45, 62, focus[2] - 120]} scale={[30, 30, 1]} />}
+      {sky === 'night' && !noMoon && <sprite material={moonMat} position={[focus[0] - 45, 62, focus[2] - 120]} scale={[30, 30, 1]} />}
       {/* ground */}
       <mesh rotation-x={-Math.PI / 2} position={[0, 0, 0]} receiveShadow>
         <planeGeometry args={[700, 700]} />

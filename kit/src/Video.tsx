@@ -45,7 +45,7 @@ export const Video: React.FC = () => {
     <AbsoluteFill style={{backgroundColor: '#5d9ef0'}}>
       <ThreeCanvas width={width} height={height} shadows flat gl={{antialias: true, preserveDrawingBuffer: true}} camera={{fov: 50, position: [0, 3, 15]}}>
         <CameraRig {...shot.cam} />
-        <World focus={shot.focus} hideTable={sc.id === 'push'} sky={sky} dark={shot.dark ?? 0} />
+        <World focus={shot.focus} hideTable={sc.id === 'push' || !!(shot as any).hideTable} sky={sky} dark={shot.dark ?? 0} noMoon={!!(shot as any).noMoon} />
         {shot.node}
       </ThreeCanvas>
       {sky !== 'day' && (

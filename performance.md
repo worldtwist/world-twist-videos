@@ -2,14 +2,15 @@
 
 Updated before every video by the daily task (KIT.md section 0b). Numbers are lifetime totals at the time of the check.
 
-## Current lessons (2026-12-11)
-- Every old-style video landed in the same 1,100–2,000-view test batch on YouTube and Instagram and stopped. The bottleneck is retention, not the topic.
-- Instagram (old style, ~53 s): 31–43% swipe away in the first 3 s; average watch ~20 s (38–45%); TikTok 10–15 s. Most viewers never reached the twist. December was worse than November (skip 37% vs 31%, watch 20 s vs 24 s).
-- Best holds of the old style: the colourful transformations (2026-11-11, 2026-11-12: 33–34 s, 63–66%) and 2026-11-24 compare-shrink (30 s). Weakest: big head, angry red, mess follows, cheer (14–16 s). 'Max is mean → shrinks → learns' was used ~10 times: retired.
-- Shares are rare; the two shared videos (2026-11-10 laugh-float 18, 2026-11-22 worry backpack 32) had a relatable feeling, not just a lesson.
-- Early signal for the new spooky shorts (YouTube, <24 h old at the 2026-12-11 check): shadow-step 1,307 views / 17 likes (28 s), fog-takes 1,157 / 24 likes (32 s, sacrifice ending) vs 1,148 / 17 for the 54 s classic posted the same morning. Fog-takes has the best like rate of the day (2.1% vs 1.3–1.5%): the hero saving someone who was mean to him lands. Instagram numbers for 2026-12-10 were not in Metricool yet.
-- Comments are ~0 on every video (max 2): end on an open, unresolved image (can he come back?) and ask that in the caption.
-- Keep from 2026-12-10 on: 25–35 s, voice 1.3, the monster on screen with glowing eyes at second 0 + hook in big text, spooky mood, sacrifice ending. Next check: does IG skip rate drop below ~30% and watch % rise above ~50%?
+## Current lessons (2026-12-12)
+- Every video lands in the same ~1,100–2,200-view test batch on YouTube and Instagram and stops. The bottleneck is retention, not the topic.
+- Old style (~53 s): 31–43% swiped away on Instagram in the first 3 s, average watch ~20 s (38–45%), TikTok 10–15 s. Best holds were the colourful transformations (2026-11-11/12: 63–66%). 'Max is mean → shrinks → learns' is retired.
+- The spooky hook works: the snowman (2026-12-11, the only post that morning) had 29.4% skip on Instagram, the best since November (December old-style average ~37%), with the monster's glowing face on screen at second 0 + the hook in big text. Keep it.
+- But viewers still leave mid-story: spooky reels hold 12–13 s of 28–32 s (39–43%), the same share as the old style. They leave around 12–13 s, right after the first scare, when the middle goes quiet. Put the turning point by ~9 s and a new escalation every 2–3 s until the ending.
+- Extra posts on the same day get buried on Instagram: the 12:21 and 13:11 reels of 2026-12-10 got 155 and 365 views (45% skip) while the 09:30 post got 2,195. One video a day, at 09:30.
+- YouTube: the four spooky shorts sit at 1,126–1,313 views, like rate 1.3–2.1% (fog-takes, hero saves the bully, best at 2.1%). No breakout yet.
+- Comments are 0 on every spooky video ("Would you have gone back?" got none). Try a direct YES/NO question about an open ending ("Should Ben come back? YES or NO").
+- Shares are rare; the two shared videos (laugh-float 18, worry backpack 32) had a relatable feeling, not just a lesson.
 
 ## Per video
 | Date | Video | Length (s) | IG views | IG avg watch (s) | IG watch % | IG skip 3 s % | IG likes | IG shares | YT views | YT likes |
@@ -40,5 +41,10 @@ Updated before every video by the daily task (KIT.md section 0b). Numbers are li
 | 2026-12-07 | happy-for-others-grow | 54 | 743 | 25.0 | 46 | 37.0 | 7 | 5 | 1637 | 31 |
 | 2026-12-08 | mess-follows-you | 49 | 1361 | 14.1 | 29 | 39.9 | 4 | 0 | 1262 | 25 |
 | 2026-12-09 | complain-shrink | 49 | 1858 | 20.9 | 43 | 34.9 | 35 | 0 | 1214 | 18 |
+| 2026-12-10 | stay-mad-wall | 54 | 2195 | 23.9 | 44 | 32.0 | 45 | 0 | 1154 | 17 |
+| 2026-12-10 | shadow-step-closer (2nd post of the day, 12:21) | 28 | 155 | 12.0 | 43 | 45.3 | 2 | 0 | 1313 | 17 |
+| 2026-12-10 | fog-takes (3rd post of the day, 13:11) | 32 | 365 | 12.5 | 39 | 45.3 | 2 | 0 | 1171 | 24 |
+
+Early numbers (not in the table yet, <24 h old at the 2026-12-12 check): 2026-12-11 snowman-blink, 32 s: IG 1,128 views, 13.1 s average (41%), 29.4% skip; YT 1,126 views, 18 likes.
 
 Sources: Instagram from Metricool (brand 7969308, reels metrics IGRE*), YouTube from Buffer post metrics. TikTok (Buffer) only has 2026-11-08…11-17 (10–15 s average watch, 136–908 views) because Buffer lost its TikTok authorization on 2026-11-19. YouTube watch time is not available (Windsor free plan blocks reads with 3 accounts connected).

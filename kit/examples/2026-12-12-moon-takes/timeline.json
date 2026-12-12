@@ -1,0 +1,930 @@
+{
+ "title": "In this world... the full moon takes one kid.",
+ "fps": 30,
+ "frames": 842,
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "frames": 102,
+   "start": 0.0,
+   "dur": 3.4,
+   "wordsLocal": [
+    {
+     "w": "In",
+     "s": 0.11
+    },
+    {
+     "w": "this",
+     "s": 0.18
+    },
+    {
+     "w": "world",
+     "s": 0.42
+    },
+    {
+     "w": "the",
+     "s": 1.19
+    },
+    {
+     "w": "full",
+     "s": 1.33
+    },
+    {
+     "w": "moon",
+     "s": 1.51
+    },
+    {
+     "w": "takes",
+     "s": 1.76
+    },
+    {
+     "w": "one",
+     "s": 2.05
+    },
+    {
+     "w": "kid",
+     "s": 2.24
+    }
+   ]
+  },
+  {
+   "id": "hide",
+   "from": 102,
+   "frames": 68,
+   "start": 3.4,
+   "dur": 2.267,
+   "wordsLocal": [
+    {
+     "w": "When",
+     "s": 0.11
+    },
+    {
+     "w": "its",
+     "s": 0.28
+    },
+    {
+     "w": "eyes",
+     "s": 0.44
+    },
+    {
+     "w": "open",
+     "s": 0.66
+    },
+    {
+     "w": "everyone",
+     "s": 1.03
+    },
+    {
+     "w": "hides",
+     "s": 1.43
+    }
+   ]
+  },
+  {
+   "id": "laugh",
+   "from": 170,
+   "frames": 93,
+   "start": 5.667,
+   "dur": 3.1,
+   "wordsLocal": [
+    {
+     "w": "Mia",
+     "s": 0.1
+    },
+    {
+     "w": "laughed",
+     "s": 0.24
+    },
+    {
+     "w": "at",
+     "s": 0.69
+    },
+    {
+     "w": "Ben",
+     "s": 0.79
+    },
+    {
+     "w": "for",
+     "s": 0.97
+    },
+    {
+     "w": "hiding",
+     "s": 1.15
+    },
+    {
+     "w": "It's",
+     "s": 1.72
+    },
+    {
+     "w": "just",
+     "s": 1.92
+    },
+    {
+     "w": "a",
+     "s": 2.21
+    },
+    {
+     "w": "story",
+     "s": 2.24
+    }
+   ]
+  },
+  {
+   "id": "found",
+   "from": 263,
+   "frames": 60,
+   "start": 8.767,
+   "dur": 2.0,
+   "wordsLocal": [
+    {
+     "w": "Then",
+     "s": 0.12
+    },
+    {
+     "w": "the",
+     "s": 0.262
+    },
+    {
+     "w": "light",
+     "s": 0.402
+    },
+    {
+     "w": "found",
+     "s": 0.648
+    },
+    {
+     "w": "her",
+     "s": 0.952
+    }
+   ]
+  },
+  {
+   "id": "float",
+   "from": 323,
+   "frames": 92,
+   "start": 10.767,
+   "dur": 3.067,
+   "wordsLocal": [
+    {
+     "w": "Mia",
+     "s": 0.11
+    },
+    {
+     "w": "started",
+     "s": 0.21
+    },
+    {
+     "w": "floating",
+     "s": 0.57
+    },
+    {
+     "w": "up",
+     "s": 0.99
+    },
+    {
+     "w": "toward",
+     "s": 1.09
+    },
+    {
+     "w": "the",
+     "s": 1.4
+    },
+    {
+     "w": "moon",
+     "s": 1.55
+    }
+   ]
+  },
+  {
+   "id": "hidden",
+   "from": 415,
+   "frames": 56,
+   "start": 13.833,
+   "dur": 1.867,
+   "wordsLocal": [
+    {
+     "w": "Ben",
+     "s": 0.11
+    },
+    {
+     "w": "could",
+     "s": 0.203
+    },
+    {
+     "w": "have",
+     "s": 0.36
+    },
+    {
+     "w": "stayed",
+     "s": 0.51
+    },
+    {
+     "w": "hidden",
+     "s": 0.78
+    }
+   ]
+  },
+  {
+   "id": "jump",
+   "from": 471,
+   "frames": 98,
+   "start": 15.7,
+   "dur": 3.267,
+   "wordsLocal": [
+    {
+     "w": "Instead",
+     "s": 0.1
+    },
+    {
+     "w": "he",
+     "s": 0.58
+    },
+    {
+     "w": "jumped",
+     "s": 0.59
+    },
+    {
+     "w": "into",
+     "s": 0.87
+    },
+    {
+     "w": "the",
+     "s": 1.06
+    },
+    {
+     "w": "light",
+     "s": 1.2
+    },
+    {
+     "w": "and",
+     "s": 1.48
+    },
+    {
+     "w": "pushed",
+     "s": 1.63
+    },
+    {
+     "w": "her",
+     "s": 1.87
+    },
+    {
+     "w": "out",
+     "s": 2.0
+    }
+   ]
+  },
+  {
+   "id": "takes",
+   "from": 569,
+   "frames": 92,
+   "start": 18.967,
+   "dur": 3.067,
+   "wordsLocal": [
+    {
+     "w": "The",
+     "s": 0.1
+    },
+    {
+     "w": "moon",
+     "s": 0.25
+    },
+    {
+     "w": "only",
+     "s": 0.51
+    },
+    {
+     "w": "takes",
+     "s": 0.76
+    },
+    {
+     "w": "one",
+     "s": 1.11
+    }
+   ]
+  },
+  {
+   "id": "wave",
+   "from": 661,
+   "frames": 181,
+   "start": 22.033,
+   "dur": 6.033,
+   "wordsLocal": [
+    {
+     "w": "Now",
+     "s": 0.11
+    },
+    {
+     "w": "every",
+     "s": 0.32
+    },
+    {
+     "w": "full",
+     "s": 0.67
+    },
+    {
+     "w": "moon",
+     "s": 0.93
+    },
+    {
+     "w": "Mia",
+     "s": 1.22
+    },
+    {
+     "w": "waves",
+     "s": 1.43
+    },
+    {
+     "w": "at",
+     "s": 1.79
+    },
+    {
+     "w": "the",
+     "s": 1.85
+    },
+    {
+     "w": "moon",
+     "s": 1.91
+    },
+    {
+     "w": "and",
+     "s": 2.52
+    },
+    {
+     "w": "someone",
+     "s": 2.61
+    },
+    {
+     "w": "waves",
+     "s": 2.88
+    },
+    {
+     "w": "back",
+     "s": 3.13
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "s": 0.11,
+   "e": 0.18,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "this",
+   "s": 0.18,
+   "e": 0.42,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "world",
+   "s": 0.42,
+   "e": 0.94,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "the",
+   "s": 1.19,
+   "e": 1.33,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "full",
+   "s": 1.33,
+   "e": 1.51,
+   "k": "y",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "moon",
+   "s": 1.51,
+   "e": 1.76,
+   "k": "y",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "takes",
+   "s": 1.76,
+   "e": 2.05,
+   "k": "r",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "one",
+   "s": 2.05,
+   "e": 2.24,
+   "k": "r",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "kid",
+   "s": 2.24,
+   "e": 2.63,
+   "k": null,
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "When",
+   "s": 3.51,
+   "e": 3.68,
+   "k": null,
+   "end": false,
+   "scene": "hide"
+  },
+  {
+   "w": "its",
+   "s": 3.68,
+   "e": 3.84,
+   "k": null,
+   "end": false,
+   "scene": "hide"
+  },
+  {
+   "w": "eyes",
+   "s": 3.84,
+   "e": 4.06,
+   "k": "b",
+   "end": false,
+   "scene": "hide"
+  },
+  {
+   "w": "open",
+   "s": 4.06,
+   "e": 4.43,
+   "k": null,
+   "end": true,
+   "scene": "hide"
+  },
+  {
+   "w": "everyone",
+   "s": 4.43,
+   "e": 4.83,
+   "k": null,
+   "end": false,
+   "scene": "hide"
+  },
+  {
+   "w": "hides",
+   "s": 4.83,
+   "e": 5.31,
+   "k": "b",
+   "end": true,
+   "scene": "hide"
+  },
+  {
+   "w": "Mia",
+   "s": 5.767,
+   "e": 5.907,
+   "k": null,
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "laughed",
+   "s": 5.907,
+   "e": 6.357,
+   "k": "r",
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "at",
+   "s": 6.357,
+   "e": 6.457,
+   "k": null,
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "Ben",
+   "s": 6.457,
+   "e": 6.637,
+   "k": null,
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "for",
+   "s": 6.637,
+   "e": 6.817,
+   "k": null,
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "hiding",
+   "s": 6.817,
+   "e": 7.387,
+   "k": null,
+   "end": true,
+   "scene": "laugh"
+  },
+  {
+   "w": "It's",
+   "s": 7.387,
+   "e": 7.587,
+   "k": null,
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "just",
+   "s": 7.587,
+   "e": 7.877,
+   "k": null,
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "a",
+   "s": 7.877,
+   "e": 7.907,
+   "k": null,
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "story",
+   "s": 7.907,
+   "e": 8.367,
+   "k": "y",
+   "end": true,
+   "scene": "laugh"
+  },
+  {
+   "w": "Then",
+   "s": 8.887,
+   "e": 9.029,
+   "k": null,
+   "end": false,
+   "scene": "found"
+  },
+  {
+   "w": "the",
+   "s": 9.029,
+   "e": 9.169,
+   "k": null,
+   "end": false,
+   "scene": "found"
+  },
+  {
+   "w": "light",
+   "s": 9.169,
+   "e": 9.415,
+   "k": "b",
+   "end": false,
+   "scene": "found"
+  },
+  {
+   "w": "found",
+   "s": 9.415,
+   "e": 9.719,
+   "k": "r",
+   "end": false,
+   "scene": "found"
+  },
+  {
+   "w": "her",
+   "s": 9.719,
+   "e": 9.907,
+   "k": null,
+   "end": true,
+   "scene": "found"
+  },
+  {
+   "w": "Mia",
+   "s": 10.877,
+   "e": 10.977,
+   "k": null,
+   "end": false,
+   "scene": "float"
+  },
+  {
+   "w": "started",
+   "s": 10.977,
+   "e": 11.337,
+   "k": null,
+   "end": false,
+   "scene": "float"
+  },
+  {
+   "w": "floating",
+   "s": 11.337,
+   "e": 11.757,
+   "k": "p",
+   "end": false,
+   "scene": "float"
+  },
+  {
+   "w": "up",
+   "s": 11.757,
+   "e": 11.857,
+   "k": null,
+   "end": false,
+   "scene": "float"
+  },
+  {
+   "w": "toward",
+   "s": 11.857,
+   "e": 12.167,
+   "k": null,
+   "end": false,
+   "scene": "float"
+  },
+  {
+   "w": "the",
+   "s": 12.167,
+   "e": 12.317,
+   "k": null,
+   "end": false,
+   "scene": "float"
+  },
+  {
+   "w": "moon",
+   "s": 12.317,
+   "e": 12.727,
+   "k": "y",
+   "end": true,
+   "scene": "float"
+  },
+  {
+   "w": "Ben",
+   "s": 13.943,
+   "e": 14.036,
+   "k": null,
+   "end": false,
+   "scene": "hidden"
+  },
+  {
+   "w": "could",
+   "s": 14.036,
+   "e": 14.193,
+   "k": null,
+   "end": false,
+   "scene": "hidden"
+  },
+  {
+   "w": "have",
+   "s": 14.193,
+   "e": 14.342,
+   "k": null,
+   "end": false,
+   "scene": "hidden"
+  },
+  {
+   "w": "stayed",
+   "s": 14.343,
+   "e": 14.612,
+   "k": null,
+   "end": false,
+   "scene": "hidden"
+  },
+  {
+   "w": "hidden",
+   "s": 14.613,
+   "e": 14.973,
+   "k": "b",
+   "end": true,
+   "scene": "hidden"
+  },
+  {
+   "w": "Instead",
+   "s": 15.8,
+   "e": 16.28,
+   "k": null,
+   "end": true,
+   "scene": "jump"
+  },
+  {
+   "w": "he",
+   "s": 16.28,
+   "e": 16.29,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "jumped",
+   "s": 16.29,
+   "e": 16.57,
+   "k": "g",
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "into",
+   "s": 16.57,
+   "e": 16.76,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "the",
+   "s": 16.76,
+   "e": 16.9,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "light",
+   "s": 16.9,
+   "e": 17.18,
+   "k": "b",
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "and",
+   "s": 17.18,
+   "e": 17.33,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "pushed",
+   "s": 17.33,
+   "e": 17.57,
+   "k": "g",
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "her",
+   "s": 17.57,
+   "e": 17.7,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "out",
+   "s": 17.7,
+   "e": 17.97,
+   "k": null,
+   "end": true,
+   "scene": "jump"
+  },
+  {
+   "w": "The",
+   "s": 19.067,
+   "e": 19.217,
+   "k": null,
+   "end": false,
+   "scene": "takes"
+  },
+  {
+   "w": "moon",
+   "s": 19.217,
+   "e": 19.477,
+   "k": "y",
+   "end": false,
+   "scene": "takes"
+  },
+  {
+   "w": "only",
+   "s": 19.477,
+   "e": 19.727,
+   "k": null,
+   "end": false,
+   "scene": "takes"
+  },
+  {
+   "w": "takes",
+   "s": 19.727,
+   "e": 20.077,
+   "k": "r",
+   "end": false,
+   "scene": "takes"
+  },
+  {
+   "w": "one",
+   "s": 20.077,
+   "e": 20.427,
+   "k": "r",
+   "end": true,
+   "scene": "takes"
+  },
+  {
+   "w": "Now",
+   "s": 22.143,
+   "e": 22.353,
+   "k": null,
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "every",
+   "s": 22.353,
+   "e": 22.703,
+   "k": null,
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "full",
+   "s": 22.703,
+   "e": 22.963,
+   "k": "y",
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "moon",
+   "s": 22.963,
+   "e": 23.253,
+   "k": "y",
+   "end": true,
+   "scene": "wave"
+  },
+  {
+   "w": "Mia",
+   "s": 23.253,
+   "e": 23.463,
+   "k": null,
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "waves",
+   "s": 23.463,
+   "e": 23.823,
+   "k": "y",
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "at",
+   "s": 23.823,
+   "e": 23.883,
+   "k": null,
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "the",
+   "s": 23.883,
+   "e": 23.943,
+   "k": null,
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "moon",
+   "s": 23.943,
+   "e": 24.073,
+   "k": "y",
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "and",
+   "s": 24.553,
+   "e": 24.643,
+   "k": null,
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "someone",
+   "s": 24.643,
+   "e": 24.913,
+   "k": "r",
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "waves",
+   "s": 24.913,
+   "e": 25.163,
+   "k": "y",
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "back",
+   "s": 25.163,
+   "e": 25.533,
+   "k": "r",
+   "end": true,
+   "scene": "wave"
+  }
+ ]
+}
