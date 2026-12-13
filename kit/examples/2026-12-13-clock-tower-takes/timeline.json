@@ -1,0 +1,1002 @@
+{
+ "title": "In this world... at midnight, the clock tower takes one kid.",
+ "fps": 30,
+ "frames": 835,
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "frames": 115,
+   "start": 0.0,
+   "dur": 3.833,
+   "wordsLocal": [
+    {
+     "w": "In",
+     "s": 0.1
+    },
+    {
+     "w": "this",
+     "s": 0.2
+    },
+    {
+     "w": "world",
+     "s": 0.48
+    },
+    {
+     "w": "at",
+     "s": 1.25
+    },
+    {
+     "w": "midnight",
+     "s": 1.34
+    },
+    {
+     "w": "the",
+     "s": 1.82
+    },
+    {
+     "w": "clock",
+     "s": 1.93
+    },
+    {
+     "w": "tower",
+     "s": 2.15
+    },
+    {
+     "w": "takes",
+     "s": 2.41
+    },
+    {
+     "w": "one",
+     "s": 2.71
+    },
+    {
+     "w": "kid",
+     "s": 2.91
+    }
+   ]
+  },
+  {
+   "id": "hands",
+   "from": 115,
+   "frames": 66,
+   "start": 3.833,
+   "dur": 2.2,
+   "wordsLocal": [
+    {
+     "w": "Its",
+     "s": 0.11
+    },
+    {
+     "w": "hands",
+     "s": 0.27
+    },
+    {
+     "w": "point",
+     "s": 0.51
+    },
+    {
+     "w": "at",
+     "s": 0.824
+    },
+    {
+     "w": "the",
+     "s": 0.95
+    },
+    {
+     "w": "one",
+     "s": 1.08
+    },
+    {
+     "w": "it",
+     "s": 1.25
+    },
+    {
+     "w": "wants",
+     "s": 1.36
+    }
+   ]
+  },
+  {
+   "id": "laugh",
+   "from": 181,
+   "frames": 67,
+   "start": 6.033,
+   "dur": 2.233,
+   "wordsLocal": [
+    {
+     "w": "Ben",
+     "s": 0.09
+    },
+    {
+     "w": "laughed",
+     "s": 0.23
+    },
+    {
+     "w": "at",
+     "s": 0.63
+    },
+    {
+     "w": "Leo",
+     "s": 0.74
+    },
+    {
+     "w": "for",
+     "s": 0.91
+    },
+    {
+     "w": "being",
+     "s": 1.08
+    },
+    {
+     "w": "scared",
+     "s": 1.37
+    }
+   ]
+  },
+  {
+   "id": "point",
+   "from": 248,
+   "frames": 68,
+   "start": 8.267,
+   "dur": 2.267,
+   "wordsLocal": [
+    {
+     "w": "Then",
+     "s": 0.13
+    },
+    {
+     "w": "the",
+     "s": 0.26
+    },
+    {
+     "w": "hands",
+     "s": 0.41
+    },
+    {
+     "w": "pointed",
+     "s": 0.68
+    },
+    {
+     "w": "at",
+     "s": 1.02
+    },
+    {
+     "w": "Ben",
+     "s": 1.13
+    }
+   ]
+  },
+  {
+   "id": "chime",
+   "from": 316,
+   "frames": 92,
+   "start": 10.533,
+   "dur": 3.067,
+   "wordsLocal": [
+    {
+     "w": "The",
+     "s": 0.1
+    },
+    {
+     "w": "clock",
+     "s": 0.23
+    },
+    {
+     "w": "began",
+     "s": 0.51
+    },
+    {
+     "w": "to",
+     "s": 0.79
+    },
+    {
+     "w": "chime",
+     "s": 0.85
+    },
+    {
+     "w": "and",
+     "s": 1.3
+    },
+    {
+     "w": "Ben",
+     "s": 1.41
+    },
+    {
+     "w": "couldn't",
+     "s": 1.56
+    },
+    {
+     "w": "move",
+     "s": 1.97
+    }
+   ]
+  },
+  {
+   "id": "ran",
+   "from": 408,
+   "frames": 67,
+   "start": 13.6,
+   "dur": 2.233,
+   "wordsLocal": [
+    {
+     "w": "Everyone",
+     "s": 0.14
+    },
+    {
+     "w": "ran",
+     "s": 0.65
+    },
+    {
+     "w": "except",
+     "s": 0.9
+    },
+    {
+     "w": "Leo",
+     "s": 1.31
+    }
+   ]
+  },
+  {
+   "id": "jump",
+   "from": 475,
+   "frames": 100,
+   "start": 15.833,
+   "dur": 3.333,
+   "wordsLocal": [
+    {
+     "w": "He",
+     "s": 0.12
+    },
+    {
+     "w": "jumped",
+     "s": 0.2
+    },
+    {
+     "w": "in",
+     "s": 0.64
+    },
+    {
+     "w": "front",
+     "s": 0.71
+    },
+    {
+     "w": "of",
+     "s": 1.03
+    },
+    {
+     "w": "Ben",
+     "s": 1.38
+    },
+    {
+     "w": "and",
+     "s": 1.47
+    },
+    {
+     "w": "the",
+     "s": 1.61
+    },
+    {
+     "w": "hands",
+     "s": 1.75
+    },
+    {
+     "w": "pointed",
+     "s": 2.0
+    },
+    {
+     "w": "at",
+     "s": 2.31
+    },
+    {
+     "w": "him",
+     "s": 2.4
+    }
+   ]
+  },
+  {
+   "id": "gone",
+   "from": 575,
+   "frames": 85,
+   "start": 19.167,
+   "dur": 2.833,
+   "wordsLocal": [
+    {
+     "w": "On",
+     "s": 0.09
+    },
+    {
+     "w": "the",
+     "s": 0.16
+    },
+    {
+     "w": "twelfth",
+     "s": 0.34
+    },
+    {
+     "w": "chime",
+     "s": 0.74
+    },
+    {
+     "w": "Leo",
+     "s": 1.1
+    },
+    {
+     "w": "was",
+     "s": 1.26
+    },
+    {
+     "w": "gone",
+     "s": 1.42
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "from": 660,
+   "frames": 175,
+   "start": 22.0,
+   "dur": 5.833,
+   "wordsLocal": [
+    {
+     "w": "Now",
+     "s": 0.11
+    },
+    {
+     "w": "every",
+     "s": 0.32
+    },
+    {
+     "w": "midnight",
+     "s": 0.58
+    },
+    {
+     "w": "a",
+     "s": 1.1
+    },
+    {
+     "w": "little",
+     "s": 1.16
+    },
+    {
+     "w": "door",
+     "s": 1.55
+    },
+    {
+     "w": "opens",
+     "s": 1.8
+    },
+    {
+     "w": "and",
+     "s": 2.21
+    },
+    {
+     "w": "Leo",
+     "s": 2.39
+    },
+    {
+     "w": "waves",
+     "s": 2.6
+    },
+    {
+     "w": "at",
+     "s": 2.96
+    },
+    {
+     "w": "Ben",
+     "s": 3.06
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "s": 0.1,
+   "e": 0.2,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "this",
+   "s": 0.2,
+   "e": 0.48,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "world",
+   "s": 0.48,
+   "e": 1.0,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "at",
+   "s": 1.25,
+   "e": 1.34,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "midnight",
+   "s": 1.34,
+   "e": 1.82,
+   "k": "p",
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "the",
+   "s": 1.82,
+   "e": 1.93,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "clock",
+   "s": 1.93,
+   "e": 2.15,
+   "k": "o",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "tower",
+   "s": 2.15,
+   "e": 2.41,
+   "k": "o",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "takes",
+   "s": 2.41,
+   "e": 2.71,
+   "k": "r",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "one",
+   "s": 2.71,
+   "e": 2.91,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "kid",
+   "s": 2.91,
+   "e": 3.31,
+   "k": null,
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "Its",
+   "s": 3.943,
+   "e": 4.103,
+   "k": null,
+   "end": false,
+   "scene": "hands"
+  },
+  {
+   "w": "hands",
+   "s": 4.103,
+   "e": 4.343,
+   "k": "y",
+   "end": false,
+   "scene": "hands"
+  },
+  {
+   "w": "point",
+   "s": 4.343,
+   "e": 4.657,
+   "k": "r",
+   "end": false,
+   "scene": "hands"
+  },
+  {
+   "w": "at",
+   "s": 4.657,
+   "e": 4.783,
+   "k": null,
+   "end": false,
+   "scene": "hands"
+  },
+  {
+   "w": "the",
+   "s": 4.783,
+   "e": 4.913,
+   "k": null,
+   "end": false,
+   "scene": "hands"
+  },
+  {
+   "w": "one",
+   "s": 4.913,
+   "e": 5.083,
+   "k": null,
+   "end": false,
+   "scene": "hands"
+  },
+  {
+   "w": "it",
+   "s": 5.083,
+   "e": 5.193,
+   "k": null,
+   "end": false,
+   "scene": "hands"
+  },
+  {
+   "w": "wants",
+   "s": 5.193,
+   "e": 5.683,
+   "k": null,
+   "end": true,
+   "scene": "hands"
+  },
+  {
+   "w": "Ben",
+   "s": 6.123,
+   "e": 6.263,
+   "k": null,
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "laughed",
+   "s": 6.263,
+   "e": 6.663,
+   "k": "r",
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "at",
+   "s": 6.663,
+   "e": 6.773,
+   "k": null,
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "Leo",
+   "s": 6.773,
+   "e": 6.943,
+   "k": null,
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "for",
+   "s": 6.943,
+   "e": 7.113,
+   "k": null,
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "being",
+   "s": 7.113,
+   "e": 7.403,
+   "k": null,
+   "end": false,
+   "scene": "laugh"
+  },
+  {
+   "w": "scared",
+   "s": 7.403,
+   "e": 7.963,
+   "k": "p",
+   "end": true,
+   "scene": "laugh"
+  },
+  {
+   "w": "Then",
+   "s": 8.397,
+   "e": 8.527,
+   "k": null,
+   "end": false,
+   "scene": "point"
+  },
+  {
+   "w": "the",
+   "s": 8.527,
+   "e": 8.677,
+   "k": null,
+   "end": false,
+   "scene": "point"
+  },
+  {
+   "w": "hands",
+   "s": 8.677,
+   "e": 8.947,
+   "k": "y",
+   "end": false,
+   "scene": "point"
+  },
+  {
+   "w": "pointed",
+   "s": 8.947,
+   "e": 9.287,
+   "k": "r",
+   "end": false,
+   "scene": "point"
+  },
+  {
+   "w": "at",
+   "s": 9.287,
+   "e": 9.397,
+   "k": null,
+   "end": false,
+   "scene": "point"
+  },
+  {
+   "w": "Ben",
+   "s": 9.397,
+   "e": 9.727,
+   "k": null,
+   "end": true,
+   "scene": "point"
+  },
+  {
+   "w": "The",
+   "s": 10.633,
+   "e": 10.763,
+   "k": null,
+   "end": false,
+   "scene": "chime"
+  },
+  {
+   "w": "clock",
+   "s": 10.763,
+   "e": 11.043,
+   "k": "o",
+   "end": false,
+   "scene": "chime"
+  },
+  {
+   "w": "began",
+   "s": 11.043,
+   "e": 11.323,
+   "k": null,
+   "end": false,
+   "scene": "chime"
+  },
+  {
+   "w": "to",
+   "s": 11.323,
+   "e": 11.383,
+   "k": null,
+   "end": false,
+   "scene": "chime"
+  },
+  {
+   "w": "chime",
+   "s": 11.383,
+   "e": 11.833,
+   "k": "y",
+   "end": true,
+   "scene": "chime"
+  },
+  {
+   "w": "and",
+   "s": 11.833,
+   "e": 11.943,
+   "k": null,
+   "end": false,
+   "scene": "chime"
+  },
+  {
+   "w": "Ben",
+   "s": 11.943,
+   "e": 12.093,
+   "k": null,
+   "end": false,
+   "scene": "chime"
+  },
+  {
+   "w": "couldn't",
+   "s": 12.093,
+   "e": 12.503,
+   "k": null,
+   "end": false,
+   "scene": "chime"
+  },
+  {
+   "w": "move",
+   "s": 12.503,
+   "e": 12.893,
+   "k": "r",
+   "end": true,
+   "scene": "chime"
+  },
+  {
+   "w": "Everyone",
+   "s": 13.74,
+   "e": 14.25,
+   "k": null,
+   "end": false,
+   "scene": "ran"
+  },
+  {
+   "w": "ran",
+   "s": 14.25,
+   "e": 14.5,
+   "k": null,
+   "end": true,
+   "scene": "ran"
+  },
+  {
+   "w": "except",
+   "s": 14.5,
+   "e": 14.91,
+   "k": null,
+   "end": false,
+   "scene": "ran"
+  },
+  {
+   "w": "Leo",
+   "s": 14.91,
+   "e": 15.36,
+   "k": null,
+   "end": true,
+   "scene": "ran"
+  },
+  {
+   "w": "He",
+   "s": 15.953,
+   "e": 16.033,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "jumped",
+   "s": 16.033,
+   "e": 16.473,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "in",
+   "s": 16.473,
+   "e": 16.543,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "front",
+   "s": 16.543,
+   "e": 16.863,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "of",
+   "s": 16.863,
+   "e": 17.213,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "Ben",
+   "s": 17.213,
+   "e": 17.303,
+   "k": null,
+   "end": true,
+   "scene": "jump"
+  },
+  {
+   "w": "and",
+   "s": 17.303,
+   "e": 17.443,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "the",
+   "s": 17.443,
+   "e": 17.583,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "hands",
+   "s": 17.583,
+   "e": 17.833,
+   "k": "y",
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "pointed",
+   "s": 17.833,
+   "e": 18.143,
+   "k": "r",
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "at",
+   "s": 18.143,
+   "e": 18.233,
+   "k": null,
+   "end": false,
+   "scene": "jump"
+  },
+  {
+   "w": "him",
+   "s": 18.233,
+   "e": 18.553,
+   "k": null,
+   "end": true,
+   "scene": "jump"
+  },
+  {
+   "w": "On",
+   "s": 19.257,
+   "e": 19.327,
+   "k": null,
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "the",
+   "s": 19.327,
+   "e": 19.507,
+   "k": null,
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "twelfth",
+   "s": 19.507,
+   "e": 19.907,
+   "k": "r",
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "chime",
+   "s": 19.907,
+   "e": 20.267,
+   "k": "y",
+   "end": true,
+   "scene": "gone"
+  },
+  {
+   "w": "Leo",
+   "s": 20.267,
+   "e": 20.427,
+   "k": null,
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "was",
+   "s": 20.427,
+   "e": 20.587,
+   "k": null,
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "gone",
+   "s": 20.587,
+   "e": 20.997,
+   "k": "r",
+   "end": true,
+   "scene": "gone"
+  },
+  {
+   "w": "Now",
+   "s": 22.11,
+   "e": 22.32,
+   "k": null,
+   "end": false,
+   "scene": "door"
+  },
+  {
+   "w": "every",
+   "s": 22.32,
+   "e": 22.58,
+   "k": null,
+   "end": false,
+   "scene": "door"
+  },
+  {
+   "w": "midnight",
+   "s": 22.58,
+   "e": 23.1,
+   "k": "p",
+   "end": true,
+   "scene": "door"
+  },
+  {
+   "w": "a",
+   "s": 23.1,
+   "e": 23.16,
+   "k": null,
+   "end": false,
+   "scene": "door"
+  },
+  {
+   "w": "little",
+   "s": 23.16,
+   "e": 23.55,
+   "k": null,
+   "end": false,
+   "scene": "door"
+  },
+  {
+   "w": "door",
+   "s": 23.55,
+   "e": 23.8,
+   "k": "y",
+   "end": false,
+   "scene": "door"
+  },
+  {
+   "w": "opens",
+   "s": 23.8,
+   "e": 24.21,
+   "k": null,
+   "end": false,
+   "scene": "door"
+  },
+  {
+   "w": "and",
+   "s": 24.21,
+   "e": 24.39,
+   "k": null,
+   "end": false,
+   "scene": "door"
+  },
+  {
+   "w": "Leo",
+   "s": 24.39,
+   "e": 24.6,
+   "k": null,
+   "end": false,
+   "scene": "door"
+  },
+  {
+   "w": "waves",
+   "s": 24.6,
+   "e": 24.96,
+   "k": "b",
+   "end": false,
+   "scene": "door"
+  },
+  {
+   "w": "at",
+   "s": 24.96,
+   "e": 25.06,
+   "k": null,
+   "end": false,
+   "scene": "door"
+  },
+  {
+   "w": "Ben",
+   "s": 25.06,
+   "e": 25.34,
+   "k": null,
+   "end": true,
+   "scene": "door"
+  }
+ ]
+}

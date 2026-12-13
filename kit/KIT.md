@@ -82,6 +82,10 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
    never hides behind the hook title or captions), a `Beam` of moonlight (additive cylinders + ground spot + light + rising
    motes) that lifts kids up, and two Shot fields: `noMoon` (hide the world's little moon) and `hideTable` (remove the picnic
    table, open grass in front of the lunch stand; kids hide sitting against the stand's front at z≈40.25).
+   `kit/examples/2026-12-13-clock-tower-takes/` has a `Tower` across the road (x≈-17.5, z≈-12.5; clock face with eyes, grin and
+   hands drawn on a canvas, a little door with a ledge), a glowing clock `Dial` on the ground under a kid, chime `Pulses`, and an
+   `aim(pos, target, py, px)` camera helper (puts a world point at a chosen screen pixel). Kids are ~3.5 units tall at scale 0.6:
+   keep cameras 7–10 units away for a full body.
    The lamp at z=-44 was removed (it blocked the path to the house at z=-45). `kit/examples/2026-12-10-stay-mad-wall/` has a brick `Wall`
    that grows row by row and crumbles (good template for any growing/vanishing prop).
    The hook line is shown automatically in big text at the top for the whole first scene (`HookTitle.tsx`,
@@ -135,7 +139,7 @@ viewer left at ~20 s of 53 s (TikTok 10–15 s), so most people never saw the tw
   him left behind, his glowing eyes in the dark, a door left open for him. Example: `kit/examples/2026-12-10-fog-takes/`
   (every night at nine the fog takes anyone outside; the new kid saves Max, his bully, and the fog takes him instead).
 - **Change everything else every time**: a new rule, a new monster (never reuse one from stories.md: the shadow that
-  steps closer, the nine o'clock fog, the snowman that moves when nobody looks and the full moon that takes one kid are used), a new setting, a different hero and a different person saved.
+  steps closer, the nine o'clock fog, the snowman that moves when nobody looks, the full moon that takes one kid and the midnight clock tower are used), a new setting, a different hero and a different person saved.
 - **Child-safe line (YouTube removes scary videos that use kid-style cartoon characters if they cross it):** no
   blood, injury, weapons, violence or on-screen death; being taken is a magical vanish, never pain. Scares come from
   mystery, shadows, fog, glowing eyes, things moving on their own, things that get closer, rules with consequences.

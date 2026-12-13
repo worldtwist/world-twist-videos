@@ -1,0 +1,11 @@
+{
+ "hook": [{"t": 0.05, "type": "sting"}, {"t": 0.1, "type": "heartbeat"}, {"t": 0.5, "type": "whoosh"}, {"t": 1.3, "type": "thud"}, {"t": 2.4, "type": "swell"}, {"t": 2.6, "type": "sting"}],
+ "hands": [{"t": 0.1, "type": "creak"}, {"t": 0.7, "type": "whoosh"}, {"t": 1.4, "type": "whoosh"}, {"t": 1.9, "type": "heartbeat"}],
+ "laugh": [{"t": 0.15, "type": "pop"}, {"t": 1.2, "type": "pop"}, {"t": 1.9, "type": "creak"}],
+ "point": [{"t": 0.1, "type": "whoosh"}, {"t": 0.6, "type": "swell"}, {"t": 0.75, "type": "thud"}, {"t": 0.78, "type": "sting"}, {"t": 1.6, "type": "heartbeat"}],
+ "chime": [{"t": 0.3, "type": "thud"}, {"t": 1.25, "type": "thud"}, {"t": 2.2, "type": "thud"}, {"t": 0.9, "type": "heartbeat"}, {"t": 1.9, "type": "heartbeat"}, {"t": 2.6, "type": "heartbeat"}],
+ "ran": [{"t": 0.1, "type": "whoosh"}, {"t": 0.35, "type": "whoosh"}, {"t": 1.2, "type": "calm"}, {"t": 1.4, "type": "heartbeat"}],
+ "jump": [{"t": 0.2, "type": "whoosh"}, {"t": 0.9, "type": "whoosh"}, {"t": 1.35, "type": "thud"}, {"t": 1.6, "type": "swell"}, {"t": 1.78, "type": "sting"}, {"t": 2.2, "type": "drop"}],
+ "gone": [{"type": "calm"}, {"t": 0.15, "type": "thud"}, {"t": 0.55, "type": "grow"}, {"t": 1.0, "type": "swell"}, {"t": 1.25, "type": "sparkle"}, {"t": 1.6, "type": "thud"}],
+ "door": [{"type": "calm"}, {"t": 1.0, "type": "creak"}, {"t": 2.2, "type": "pop"}, {"t": 3.2, "type": "heartbeat"}, {"t": 4.1, "type": "swell"}, {"t": 4.4, "type": "sting"}, {"t": 5.0, "type": "heartbeat"}]
+}

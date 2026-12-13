@@ -2,14 +2,15 @@
 
 Updated before every video by the daily task (KIT.md section 0b). Numbers are lifetime totals at the time of the check.
 
-## Current lessons (2026-12-12)
+## Current lessons (2026-12-13)
 - Every video lands in the same ~1,100–2,200-view test batch on YouTube and Instagram and stops. The bottleneck is retention, not the topic.
-- Old style (~53 s): 31–43% swiped away on Instagram in the first 3 s, average watch ~20 s (38–45%), TikTok 10–15 s. Best holds were the colourful transformations (2026-11-11/12: 63–66%). 'Max is mean → shrinks → learns' is retired.
-- The spooky hook works: the snowman (2026-12-11, the only post that morning) had 29.4% skip on Instagram, the best since November (December old-style average ~37%), with the monster's glowing face on screen at second 0 + the hook in big text. Keep it.
-- But viewers still leave mid-story: spooky reels hold 12–13 s of 28–32 s (39–43%), the same share as the old style. They leave around 12–13 s, right after the first scare, when the middle goes quiet. Put the turning point by ~9 s and a new escalation every 2–3 s until the ending.
-- Extra posts on the same day get buried on Instagram: the 12:21 and 13:11 reels of 2026-12-10 got 155 and 365 views (45% skip) while the 09:30 post got 2,195. One video a day, at 09:30.
-- YouTube: the four spooky shorts sit at 1,126–1,313 views, like rate 1.3–2.1% (fog-takes, hero saves the bully, best at 2.1%). No breakout yet.
-- Comments are 0 on every spooky video ("Would you have gone back?" got none). Try a direct YES/NO question about an open ending ("Should Ben come back? YES or NO").
+- Old style (~53 s): 31–43% swiped away on Instagram in the first 3 s, average watch ~20 s (38–45%), TikTok 10–15 s. 'Max is mean → shrinks → learns' is retired.
+- BEST HOOK SO FAR: the moon (2026-12-12): 20.8% skip (best ever, channel average ~34%) and 14.5 s of 28 s watched (52%, the first spooky video above 50%). Frame 0 = a giant monster FACE filling the top half, opening glowing eyes and moving, with the rule in big text and said in ≤3 s. Copy that every time.
+- A small or still monster is not enough: the snowman's skip rose from 29.4% (first hours) to 38.9% after a full day, 12.9 s of 32 s (41%). The face must be big and doing something weird at second 0.
+- Viewers still leave in the middle: put the turning point by ~8–9 s and a new escalation every 2–3 s (cuts, a new sound, a reveal) until the ending. ~28 s works better than 32 s.
+- Extra posts on the same day get buried on Instagram (155 and 365 views for the 12:21/13:11 reels of 2026-12-10 vs 2,195 at 09:30). One video a day, at 09:30.
+- YouTube: spooky shorts 1,126–1,313 views, like rate 1.3–2.1% (fog-takes best). No breakout yet.
+- Comments are still 0 on every spooky video, even with "Should Ben come back? YES or NO". Keep a direct YES/NO question about the ending; try asking viewers to pick a side ("Would YOU have stepped in? YES or NO").
 - Shares are rare; the two shared videos (laugh-float 18, worry backpack 32) had a relatable feeling, not just a lesson.
 
 ## Per video
@@ -44,7 +45,8 @@ Updated before every video by the daily task (KIT.md section 0b). Numbers are li
 | 2026-12-10 | stay-mad-wall | 54 | 2195 | 23.9 | 44 | 32.0 | 45 | 0 | 1154 | 17 |
 | 2026-12-10 | shadow-step-closer (2nd post of the day, 12:21) | 28 | 155 | 12.0 | 43 | 45.3 | 2 | 0 | 1313 | 17 |
 | 2026-12-10 | fog-takes (3rd post of the day, 13:11) | 32 | 365 | 12.5 | 39 | 45.3 | 2 | 0 | 1171 | 24 |
+| 2026-12-11 | snowman-blink | 32 | 1351 | 12.9 | 41 | 38.9 | 15 | 0 | 1126 | 18 |
 
-Early numbers (not in the table yet, <24 h old at the 2026-12-12 check): 2026-12-11 snowman-blink, 32 s: IG 1,128 views, 13.1 s average (41%), 29.4% skip; YT 1,126 views, 18 likes.
+Early numbers (not in the table yet, <24 h old at the 2026-12-13 check): 2026-12-12 moon-takes, 28 s: IG 1,775 views, 14.5 s average (52%), 20.8% skip, 11 likes, 0 comments; YT not refreshed in Buffer yet (0 at 09:31 on 12-12).
 
 Sources: Instagram from Metricool (brand 7969308, reels metrics IGRE*), YouTube from Buffer post metrics. TikTok (Buffer) only has 2026-11-08…11-17 (10–15 s average watch, 136–908 views) because Buffer lost its TikTok authorization on 2026-11-19. YouTube watch time is not available (Windsor free plan blocks reads with 3 accounts connected).
