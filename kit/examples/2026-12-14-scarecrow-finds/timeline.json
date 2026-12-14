@@ -1,0 +1,1083 @@
+{
+ "title": "In this world... if the scarecrow finds you, you become the scarecrow.",
+ "fps": 30,
+ "frames": 888,
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "frames": 118,
+   "start": 0.0,
+   "dur": 3.933,
+   "wordsLocal": [
+    {
+     "w": "In",
+     "s": 0.11
+    },
+    {
+     "w": "this",
+     "s": 0.19
+    },
+    {
+     "w": "world",
+     "s": 0.46
+    },
+    {
+     "w": "if",
+     "s": 1.25
+    },
+    {
+     "w": "the",
+     "s": 1.3
+    },
+    {
+     "w": "scarecrow",
+     "s": 1.47
+    },
+    {
+     "w": "finds",
+     "s": 2.03
+    },
+    {
+     "w": "you",
+     "s": 2.27
+    },
+    {
+     "w": "you",
+     "s": 2.54
+    },
+    {
+     "w": "become",
+     "s": 2.66
+    },
+    {
+     "w": "the",
+     "s": 2.91
+    },
+    {
+     "w": "scarecrow",
+     "s": 3.1
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "from": 118,
+   "frames": 88,
+   "start": 3.933,
+   "dur": 2.933,
+   "wordsLocal": [
+    {
+     "w": "Every",
+     "s": 0.1
+    },
+    {
+     "w": "midnight",
+     "s": 0.34
+    },
+    {
+     "w": "it",
+     "s": 0.9
+    },
+    {
+     "w": "covers",
+     "s": 1.02
+    },
+    {
+     "w": "its",
+     "s": 1.34
+    },
+    {
+     "w": "eyes",
+     "s": 1.5
+    },
+    {
+     "w": "and",
+     "s": 1.72
+    },
+    {
+     "w": "counts",
+     "s": 1.88
+    },
+    {
+     "w": "to",
+     "s": 2.23
+    },
+    {
+     "w": "ten",
+     "s": 2.35
+    }
+   ]
+  },
+  {
+   "id": "hide",
+   "from": 206,
+   "frames": 73,
+   "start": 6.867,
+   "dur": 2.433,
+   "wordsLocal": [
+    {
+     "w": "Everyone",
+     "s": 0.14
+    },
+    {
+     "w": "hid",
+     "s": 0.57
+    },
+    {
+     "w": "Max",
+     "s": 0.97
+    },
+    {
+     "w": "took",
+     "s": 1.07
+    },
+    {
+     "w": "the",
+     "s": 1.32
+    },
+    {
+     "w": "best",
+     "s": 1.51
+    },
+    {
+     "w": "spot",
+     "s": 1.76
+    }
+   ]
+  },
+  {
+   "id": "shut",
+   "from": 279,
+   "frames": 54,
+   "start": 9.3,
+   "dur": 1.8,
+   "wordsLocal": [
+    {
+     "w": "and",
+     "s": 0.15
+    },
+    {
+     "w": "wouldn't",
+     "s": 0.22
+    },
+    {
+     "w": "let",
+     "s": 0.64
+    },
+    {
+     "w": "the",
+     "s": 0.8
+    },
+    {
+     "w": "new",
+     "s": 0.96
+    },
+    {
+     "w": "kid",
+     "s": 1.12
+    },
+    {
+     "w": "in",
+     "s": 1.28
+    }
+   ]
+  },
+  {
+   "id": "ten",
+   "from": 333,
+   "frames": 70,
+   "start": 11.1,
+   "dur": 2.333,
+   "wordsLocal": [
+    {
+     "w": "Eight",
+     "s": 0.1
+    },
+    {
+     "w": "nine",
+     "s": 0.822
+    },
+    {
+     "w": "ten",
+     "s": 1.577
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "from": 403,
+   "frames": 74,
+   "start": 13.433,
+   "dur": 2.467,
+   "wordsLocal": [
+    {
+     "w": "Its",
+     "s": 0.11
+    },
+    {
+     "w": "head",
+     "s": 0.3
+    },
+    {
+     "w": "turned",
+     "s": 0.54
+    },
+    {
+     "w": "right",
+     "s": 1.04
+    },
+    {
+     "w": "at",
+     "s": 1.2
+    },
+    {
+     "w": "the",
+     "s": 1.34
+    },
+    {
+     "w": "new",
+     "s": 1.5
+    },
+    {
+     "w": "kid",
+     "s": 1.68
+    }
+   ]
+  },
+  {
+   "id": "could",
+   "from": 477,
+   "frames": 54,
+   "start": 15.9,
+   "dur": 1.8,
+   "wordsLocal": [
+    {
+     "w": "Max",
+     "s": 0.12
+    },
+    {
+     "w": "could",
+     "s": 0.21
+    },
+    {
+     "w": "have",
+     "s": 0.45
+    },
+    {
+     "w": "stayed",
+     "s": 0.7
+    },
+    {
+     "w": "hidden",
+     "s": 0.93
+    }
+   ]
+  },
+  {
+   "id": "over",
+   "from": 531,
+   "frames": 76,
+   "start": 17.7,
+   "dur": 2.533,
+   "wordsLocal": [
+    {
+     "w": "But",
+     "s": 0.1
+    },
+    {
+     "w": "he",
+     "s": 0.22
+    },
+    {
+     "w": "jumped",
+     "s": 0.33
+    },
+    {
+     "w": "out",
+     "s": 0.66
+    },
+    {
+     "w": "and",
+     "s": 0.82
+    },
+    {
+     "w": "shouted",
+     "s": 0.98
+    },
+    {
+     "w": "over",
+     "s": 1.37
+    },
+    {
+     "w": "here",
+     "s": 1.64
+    }
+   ]
+  },
+  {
+   "id": "gone",
+   "from": 607,
+   "frames": 105,
+   "start": 20.233,
+   "dur": 3.5,
+   "wordsLocal": [
+    {
+     "w": "The",
+     "s": 0.1
+    },
+    {
+     "w": "straw",
+     "s": 0.27
+    },
+    {
+     "w": "swirled",
+     "s": 0.59
+    },
+    {
+     "w": "around",
+     "s": 0.99
+    },
+    {
+     "w": "him",
+     "s": 1.58
+    },
+    {
+     "w": "and",
+     "s": 1.59
+    },
+    {
+     "w": "Max",
+     "s": 1.79
+    },
+    {
+     "w": "was",
+     "s": 2.0
+    },
+    {
+     "w": "gone",
+     "s": 2.21
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "from": 712,
+   "frames": 176,
+   "start": 23.733,
+   "dur": 5.867,
+   "wordsLocal": [
+    {
+     "w": "Now",
+     "s": 0.1
+    },
+    {
+     "w": "every",
+     "s": 0.23
+    },
+    {
+     "w": "midnight",
+     "s": 0.52
+    },
+    {
+     "w": "the",
+     "s": 1.0
+    },
+    {
+     "w": "new",
+     "s": 1.15
+    },
+    {
+     "w": "kid",
+     "s": 1.36
+    },
+    {
+     "w": "hears",
+     "s": 1.49
+    },
+    {
+     "w": "the",
+     "s": 1.82
+    },
+    {
+     "w": "scarecrow",
+     "s": 1.98
+    },
+    {
+     "w": "counting",
+     "s": 2.39
+    },
+    {
+     "w": "in",
+     "s": 3.22
+    },
+    {
+     "w": "Max's",
+     "s": 3.35
+    },
+    {
+     "w": "voice",
+     "s": 3.78
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "s": 0.11,
+   "e": 0.19,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "this",
+   "s": 0.19,
+   "e": 0.46,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "world",
+   "s": 0.46,
+   "e": 1.0,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "if",
+   "s": 1.25,
+   "e": 1.3,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "the",
+   "s": 1.3,
+   "e": 1.47,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "scarecrow",
+   "s": 1.47,
+   "e": 2.03,
+   "k": "o",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "finds",
+   "s": 2.03,
+   "e": 2.27,
+   "k": "r",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "you",
+   "s": 2.27,
+   "e": 2.54,
+   "k": null,
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "you",
+   "s": 2.54,
+   "e": 2.66,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "become",
+   "s": 2.66,
+   "e": 2.91,
+   "k": "r",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "the",
+   "s": 2.91,
+   "e": 3.1,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "scarecrow",
+   "s": 3.1,
+   "e": 3.51,
+   "k": "o",
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "Every",
+   "s": 4.033,
+   "e": 4.273,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "midnight",
+   "s": 4.273,
+   "e": 4.833,
+   "k": "p",
+   "end": true,
+   "scene": "rule"
+  },
+  {
+   "w": "it",
+   "s": 4.833,
+   "e": 4.953,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "covers",
+   "s": 4.953,
+   "e": 5.273,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "its",
+   "s": 5.273,
+   "e": 5.433,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "eyes",
+   "s": 5.433,
+   "e": 5.653,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "and",
+   "s": 5.653,
+   "e": 5.813,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "counts",
+   "s": 5.813,
+   "e": 6.163,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "to",
+   "s": 6.163,
+   "e": 6.283,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "ten",
+   "s": 6.283,
+   "e": 6.653,
+   "k": "r",
+   "end": true,
+   "scene": "rule"
+  },
+  {
+   "w": "Everyone",
+   "s": 7.007,
+   "e": 7.437,
+   "k": null,
+   "end": false,
+   "scene": "hide"
+  },
+  {
+   "w": "hid",
+   "s": 7.437,
+   "e": 7.837,
+   "k": "y",
+   "end": true,
+   "scene": "hide"
+  },
+  {
+   "w": "Max",
+   "s": 7.837,
+   "e": 7.937,
+   "k": null,
+   "end": false,
+   "scene": "hide"
+  },
+  {
+   "w": "took",
+   "s": 7.937,
+   "e": 8.187,
+   "k": null,
+   "end": false,
+   "scene": "hide"
+  },
+  {
+   "w": "the",
+   "s": 8.187,
+   "e": 8.377,
+   "k": null,
+   "end": false,
+   "scene": "hide"
+  },
+  {
+   "w": "best",
+   "s": 8.377,
+   "e": 8.627,
+   "k": "y",
+   "end": false,
+   "scene": "hide"
+  },
+  {
+   "w": "spot",
+   "s": 8.627,
+   "e": 9.087,
+   "k": null,
+   "end": false,
+   "scene": "hide"
+  },
+  {
+   "w": "and",
+   "s": 9.45,
+   "e": 9.52,
+   "k": null,
+   "end": false,
+   "scene": "shut"
+  },
+  {
+   "w": "wouldn't",
+   "s": 9.52,
+   "e": 9.94,
+   "k": "r",
+   "end": false,
+   "scene": "shut"
+  },
+  {
+   "w": "let",
+   "s": 9.94,
+   "e": 10.1,
+   "k": null,
+   "end": false,
+   "scene": "shut"
+  },
+  {
+   "w": "the",
+   "s": 10.1,
+   "e": 10.26,
+   "k": null,
+   "end": false,
+   "scene": "shut"
+  },
+  {
+   "w": "new",
+   "s": 10.26,
+   "e": 10.42,
+   "k": null,
+   "end": false,
+   "scene": "shut"
+  },
+  {
+   "w": "kid",
+   "s": 10.42,
+   "e": 10.58,
+   "k": null,
+   "end": false,
+   "scene": "shut"
+  },
+  {
+   "w": "in",
+   "s": 10.58,
+   "e": 10.81,
+   "k": null,
+   "end": true,
+   "scene": "shut"
+  },
+  {
+   "w": "Eight",
+   "s": 11.2,
+   "e": 11.602,
+   "k": "r",
+   "end": false,
+   "scene": "ten"
+  },
+  {
+   "w": "nine",
+   "s": 11.922,
+   "e": 12.357,
+   "k": "r",
+   "end": false,
+   "scene": "ten"
+  },
+  {
+   "w": "ten",
+   "s": 12.677,
+   "e": 13.092,
+   "k": "r",
+   "end": true,
+   "scene": "ten"
+  },
+  {
+   "w": "Its",
+   "s": 13.543,
+   "e": 13.733,
+   "k": null,
+   "end": false,
+   "scene": "turn"
+  },
+  {
+   "w": "head",
+   "s": 13.733,
+   "e": 13.973,
+   "k": null,
+   "end": false,
+   "scene": "turn"
+  },
+  {
+   "w": "turned",
+   "s": 13.973,
+   "e": 14.473,
+   "k": "r",
+   "end": false,
+   "scene": "turn"
+  },
+  {
+   "w": "right",
+   "s": 14.473,
+   "e": 14.633,
+   "k": null,
+   "end": false,
+   "scene": "turn"
+  },
+  {
+   "w": "at",
+   "s": 14.633,
+   "e": 14.773,
+   "k": null,
+   "end": false,
+   "scene": "turn"
+  },
+  {
+   "w": "the",
+   "s": 14.773,
+   "e": 14.933,
+   "k": null,
+   "end": false,
+   "scene": "turn"
+  },
+  {
+   "w": "new",
+   "s": 14.933,
+   "e": 15.113,
+   "k": null,
+   "end": false,
+   "scene": "turn"
+  },
+  {
+   "w": "kid",
+   "s": 15.113,
+   "e": 15.513,
+   "k": null,
+   "end": true,
+   "scene": "turn"
+  },
+  {
+   "w": "Max",
+   "s": 16.02,
+   "e": 16.11,
+   "k": null,
+   "end": false,
+   "scene": "could"
+  },
+  {
+   "w": "could",
+   "s": 16.11,
+   "e": 16.35,
+   "k": null,
+   "end": false,
+   "scene": "could"
+  },
+  {
+   "w": "have",
+   "s": 16.35,
+   "e": 16.6,
+   "k": null,
+   "end": false,
+   "scene": "could"
+  },
+  {
+   "w": "stayed",
+   "s": 16.6,
+   "e": 16.83,
+   "k": null,
+   "end": false,
+   "scene": "could"
+  },
+  {
+   "w": "hidden",
+   "s": 16.83,
+   "e": 17.18,
+   "k": "y",
+   "end": true,
+   "scene": "could"
+  },
+  {
+   "w": "But",
+   "s": 17.8,
+   "e": 17.92,
+   "k": null,
+   "end": false,
+   "scene": "over"
+  },
+  {
+   "w": "he",
+   "s": 17.92,
+   "e": 18.03,
+   "k": null,
+   "end": false,
+   "scene": "over"
+  },
+  {
+   "w": "jumped",
+   "s": 18.03,
+   "e": 18.36,
+   "k": "g",
+   "end": false,
+   "scene": "over"
+  },
+  {
+   "w": "out",
+   "s": 18.36,
+   "e": 18.52,
+   "k": null,
+   "end": false,
+   "scene": "over"
+  },
+  {
+   "w": "and",
+   "s": 18.52,
+   "e": 18.68,
+   "k": null,
+   "end": false,
+   "scene": "over"
+  },
+  {
+   "w": "shouted",
+   "s": 18.68,
+   "e": 19.07,
+   "k": null,
+   "end": true,
+   "scene": "over"
+  },
+  {
+   "w": "over",
+   "s": 19.07,
+   "e": 19.34,
+   "k": "g",
+   "end": false,
+   "scene": "over"
+  },
+  {
+   "w": "here",
+   "s": 19.34,
+   "e": 19.78,
+   "k": "g",
+   "end": true,
+   "scene": "over"
+  },
+  {
+   "w": "The",
+   "s": 20.333,
+   "e": 20.503,
+   "k": null,
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "straw",
+   "s": 20.503,
+   "e": 20.823,
+   "k": "o",
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "swirled",
+   "s": 20.823,
+   "e": 21.223,
+   "k": "p",
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "around",
+   "s": 21.223,
+   "e": 21.813,
+   "k": null,
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "him",
+   "s": 21.813,
+   "e": 21.823,
+   "k": null,
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "and",
+   "s": 21.823,
+   "e": 22.023,
+   "k": null,
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "Max",
+   "s": 22.023,
+   "e": 22.233,
+   "k": null,
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "was",
+   "s": 22.233,
+   "e": 22.443,
+   "k": null,
+   "end": false,
+   "scene": "gone"
+  },
+  {
+   "w": "gone",
+   "s": 22.443,
+   "e": 22.853,
+   "k": "r",
+   "end": true,
+   "scene": "gone"
+  },
+  {
+   "w": "Now",
+   "s": 23.833,
+   "e": 23.963,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "every",
+   "s": 23.963,
+   "e": 24.253,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "midnight",
+   "s": 24.253,
+   "e": 24.733,
+   "k": "p",
+   "end": true,
+   "scene": "end"
+  },
+  {
+   "w": "the",
+   "s": 24.733,
+   "e": 24.883,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "new",
+   "s": 24.883,
+   "e": 25.093,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "kid",
+   "s": 25.093,
+   "e": 25.223,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "hears",
+   "s": 25.223,
+   "e": 25.553,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "the",
+   "s": 25.553,
+   "e": 25.713,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "scarecrow",
+   "s": 25.713,
+   "e": 26.123,
+   "k": "o",
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "counting",
+   "s": 26.123,
+   "e": 26.953,
+   "k": "p",
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "in",
+   "s": 26.953,
+   "e": 27.083,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "Max's",
+   "s": 27.083,
+   "e": 27.513,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "voice",
+   "s": 27.513,
+   "e": 27.953,
+   "k": "r",
+   "end": true,
+   "scene": "end"
+  }
+ ]
+}

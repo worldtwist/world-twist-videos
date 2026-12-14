@@ -86,6 +86,15 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
    hands drawn on a canvas, a little door with a ledge), a glowing clock `Dial` on the ground under a kid, chime `Pulses`, and an
    `aim(pos, target, py, px)` camera helper (puts a world point at a chosen screen pixel). Kids are ~3.5 units tall at scale 0.6:
    keep cameras 7–10 units away for a full body.
+   `kit/examples/2026-12-14-scarecrow-finds/` has a blocky `Scarecrow` on a pole in a cornfield across the road (pole at x=-23, z=30,
+   facing the road; burlap face on a canvas with glowing green eyes and a stitched grin that opens; head turn/tilt/nod; arms that
+   cover its eyes and a `peek`; a `max` option that dresses it in Max's jacket and hair), a `Field` (corn merged into one geometry
+   so it renders fast, hay bales, a lantern post at z=37.5 kept out of every camera line), glowing `Count` numbers (sprites; put them
+   on the chest below the captions — beside the head they fall outside the narrow frame), a green `Found` ring under the kid it
+   finds, a straw `Swirl` that takes a kid, and `aim(pos, target, py, px, fov)` with a fov. Hook framing that works: the monster's
+   face under the title and two scared kids FACING the camera at the bottom (monster looming behind them).
+   A counted line ("Eight... nine... ten.") comes out of Kokoro too fast and Whisper merges it into one token: voice each word
+   separately with pauses and write the word timings to `audio/<id>.json` by hand (see the 2026-12-14 run in the git log).
    The lamp at z=-44 was removed (it blocked the path to the house at z=-45). `kit/examples/2026-12-10-stay-mad-wall/` has a brick `Wall`
    that grows row by row and crumbles (good template for any growing/vanishing prop).
    The hook line is shown automatically in big text at the top for the whole first scene (`HookTitle.tsx`,
@@ -139,7 +148,7 @@ viewer left at ~20 s of 53 s (TikTok 10–15 s), so most people never saw the tw
   him left behind, his glowing eyes in the dark, a door left open for him. Example: `kit/examples/2026-12-10-fog-takes/`
   (every night at nine the fog takes anyone outside; the new kid saves Max, his bully, and the fog takes him instead).
 - **Change everything else every time**: a new rule, a new monster (never reuse one from stories.md: the shadow that
-  steps closer, the nine o'clock fog, the snowman that moves when nobody looks, the full moon that takes one kid and the midnight clock tower are used), a new setting, a different hero and a different person saved.
+  steps closer, the nine o'clock fog, the snowman that moves when nobody looks, the full moon that takes one kid, the midnight clock tower and the scarecrow that plays hide and seek are used). Change the plot mechanism too, not only the monster (the clock tower copied the moon's "takes one kid / floats up / waves back" and flopped), a new setting, a different hero and a different person saved.
 - **Child-safe line (YouTube removes scary videos that use kid-style cartoon characters if they cross it):** no
   blood, injury, weapons, violence or on-screen death; being taken is a magical vanish, never pain. Scares come from
   mystery, shadows, fog, glowing eyes, things moving on their own, things that get closer, rules with consequences.
