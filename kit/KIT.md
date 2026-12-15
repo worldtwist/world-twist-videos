@@ -183,6 +183,8 @@ viewer left at ~20 s of 53 s (TikTok 10–15 s), so most people never saw the tw
   - Instagram channel `6af98489ece6dfde5fd0408f` (wor_ldtwist, business): `text` = caption;
     `metadata.instagram` {type "reel", shouldShareToFeed true, isAiGenerated false}; optional `thumbnailOffset`.
   - Never guess channel ids: if a call says a channel is unknown, run `list_channels` for the organization.
+  - Buffer's docs now say to upload media first with `upload_asset`, but that tool answers "requires additional permissions" on this connection
+    (2026-12-15). `create_post` with `assets: [{video: {url}}]` still works; check the returned `source` and `durationMs`.
   - A few minutes later, `get_post` on each post id: `status` "sent" and `externalLink` = the public link.
     YouTube/TikTok take ~1-2 min, Instagram ~3 min. Status "error" has an `error` field: report it.
   - Buffer Free: 3 channels, max 10 *queued* posts per channel (shareNow posts don't wait in the queue), no monthly cap.
