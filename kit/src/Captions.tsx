@@ -17,7 +17,7 @@ const chunks = (() => {
       (prev && (prev.end || w.s - prev.e > 0.22 || prev.scene !== w.scene)) ||
       (w.k && cur.length > 0) ||
       (prev && prev.k && cur.length > 0);
-    const joinK = prev && prev.k && w.k === prev.k && cur.length === 1;
+    const joinK = prev && prev.k && !prev.end && prev.scene === w.scene && w.k === prev.k && cur.length === 1;
     if (brk && cur.length && !joinK) {
       out.push({words: cur, s: cur[0].s, e: cur[cur.length - 1].e});
       cur = [];

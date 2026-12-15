@@ -26,6 +26,7 @@ export interface Look {
   blush?: boolean;
   lashes?: boolean;
   glowEyes?: string; // spooky figures: eyes drawn in this colour and glowing, no mouth
+  print?: string; // name printed big on the front of the top (letters L E O supported); use a new `key` for the look
 }
 
 export interface Pose {
@@ -394,6 +395,36 @@ const drawTorso = (g: CanvasRenderingContext2D, r: () => number, L: Look, side: 
       g.fillStyle = '#ffffff';
       g.fillRect(0, 236, W, 7);
     }
+  }
+  if (side === 'front' && L.print) {
+    // plain cloth with big block letters (no font needed)
+    topBase(g, r, L, W, H);
+    g.fillStyle = 'rgba(0,0,0,0.18)';
+    g.beginPath();
+    g.ellipse(128, 0, 70, 30, 0, 0, Math.PI);
+    g.fill();
+    const n = L.print.length;
+    const lw = 62;
+    const gap = 12;
+    const lh = 104;
+    const x0 = 128 - (n * lw + (n - 1) * gap) / 2;
+    const y0 = 78;
+    const b = 20;
+    const rects: Record<string, number[][]> = {
+      L: [[0, 0, b, lh], [0, lh - b, lw, b]],
+      E: [[0, 0, b, lh], [0, 0, lw, b], [0, (lh - b) / 2, lw * 0.82, b], [0, lh - b, lw, b]],
+      O: [[0, 0, b, lh], [lw - b, 0, b, lh], [0, 0, lw, b], [0, lh - b, lw, b]],
+    };
+    [...L.print].forEach((ch, i) => {
+      (rects[ch] ?? []).forEach(([x, y, w2, h2]) => {
+        g.fillStyle = 'rgba(0,0,0,0.35)';
+        g.fillRect(x0 + i * (lw + gap) + x + 4, y0 + y + 5, w2, h2);
+      });
+      (rects[ch] ?? []).forEach(([x, y, w2, h2]) => {
+        g.fillStyle = '#ffffff';
+        g.fillRect(x0 + i * (lw + gap) + x, y0 + y, w2, h2);
+      });
+    });
   }
   folds(g, r, W, H, 6, 0.1);
   sideShade(g, W, H);

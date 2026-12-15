@@ -52,6 +52,7 @@ export const Video: React.FC = () => {
         <AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 60% at 50% 42%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.6) 100%)'}} />
       )}
       {(shot.black ?? 0) > 0 && <AbsoluteFill style={{backgroundColor: '#000', opacity: shot.black}} />}
+      {(shot.white ?? 0) > 0 && <AbsoluteFill style={{backgroundColor: shot.whiteColor ?? '#eafcff', opacity: shot.white}} />}
       <Labels shot={shot} before={SCENES[sc.id](t - 0.6)} after={SCENES[sc.id](t + 0.6)} width={width} height={height} />
       <Captions />
       <HookTitle />

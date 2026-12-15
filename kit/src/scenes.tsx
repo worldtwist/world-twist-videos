@@ -11,6 +11,8 @@ export interface Shot {
   node: React.ReactNode;
   dark?: number; // 0..1: every street lamp and window goes out, light dims (see examples/2026-12-11-snowman-blink)
   black?: number; // 0..1: black frame over the picture (a blink)
+  white?: number; // 0..1: flash over the picture (see examples/2026-12-15-reflection-wants-out)
+  whiteColor?: string;
 }
 
 const PI = Math.PI;

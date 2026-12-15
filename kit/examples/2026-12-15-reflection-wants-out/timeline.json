@@ -1,0 +1,1008 @@
+{
+ "title": "In this world... your reflection wants out.",
+ "fps": 30,
+ "frames": 897,
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "frames": 89,
+   "start": 0.0,
+   "dur": 2.967,
+   "wordsLocal": [
+    {
+     "w": "In",
+     "s": 0.11
+    },
+    {
+     "w": "this",
+     "s": 0.15
+    },
+    {
+     "w": "world",
+     "s": 0.33
+    },
+    {
+     "w": "your",
+     "s": 0.89
+    },
+    {
+     "w": "reflection",
+     "s": 1.12
+    },
+    {
+     "w": "wants",
+     "s": 1.57
+    },
+    {
+     "w": "out",
+     "s": 1.78
+    }
+   ]
+  },
+  {
+   "id": "wave",
+   "from": 89,
+   "frames": 83,
+   "start": 2.967,
+   "dur": 2.767,
+   "wordsLocal": [
+    {
+     "w": "Leo",
+     "s": 0.12
+    },
+    {
+     "w": "stopped",
+     "s": 0.26
+    },
+    {
+     "w": "waving",
+     "s": 0.74
+    },
+    {
+     "w": "His",
+     "s": 1.38
+    },
+    {
+     "w": "reflection",
+     "s": 1.5
+    },
+    {
+     "w": "didn't",
+     "s": 1.89
+    }
+   ]
+  },
+  {
+   "id": "grab",
+   "from": 172,
+   "frames": 76,
+   "start": 5.733,
+   "dur": 2.533,
+   "wordsLocal": [
+    {
+     "w": "It",
+     "s": 0.1
+    },
+    {
+     "w": "grabbed",
+     "s": 0.21
+    },
+    {
+     "w": "his",
+     "s": 0.58
+    },
+    {
+     "w": "hand",
+     "s": 0.75
+    },
+    {
+     "w": "and",
+     "s": 0.97
+    },
+    {
+     "w": "pulled",
+     "s": 1.23
+    },
+    {
+     "w": "him",
+     "s": 1.5
+    },
+    {
+     "w": "in",
+     "s": 1.67
+    }
+   ]
+  },
+  {
+   "id": "swap",
+   "from": 248,
+   "frames": 63,
+   "start": 8.267,
+   "dur": 2.1,
+   "wordsLocal": [
+    {
+     "w": "And",
+     "s": 0.16
+    },
+    {
+     "w": "the",
+     "s": 0.24
+    },
+    {
+     "w": "wrong",
+     "s": 0.42
+    },
+    {
+     "w": "Leo",
+     "s": 0.72
+    },
+    {
+     "w": "walked",
+     "s": 0.89
+    },
+    {
+     "w": "out",
+     "s": 1.26
+    }
+   ]
+  },
+  {
+   "id": "nobody",
+   "from": 311,
+   "frames": 64,
+   "start": 10.367,
+   "dur": 2.133,
+   "wordsLocal": [
+    {
+     "w": "Nobody",
+     "s": 0.11
+    },
+    {
+     "w": "noticed",
+     "s": 0.49
+    },
+    {
+     "w": "Except",
+     "s": 1.05
+    },
+    {
+     "w": "Zoe",
+     "s": 1.42
+    }
+   ]
+  },
+  {
+   "id": "back",
+   "from": 375,
+   "frames": 59,
+   "start": 12.5,
+   "dur": 1.967,
+   "wordsLocal": [
+    {
+     "w": "His",
+     "s": 0.14
+    },
+    {
+     "w": "name",
+     "s": 0.22
+    },
+    {
+     "w": "was",
+     "s": 0.43
+    },
+    {
+     "w": "backwards",
+     "s": 0.59
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "from": 434,
+   "frames": 87,
+   "start": 14.467,
+   "dur": 2.9,
+   "wordsLocal": [
+    {
+     "w": "She",
+     "s": 0.1
+    },
+    {
+     "w": "ran",
+     "s": 0.23
+    },
+    {
+     "w": "to",
+     "s": 0.4
+    },
+    {
+     "w": "the",
+     "s": 0.51
+    },
+    {
+     "w": "mirror",
+     "s": 0.67
+    },
+    {
+     "w": "The",
+     "s": 1.24
+    },
+    {
+     "w": "real",
+     "s": 1.43
+    },
+    {
+     "w": "Leo",
+     "s": 1.69
+    },
+    {
+     "w": "was",
+     "s": 1.87
+    },
+    {
+     "w": "fading",
+     "s": 2.06
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "from": 521,
+   "frames": 81,
+   "start": 17.367,
+   "dur": 2.7,
+   "wordsLocal": [
+    {
+     "w": "It",
+     "s": 0.12
+    },
+    {
+     "w": "only",
+     "s": 0.21
+    },
+    {
+     "w": "lets",
+     "s": 0.5
+    },
+    {
+     "w": "one",
+     "s": 0.79
+    },
+    {
+     "w": "out",
+     "s": 1.01
+    },
+    {
+     "w": "if",
+     "s": 1.34
+    },
+    {
+     "w": "one",
+     "s": 1.41
+    },
+    {
+     "w": "goes",
+     "s": 1.64
+    },
+    {
+     "w": "in",
+     "s": 1.95
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "from": 602,
+   "frames": 103,
+   "start": 20.067,
+   "dur": 3.433,
+   "wordsLocal": [
+    {
+     "w": "So",
+     "s": 0.14
+    },
+    {
+     "w": "Zoe",
+     "s": 0.23
+    },
+    {
+     "w": "took",
+     "s": 0.48
+    },
+    {
+     "w": "his",
+     "s": 0.82
+    },
+    {
+     "w": "hand",
+     "s": 1.07
+    },
+    {
+     "w": "and",
+     "s": 1.48
+    },
+    {
+     "w": "traded",
+     "s": 1.61
+    },
+    {
+     "w": "places",
+     "s": 1.95
+    }
+   ]
+  },
+  {
+   "id": "now",
+   "from": 705,
+   "frames": 76,
+   "start": 23.5,
+   "dur": 2.533,
+   "wordsLocal": [
+    {
+     "w": "Now",
+     "s": 0.11
+    },
+    {
+     "w": "Leo's",
+     "s": 0.25
+    },
+    {
+     "w": "reflection",
+     "s": 0.56
+    },
+    {
+     "w": "is",
+     "s": 1.2
+    },
+    {
+     "w": "Zoe",
+     "s": 1.32
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "from": 781,
+   "frames": 116,
+   "start": 26.033,
+   "dur": 3.867,
+   "wordsLocal": [
+    {
+     "w": "And",
+     "s": 0.14
+    },
+    {
+     "w": "the",
+     "s": 0.26
+    },
+    {
+     "w": "wrong",
+     "s": 0.46
+    },
+    {
+     "w": "Leo",
+     "s": 0.8
+    },
+    {
+     "w": "is",
+     "s": 1.13
+    },
+    {
+     "w": "still",
+     "s": 1.14
+    },
+    {
+     "w": "out",
+     "s": 1.47
+    },
+    {
+     "w": "there",
+     "s": 1.67
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "s": 0.11,
+   "e": 0.15,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "this",
+   "s": 0.15,
+   "e": 0.33,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "world",
+   "s": 0.33,
+   "e": 0.64,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "your",
+   "s": 0.89,
+   "e": 1.12,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "reflection",
+   "s": 1.12,
+   "e": 1.57,
+   "k": "y",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "wants",
+   "s": 1.57,
+   "e": 1.78,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "out",
+   "s": 1.78,
+   "e": 2.11,
+   "k": "y",
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "Leo",
+   "s": 3.087,
+   "e": 3.227,
+   "k": null,
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "stopped",
+   "s": 3.227,
+   "e": 3.707,
+   "k": "y",
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "waving",
+   "s": 3.707,
+   "e": 4.347,
+   "k": null,
+   "end": true,
+   "scene": "wave"
+  },
+  {
+   "w": "His",
+   "s": 4.347,
+   "e": 4.467,
+   "k": null,
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "reflection",
+   "s": 4.467,
+   "e": 4.857,
+   "k": "y",
+   "end": false,
+   "scene": "wave"
+  },
+  {
+   "w": "didn't",
+   "s": 4.857,
+   "e": 5.227,
+   "k": null,
+   "end": true,
+   "scene": "wave"
+  },
+  {
+   "w": "It",
+   "s": 5.833,
+   "e": 5.943,
+   "k": null,
+   "end": false,
+   "scene": "grab"
+  },
+  {
+   "w": "grabbed",
+   "s": 5.943,
+   "e": 6.313,
+   "k": "y",
+   "end": false,
+   "scene": "grab"
+  },
+  {
+   "w": "his",
+   "s": 6.313,
+   "e": 6.483,
+   "k": null,
+   "end": false,
+   "scene": "grab"
+  },
+  {
+   "w": "hand",
+   "s": 6.483,
+   "e": 6.703,
+   "k": null,
+   "end": false,
+   "scene": "grab"
+  },
+  {
+   "w": "and",
+   "s": 6.703,
+   "e": 6.963,
+   "k": null,
+   "end": false,
+   "scene": "grab"
+  },
+  {
+   "w": "pulled",
+   "s": 6.963,
+   "e": 7.233,
+   "k": "y",
+   "end": false,
+   "scene": "grab"
+  },
+  {
+   "w": "him",
+   "s": 7.233,
+   "e": 7.403,
+   "k": null,
+   "end": false,
+   "scene": "grab"
+  },
+  {
+   "w": "in",
+   "s": 7.403,
+   "e": 7.753,
+   "k": null,
+   "end": true,
+   "scene": "grab"
+  },
+  {
+   "w": "And",
+   "s": 8.427,
+   "e": 8.507,
+   "k": null,
+   "end": false,
+   "scene": "swap"
+  },
+  {
+   "w": "the",
+   "s": 8.507,
+   "e": 8.687,
+   "k": null,
+   "end": false,
+   "scene": "swap"
+  },
+  {
+   "w": "wrong",
+   "s": 8.687,
+   "e": 8.987,
+   "k": "y",
+   "end": false,
+   "scene": "swap"
+  },
+  {
+   "w": "Leo",
+   "s": 8.987,
+   "e": 9.157,
+   "k": null,
+   "end": false,
+   "scene": "swap"
+  },
+  {
+   "w": "walked",
+   "s": 9.157,
+   "e": 9.527,
+   "k": null,
+   "end": false,
+   "scene": "swap"
+  },
+  {
+   "w": "out",
+   "s": 9.527,
+   "e": 9.897,
+   "k": "y",
+   "end": true,
+   "scene": "swap"
+  },
+  {
+   "w": "Nobody",
+   "s": 10.477,
+   "e": 10.857,
+   "k": "y",
+   "end": false,
+   "scene": "nobody"
+  },
+  {
+   "w": "noticed",
+   "s": 10.857,
+   "e": 11.417,
+   "k": null,
+   "end": true,
+   "scene": "nobody"
+  },
+  {
+   "w": "Except",
+   "s": 11.417,
+   "e": 11.787,
+   "k": null,
+   "end": false,
+   "scene": "nobody"
+  },
+  {
+   "w": "Zoe",
+   "s": 11.787,
+   "e": 12.247,
+   "k": "y",
+   "end": true,
+   "scene": "nobody"
+  },
+  {
+   "w": "His",
+   "s": 12.64,
+   "e": 12.72,
+   "k": null,
+   "end": false,
+   "scene": "back"
+  },
+  {
+   "w": "name",
+   "s": 12.72,
+   "e": 12.93,
+   "k": null,
+   "end": false,
+   "scene": "back"
+  },
+  {
+   "w": "was",
+   "s": 12.93,
+   "e": 13.09,
+   "k": null,
+   "end": false,
+   "scene": "back"
+  },
+  {
+   "w": "backwards",
+   "s": 13.09,
+   "e": 13.76,
+   "k": "y",
+   "end": true,
+   "scene": "back"
+  },
+  {
+   "w": "She",
+   "s": 14.567,
+   "e": 14.697,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "ran",
+   "s": 14.697,
+   "e": 14.867,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "to",
+   "s": 14.867,
+   "e": 14.977,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "the",
+   "s": 14.977,
+   "e": 15.137,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "mirror",
+   "s": 15.137,
+   "e": 15.707,
+   "k": null,
+   "end": true,
+   "scene": "run"
+  },
+  {
+   "w": "The",
+   "s": 15.707,
+   "e": 15.897,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "real",
+   "s": 15.897,
+   "e": 16.157,
+   "k": "y",
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "Leo",
+   "s": 16.157,
+   "e": 16.337,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "was",
+   "s": 16.337,
+   "e": 16.527,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "fading",
+   "s": 16.527,
+   "e": 17.107,
+   "k": "y",
+   "end": true,
+   "scene": "run"
+  },
+  {
+   "w": "It",
+   "s": 17.487,
+   "e": 17.577,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "only",
+   "s": 17.577,
+   "e": 17.867,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "lets",
+   "s": 17.867,
+   "e": 18.157,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "one",
+   "s": 18.157,
+   "e": 18.377,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "out",
+   "s": 18.377,
+   "e": 18.707,
+   "k": "y",
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "if",
+   "s": 18.707,
+   "e": 18.777,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "one",
+   "s": 18.777,
+   "e": 19.007,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "goes",
+   "s": 19.007,
+   "e": 19.317,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "in",
+   "s": 19.317,
+   "e": 19.727,
+   "k": null,
+   "end": true,
+   "scene": "rule"
+  },
+  {
+   "w": "So",
+   "s": 20.207,
+   "e": 20.297,
+   "k": null,
+   "end": false,
+   "scene": "trade"
+  },
+  {
+   "w": "Zoe",
+   "s": 20.297,
+   "e": 20.547,
+   "k": "y",
+   "end": false,
+   "scene": "trade"
+  },
+  {
+   "w": "took",
+   "s": 20.547,
+   "e": 20.887,
+   "k": null,
+   "end": false,
+   "scene": "trade"
+  },
+  {
+   "w": "his",
+   "s": 20.887,
+   "e": 21.137,
+   "k": null,
+   "end": false,
+   "scene": "trade"
+  },
+  {
+   "w": "hand",
+   "s": 21.137,
+   "e": 21.547,
+   "k": null,
+   "end": false,
+   "scene": "trade"
+  },
+  {
+   "w": "and",
+   "s": 21.547,
+   "e": 21.677,
+   "k": null,
+   "end": false,
+   "scene": "trade"
+  },
+  {
+   "w": "traded",
+   "s": 21.677,
+   "e": 22.017,
+   "k": "y",
+   "end": false,
+   "scene": "trade"
+  },
+  {
+   "w": "places",
+   "s": 22.017,
+   "e": 22.537,
+   "k": "y",
+   "end": true,
+   "scene": "trade"
+  },
+  {
+   "w": "Now",
+   "s": 23.61,
+   "e": 23.75,
+   "k": null,
+   "end": false,
+   "scene": "now"
+  },
+  {
+   "w": "Leo's",
+   "s": 23.75,
+   "e": 24.06,
+   "k": null,
+   "end": false,
+   "scene": "now"
+  },
+  {
+   "w": "reflection",
+   "s": 24.06,
+   "e": 24.7,
+   "k": "y",
+   "end": false,
+   "scene": "now"
+  },
+  {
+   "w": "is",
+   "s": 24.7,
+   "e": 24.82,
+   "k": null,
+   "end": false,
+   "scene": "now"
+  },
+  {
+   "w": "Zoe",
+   "s": 24.82,
+   "e": 25.24,
+   "k": "y",
+   "end": true,
+   "scene": "now"
+  },
+  {
+   "w": "And",
+   "s": 26.173,
+   "e": 26.293,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "the",
+   "s": 26.293,
+   "e": 26.493,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "wrong",
+   "s": 26.493,
+   "e": 26.833,
+   "k": "y",
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "Leo",
+   "s": 26.833,
+   "e": 27.163,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "is",
+   "s": 27.163,
+   "e": 27.173,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "still",
+   "s": 27.173,
+   "e": 27.503,
+   "k": "y",
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "out",
+   "s": 27.503,
+   "e": 27.703,
+   "k": "y",
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "there",
+   "s": 27.703,
+   "e": 28.133,
+   "k": null,
+   "end": true,
+   "scene": "end"
+  }
+ ]
+}

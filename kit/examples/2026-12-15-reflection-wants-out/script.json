@@ -1,0 +1,13 @@
+[
+ {"id":"hook",   "text":"In this world... your reflection wants out."},
+ {"id":"wave",   "text":"Leo stopped waving. His reflection didn't."},
+ {"id":"grab",   "text":"It grabbed his hand... and pulled him in."},
+ {"id":"swap",   "text":"And the wrong Leo walked out."},
+ {"id":"nobody", "text":"Nobody noticed. Except Zoe."},
+ {"id":"back",   "text":"His name was backwards."},
+ {"id":"run",    "text":"She ran to the mirror. The real Leo was fading."},
+ {"id":"rule",   "text":"It only lets one out... if one goes in."},
+ {"id":"trade",  "text":"So Zoe took his hand... and traded places."},
+ {"id":"now",    "text":"Now Leo's reflection is Zoe."},
+ {"id":"end",    "text":"And the wrong Leo... is still out there."}
+]

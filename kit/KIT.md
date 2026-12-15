@@ -93,6 +93,13 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
    on the chest below the captions — beside the head they fall outside the narrow frame), a green `Found` ring under the kid it
    finds, a straw `Swirl` that takes a kid, and `aim(pos, target, py, px, fov)` with a fov. Hook framing that works: the monster's
    face under the title and two scared kids FACING the camera at the bottom (monster looming behind them).
+   `kit/examples/2026-12-15-reflection-wants-out/` has the first INDOOR set: a bedroom built far from town (`room(cam, node)` puts local
+   coordinates at x=300; floor, star wallpaper, rug, bed, `LampStand`), a standing `Mirror` that is a real opening into a glowing blue
+   "mirror world" (characters can stand inside, step through, be pulled in; `ripples`, `frost`, `glow` params), a `WindowWall` with a big
+   moon, `Refl` (exact mirror image of a character in front of z=0) and `Flip` (left-right flipped character, text reads backwards).
+   `Look.print: 'LEO'` prints a name on the front of a top (letters L, E, O drawn; add more in Blocky.tsx; give the look a new `key`), and the Shot
+   field `white` (0..1) is a flash over the picture. Keep glowing monsters in a clearly unreal colour (ghost blue), never dark brown skin
+   with bright features.
    A counted line ("Eight... nine... ten.") comes out of Kokoro too fast and Whisper merges it into one token: voice each word
    separately with pauses and write the word timings to `audio/<id>.json` by hand (see the 2026-12-14 run in the git log).
    The lamp at z=-44 was removed (it blocked the path to the house at z=-45). `kit/examples/2026-12-10-stay-mad-wall/` has a brick `Wall`
@@ -148,7 +155,7 @@ viewer left at ~20 s of 53 s (TikTok 10–15 s), so most people never saw the tw
   him left behind, his glowing eyes in the dark, a door left open for him. Example: `kit/examples/2026-12-10-fog-takes/`
   (every night at nine the fog takes anyone outside; the new kid saves Max, his bully, and the fog takes him instead).
 - **Change everything else every time**: a new rule, a new monster (never reuse one from stories.md: the shadow that
-  steps closer, the nine o'clock fog, the snowman that moves when nobody looks, the full moon that takes one kid, the midnight clock tower and the scarecrow that plays hide and seek are used). Change the plot mechanism too, not only the monster (the clock tower copied the moon's "takes one kid / floats up / waves back" and flopped), a new setting, a different hero and a different person saved.
+  steps closer, the nine o'clock fog, the snowman that moves when nobody looks, the full moon that takes one kid, the midnight clock tower, the scarecrow that plays hide and seek and the mirror reflection that swaps places are used). Change the plot mechanism too, not only the monster (the clock tower copied the moon's "takes one kid / floats up / waves back" and flopped), a new setting, a different hero and a different person saved.
 - **Child-safe line (YouTube removes scary videos that use kid-style cartoon characters if they cross it):** no
   blood, injury, weapons, violence or on-screen death; being taken is a magical vanish, never pain. Scares come from
   mystery, shadows, fog, glowing eyes, things moving on their own, things that get closer, rules with consequences.
