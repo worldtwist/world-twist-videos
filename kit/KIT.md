@@ -100,8 +100,15 @@ Then install the voice/transcription tools (the `video-editor-setup` skill descr
    `Look.print: 'LEO'` prints a name on the front of a top (letters L, E, O drawn; add more in Blocky.tsx; give the look a new `key`), and the Shot
    field `white` (0..1) is a flash over the picture. Keep glowing monsters in a clearly unreal colour (ghost blue), never dark brown skin
    with bright features.
-   A counted line ("Eight... nine... ten.") comes out of Kokoro too fast and Whisper merges it into one token: voice each word
-   separately with pauses and write the word timings to `audio/<id>.json` by hand (see the 2026-12-14 run in the git log).
+   `kit/examples/2026-12-16-dark-is-hungry/` has a night PLAYGROUND set (local coordinates around x=300, own dark violet dome and floor,
+   `set(cam, focus, node)`): `Lamp` (a pool of light with a crisp edge that can shrink, flicker and die; `h`, `cone`, `post` options),
+   `Dark` (a giant cloud face placed by screen pixel with glowing magenta eyes, grin and a mouth that opens), blocky dark `Hand`s that
+   creep to the edge of the light, `Star` (a star night light with a sleepy face and a protective `bubble`), `Smoke`, `Swings`, `Slide`,
+   `Bench`, `Eyes`. Framing that works: monster face at y≈500–720 px, caption under it, full-body kids standing BELOW the caption
+   (feet at y≈1800); keep the lamp head out of frame (`h` 14–15, `cone={false}`) when it would cover the face. `dark: 1.08` in the Shot.
+   A counted line ("Eight... nine... ten.") comes out of Kokoro too fast and Whisper merges it into one token: voice each word separately with pauses.
+   `python3 tts_parts.py` does this: write `script_parts.json` (`[{id, parts: [[text, pause_after_seconds], …]}]`) instead of `script.json`; it voices
+   each piece, adds the pauses, times the words and writes `script.json` (example: `kit/examples/2026-12-16-dark-is-hungry/`).
    The lamp at z=-44 was removed (it blocked the path to the house at z=-45). `kit/examples/2026-12-10-stay-mad-wall/` has a brick `Wall`
    that grows row by row and crumbles (good template for any growing/vanishing prop).
    The hook line is shown automatically in big text at the top for the whole first scene (`HookTitle.tsx`,
@@ -155,7 +162,7 @@ viewer left at ~20 s of 53 s (TikTok 10–15 s), so most people never saw the tw
   him left behind, his glowing eyes in the dark, a door left open for him. Example: `kit/examples/2026-12-10-fog-takes/`
   (every night at nine the fog takes anyone outside; the new kid saves Max, his bully, and the fog takes him instead).
 - **Change everything else every time**: a new rule, a new monster (never reuse one from stories.md: the shadow that
-  steps closer, the nine o'clock fog, the snowman that moves when nobody looks, the full moon that takes one kid, the midnight clock tower, the scarecrow that plays hide and seek and the mirror reflection that swaps places are used). Change the plot mechanism too, not only the monster (the clock tower copied the moon's "takes one kid / floats up / waves back" and flopped), a new setting, a different hero and a different person saved.
+  steps closer, the nine o'clock fog, the snowman that moves when nobody looks, the full moon that takes one kid, the midnight clock tower, the scarecrow that plays hide and seek, the mirror reflection that swaps places and the hungry dark with the dying lamps are used). Change the plot mechanism too, not only the monster (the clock tower copied the moon's "takes one kid / floats up / waves back" and flopped), a new setting, a different hero and a different person saved.
 - **Child-safe line (YouTube removes scary videos that use kid-style cartoon characters if they cross it):** no
   blood, injury, weapons, violence or on-screen death; being taken is a magical vanish, never pain. Scares come from
   mystery, shadows, fog, glowing eyes, things moving on their own, things that get closer, rules with consequences.

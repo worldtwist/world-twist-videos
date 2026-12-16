@@ -1,0 +1,141 @@
+[
+ {
+  "id": "hook",
+  "parts": [
+   [
+    "In this world... the dark is hungry.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "rule",
+  "parts": [
+   [
+    "Step out of the light...",
+    0.15
+   ],
+   [
+    "and you're gone.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "tease",
+  "parts": [
+   [
+    "Sam laughs at Mia's night light.",
+    0.1
+   ],
+   [
+    "\"Only babies need that!\"",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "lamps",
+  "parts": [
+   [
+    "Then the lamps go out.",
+    0.25
+   ],
+   [
+    "One...",
+    0.3
+   ],
+   [
+    "by one...",
+    0.3
+   ],
+   [
+    "by one.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "run",
+  "parts": [
+   [
+    "Everyone runs to the last light...",
+    0.2
+   ],
+   [
+    "except Sam.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "dying",
+  "parts": [
+   [
+    "His lamp is dying.",
+    0.15
+   ],
+   [
+    "And the dark is getting closer.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "walk",
+  "parts": [
+   [
+    "So Mia walks into the dark...",
+    0.15
+   ],
+   [
+    "with her tiny light.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "one",
+  "parts": [
+   [
+    "But it's only big enough for one.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "gives",
+  "parts": [
+   [
+    "She gives it to Sam...",
+    0.45
+   ],
+   [
+    "and the dark takes Mia.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "now",
+  "parts": [
+   [
+    "Now every night, Sam leaves it on for her.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "end",
+  "parts": [
+   [
+    "And someone in the dark...",
+    0.4
+   ],
+   [
+    "turns it off.",
+    0
+   ]
+  ]
+ }
+]

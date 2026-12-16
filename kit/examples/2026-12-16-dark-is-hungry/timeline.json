@@ -1,0 +1,1272 @@
+{
+ "title": "In this world... the dark is hungry.",
+ "fps": 30,
+ "frames": 969,
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "frames": 73,
+   "start": 0.0,
+   "dur": 2.433,
+   "wordsLocal": [
+    {
+     "w": "In",
+     "s": 0.11
+    },
+    {
+     "w": "this",
+     "s": 0.2
+    },
+    {
+     "w": "world",
+     "s": 0.49
+    },
+    {
+     "w": "the",
+     "s": 1.24
+    },
+    {
+     "w": "dark",
+     "s": 1.49
+    },
+    {
+     "w": "is",
+     "s": 1.74
+    },
+    {
+     "w": "hungry",
+     "s": 1.798
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "from": 73,
+   "frames": 66,
+   "start": 2.433,
+   "dur": 2.2,
+   "wordsLocal": [
+    {
+     "w": "Step",
+     "s": 0.12
+    },
+    {
+     "w": "out",
+     "s": 0.29
+    },
+    {
+     "w": "of",
+     "s": 0.46
+    },
+    {
+     "w": "the",
+     "s": 0.57
+    },
+    {
+     "w": "light",
+     "s": 0.715
+    },
+    {
+     "w": "and",
+     "s": 1.185
+    },
+    {
+     "w": "you're",
+     "s": 1.375
+    },
+    {
+     "w": "gone",
+     "s": 1.585
+    }
+   ]
+  },
+  {
+   "id": "tease",
+   "from": 139,
+   "frames": 87,
+   "start": 4.633,
+   "dur": 2.9,
+   "wordsLocal": [
+    {
+     "w": "Sam",
+     "s": 0.12
+    },
+    {
+     "w": "laughs",
+     "s": 0.22
+    },
+    {
+     "w": "at",
+     "s": 0.57
+    },
+    {
+     "w": "Mia's",
+     "s": 0.64
+    },
+    {
+     "w": "night",
+     "s": 0.74
+    },
+    {
+     "w": "light",
+     "s": 0.9
+    },
+    {
+     "w": "Only",
+     "s": 1.616
+    },
+    {
+     "w": "babies",
+     "s": 1.806
+    },
+    {
+     "w": "need",
+     "s": 2.136
+    },
+    {
+     "w": "that",
+     "s": 2.356
+    }
+   ]
+  },
+  {
+   "id": "lamps",
+   "from": 226,
+   "frames": 120,
+   "start": 7.533,
+   "dur": 4.0,
+   "wordsLocal": [
+    {
+     "w": "Then",
+     "s": 0.11
+    },
+    {
+     "w": "the",
+     "s": 0.29
+    },
+    {
+     "w": "lamps",
+     "s": 0.46
+    },
+    {
+     "w": "go",
+     "s": 0.75
+    },
+    {
+     "w": "out",
+     "s": 0.836
+    },
+    {
+     "w": "One",
+     "s": 1.406
+    },
+    {
+     "w": "by",
+     "s": 2.2
+    },
+    {
+     "w": "one",
+     "s": 2.35
+    },
+    {
+     "w": "by",
+     "s": 3.057
+    },
+    {
+     "w": "one",
+     "s": 3.217
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "from": 346,
+   "frames": 87,
+   "start": 11.533,
+   "dur": 2.9,
+   "wordsLocal": [
+    {
+     "w": "Everyone",
+     "s": 0.1
+    },
+    {
+     "w": "runs",
+     "s": 0.48
+    },
+    {
+     "w": "to",
+     "s": 0.69
+    },
+    {
+     "w": "the",
+     "s": 0.79
+    },
+    {
+     "w": "last",
+     "s": 0.94
+    },
+    {
+     "w": "light",
+     "s": 1.15
+    },
+    {
+     "w": "except",
+     "s": 1.877
+    },
+    {
+     "w": "Sam",
+     "s": 2.322
+    }
+   ]
+  },
+  {
+   "id": "dying",
+   "from": 433,
+   "frames": 90,
+   "start": 14.433,
+   "dur": 3.0,
+   "wordsLocal": [
+    {
+     "w": "His",
+     "s": 0.11
+    },
+    {
+     "w": "lamp",
+     "s": 0.27
+    },
+    {
+     "w": "is",
+     "s": 0.55
+    },
+    {
+     "w": "dying",
+     "s": 0.68
+    },
+    {
+     "w": "And",
+     "s": 1.289
+    },
+    {
+     "w": "the",
+     "s": 1.419
+    },
+    {
+     "w": "dark",
+     "s": 1.589
+    },
+    {
+     "w": "is",
+     "s": 1.819
+    },
+    {
+     "w": "getting",
+     "s": 1.929
+    },
+    {
+     "w": "closer",
+     "s": 2.329
+    }
+   ]
+  },
+  {
+   "id": "walk",
+   "from": 523,
+   "frames": 82,
+   "start": 17.433,
+   "dur": 2.733,
+   "wordsLocal": [
+    {
+     "w": "So",
+     "s": 0.11
+    },
+    {
+     "w": "Mia",
+     "s": 0.16
+    },
+    {
+     "w": "walks",
+     "s": 0.32
+    },
+    {
+     "w": "into",
+     "s": 0.59
+    },
+    {
+     "w": "the",
+     "s": 0.8
+    },
+    {
+     "w": "dark",
+     "s": 0.96
+    },
+    {
+     "w": "with",
+     "s": 1.634
+    },
+    {
+     "w": "her",
+     "s": 1.874
+    },
+    {
+     "w": "tiny",
+     "s": 2.024
+    },
+    {
+     "w": "light",
+     "s": 2.218
+    }
+   ]
+  },
+  {
+   "id": "one",
+   "from": 605,
+   "frames": 55,
+   "start": 20.167,
+   "dur": 1.833,
+   "wordsLocal": [
+    {
+     "w": "But",
+     "s": 0.1
+    },
+    {
+     "w": "it's",
+     "s": 0.22
+    },
+    {
+     "w": "only",
+     "s": 0.44
+    },
+    {
+     "w": "big",
+     "s": 0.7
+    },
+    {
+     "w": "enough",
+     "s": 0.83
+    },
+    {
+     "w": "for",
+     "s": 1.17
+    },
+    {
+     "w": "one",
+     "s": 1.206
+    }
+   ]
+  },
+  {
+   "id": "gives",
+   "from": 660,
+   "frames": 108,
+   "start": 22.0,
+   "dur": 3.6,
+   "wordsLocal": [
+    {
+     "w": "She",
+     "s": 0.13
+    },
+    {
+     "w": "gives",
+     "s": 0.25
+    },
+    {
+     "w": "it",
+     "s": 0.57
+    },
+    {
+     "w": "to",
+     "s": 0.71
+    },
+    {
+     "w": "Sam",
+     "s": 0.826
+    },
+    {
+     "w": "and",
+     "s": 1.606
+    },
+    {
+     "w": "the",
+     "s": 1.734
+    },
+    {
+     "w": "dark",
+     "s": 1.909
+    },
+    {
+     "w": "takes",
+     "s": 2.14
+    },
+    {
+     "w": "Mia",
+     "s": 2.449
+    }
+   ]
+  },
+  {
+   "id": "now",
+   "from": 768,
+   "frames": 71,
+   "start": 25.6,
+   "dur": 2.367,
+   "wordsLocal": [
+    {
+     "w": "Now",
+     "s": 0.1
+    },
+    {
+     "w": "every",
+     "s": 0.23
+    },
+    {
+     "w": "night",
+     "s": 0.51
+    },
+    {
+     "w": "Sam",
+     "s": 0.93
+    },
+    {
+     "w": "leaves",
+     "s": 1.07
+    },
+    {
+     "w": "it",
+     "s": 1.41
+    },
+    {
+     "w": "on",
+     "s": 1.52
+    },
+    {
+     "w": "for",
+     "s": 1.63
+    },
+    {
+     "w": "her",
+     "s": 1.79
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "from": 839,
+   "frames": 130,
+   "start": 27.967,
+   "dur": 4.333,
+   "wordsLocal": [
+    {
+     "w": "And",
+     "s": 0.1
+    },
+    {
+     "w": "someone",
+     "s": 0.27
+    },
+    {
+     "w": "in",
+     "s": 0.77
+    },
+    {
+     "w": "the",
+     "s": 0.91
+    },
+    {
+     "w": "dark",
+     "s": 1.003
+    },
+    {
+     "w": "turns",
+     "s": 1.723
+    },
+    {
+     "w": "it",
+     "s": 1.993
+    },
+    {
+     "w": "off",
+     "s": 2.113
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "s": 0.11,
+   "e": 0.2,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "this",
+   "s": 0.2,
+   "e": 0.49,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "world",
+   "s": 0.49,
+   "e": 0.99,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "the",
+   "s": 1.24,
+   "e": 1.49,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "dark",
+   "s": 1.49,
+   "e": 1.74,
+   "k": "y",
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "is",
+   "s": 1.74,
+   "e": 1.87,
+   "k": null,
+   "end": false,
+   "scene": "hook"
+  },
+  {
+   "w": "hungry",
+   "s": 1.798,
+   "e": 2.078,
+   "k": "y",
+   "end": true,
+   "scene": "hook"
+  },
+  {
+   "w": "Step",
+   "s": 2.553,
+   "e": 2.723,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "out",
+   "s": 2.723,
+   "e": 2.893,
+   "k": "y",
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "of",
+   "s": 2.893,
+   "e": 3.003,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "the",
+   "s": 3.003,
+   "e": 3.173,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "light",
+   "s": 3.148,
+   "e": 3.428,
+   "k": "y",
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "and",
+   "s": 3.618,
+   "e": 3.808,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "you're",
+   "s": 3.808,
+   "e": 4.298,
+   "k": null,
+   "end": false,
+   "scene": "rule"
+  },
+  {
+   "w": "gone",
+   "s": 4.018,
+   "e": 4.298,
+   "k": "y",
+   "end": true,
+   "scene": "rule"
+  },
+  {
+   "w": "Sam",
+   "s": 4.753,
+   "e": 4.853,
+   "k": "y",
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "laughs",
+   "s": 4.853,
+   "e": 5.203,
+   "k": "y",
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "at",
+   "s": 5.203,
+   "e": 5.273,
+   "k": null,
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "Mia's",
+   "s": 5.273,
+   "e": 5.373,
+   "k": null,
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "night",
+   "s": 5.373,
+   "e": 5.533,
+   "k": null,
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "light",
+   "s": 5.533,
+   "e": 6.113,
+   "k": "y",
+   "end": true,
+   "scene": "tease"
+  },
+  {
+   "w": "Only",
+   "s": 6.249,
+   "e": 6.439,
+   "k": "y",
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "babies",
+   "s": 6.439,
+   "e": 6.769,
+   "k": "y",
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "need",
+   "s": 6.769,
+   "e": 6.989,
+   "k": null,
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "that",
+   "s": 6.989,
+   "e": 7.379,
+   "k": null,
+   "end": false,
+   "scene": "tease"
+  },
+  {
+   "w": "Then",
+   "s": 7.643,
+   "e": 7.823,
+   "k": null,
+   "end": false,
+   "scene": "lamps"
+  },
+  {
+   "w": "the",
+   "s": 7.823,
+   "e": 7.993,
+   "k": null,
+   "end": false,
+   "scene": "lamps"
+  },
+  {
+   "w": "lamps",
+   "s": 7.993,
+   "e": 8.283,
+   "k": null,
+   "end": false,
+   "scene": "lamps"
+  },
+  {
+   "w": "go",
+   "s": 8.283,
+   "e": 8.393,
+   "k": null,
+   "end": false,
+   "scene": "lamps"
+  },
+  {
+   "w": "out",
+   "s": 8.369,
+   "e": 8.593,
+   "k": "y",
+   "end": true,
+   "scene": "lamps"
+  },
+  {
+   "w": "One",
+   "s": 8.939,
+   "e": 9.393,
+   "k": "y",
+   "end": false,
+   "scene": "lamps"
+  },
+  {
+   "w": "by",
+   "s": 9.733,
+   "e": 9.883,
+   "k": null,
+   "end": false,
+   "scene": "lamps"
+  },
+  {
+   "w": "one",
+   "s": 9.883,
+   "e": 10.25,
+   "k": "y",
+   "end": false,
+   "scene": "lamps"
+  },
+  {
+   "w": "by",
+   "s": 10.59,
+   "e": 10.75,
+   "k": null,
+   "end": false,
+   "scene": "lamps"
+  },
+  {
+   "w": "one",
+   "s": 10.75,
+   "e": 11.119,
+   "k": "y",
+   "end": true,
+   "scene": "lamps"
+  },
+  {
+   "w": "Everyone",
+   "s": 11.633,
+   "e": 12.013,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "runs",
+   "s": 12.013,
+   "e": 12.223,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "to",
+   "s": 12.223,
+   "e": 12.323,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "the",
+   "s": 12.323,
+   "e": 12.473,
+   "k": null,
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "last",
+   "s": 12.473,
+   "e": 12.683,
+   "k": "y",
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "light",
+   "s": 12.683,
+   "e": 13.133,
+   "k": "y",
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "except",
+   "s": 13.41,
+   "e": 13.87,
+   "k": "y",
+   "end": false,
+   "scene": "run"
+  },
+  {
+   "w": "Sam",
+   "s": 13.855,
+   "e": 14.135,
+   "k": "y",
+   "end": true,
+   "scene": "run"
+  },
+  {
+   "w": "His",
+   "s": 14.543,
+   "e": 14.703,
+   "k": null,
+   "end": false,
+   "scene": "dying"
+  },
+  {
+   "w": "lamp",
+   "s": 14.703,
+   "e": 14.983,
+   "k": null,
+   "end": false,
+   "scene": "dying"
+  },
+  {
+   "w": "is",
+   "s": 14.983,
+   "e": 15.113,
+   "k": null,
+   "end": false,
+   "scene": "dying"
+  },
+  {
+   "w": "dying",
+   "s": 15.113,
+   "e": 15.532,
+   "k": "y",
+   "end": true,
+   "scene": "dying"
+  },
+  {
+   "w": "And",
+   "s": 15.722,
+   "e": 15.852,
+   "k": null,
+   "end": false,
+   "scene": "dying"
+  },
+  {
+   "w": "the",
+   "s": 15.852,
+   "e": 16.022,
+   "k": null,
+   "end": false,
+   "scene": "dying"
+  },
+  {
+   "w": "dark",
+   "s": 16.022,
+   "e": 16.252,
+   "k": "y",
+   "end": false,
+   "scene": "dying"
+  },
+  {
+   "w": "is",
+   "s": 16.252,
+   "e": 16.362,
+   "k": null,
+   "end": false,
+   "scene": "dying"
+  },
+  {
+   "w": "getting",
+   "s": 16.362,
+   "e": 16.762,
+   "k": null,
+   "end": false,
+   "scene": "dying"
+  },
+  {
+   "w": "closer",
+   "s": 16.762,
+   "e": 17.142,
+   "k": "y",
+   "end": true,
+   "scene": "dying"
+  },
+  {
+   "w": "So",
+   "s": 17.543,
+   "e": 17.593,
+   "k": null,
+   "end": false,
+   "scene": "walk"
+  },
+  {
+   "w": "Mia",
+   "s": 17.593,
+   "e": 17.753,
+   "k": "y",
+   "end": false,
+   "scene": "walk"
+  },
+  {
+   "w": "walks",
+   "s": 17.753,
+   "e": 18.023,
+   "k": null,
+   "end": false,
+   "scene": "walk"
+  },
+  {
+   "w": "into",
+   "s": 18.023,
+   "e": 18.233,
+   "k": null,
+   "end": false,
+   "scene": "walk"
+  },
+  {
+   "w": "the",
+   "s": 18.233,
+   "e": 18.393,
+   "k": null,
+   "end": false,
+   "scene": "walk"
+  },
+  {
+   "w": "dark",
+   "s": 18.393,
+   "e": 18.793,
+   "k": "y",
+   "end": false,
+   "scene": "walk"
+  },
+  {
+   "w": "with",
+   "s": 19.067,
+   "e": 19.307,
+   "k": null,
+   "end": false,
+   "scene": "walk"
+  },
+  {
+   "w": "her",
+   "s": 19.307,
+   "e": 19.457,
+   "k": null,
+   "end": false,
+   "scene": "walk"
+  },
+  {
+   "w": "tiny",
+   "s": 19.457,
+   "e": 19.707,
+   "k": "y",
+   "end": false,
+   "scene": "walk"
+  },
+  {
+   "w": "light",
+   "s": 19.651,
+   "e": 19.931,
+   "k": "y",
+   "end": true,
+   "scene": "walk"
+  },
+  {
+   "w": "But",
+   "s": 20.267,
+   "e": 20.387,
+   "k": null,
+   "end": false,
+   "scene": "one"
+  },
+  {
+   "w": "it's",
+   "s": 20.387,
+   "e": 20.607,
+   "k": null,
+   "end": false,
+   "scene": "one"
+  },
+  {
+   "w": "only",
+   "s": 20.607,
+   "e": 20.867,
+   "k": "y",
+   "end": false,
+   "scene": "one"
+  },
+  {
+   "w": "big",
+   "s": 20.867,
+   "e": 20.997,
+   "k": null,
+   "end": false,
+   "scene": "one"
+  },
+  {
+   "w": "enough",
+   "s": 20.997,
+   "e": 21.337,
+   "k": null,
+   "end": false,
+   "scene": "one"
+  },
+  {
+   "w": "for",
+   "s": 21.337,
+   "e": 21.477,
+   "k": null,
+   "end": false,
+   "scene": "one"
+  },
+  {
+   "w": "one",
+   "s": 21.373,
+   "e": 21.653,
+   "k": "y",
+   "end": true,
+   "scene": "one"
+  },
+  {
+   "w": "She",
+   "s": 22.13,
+   "e": 22.25,
+   "k": null,
+   "end": false,
+   "scene": "gives"
+  },
+  {
+   "w": "gives",
+   "s": 22.25,
+   "e": 22.57,
+   "k": "y",
+   "end": false,
+   "scene": "gives"
+  },
+  {
+   "w": "it",
+   "s": 22.57,
+   "e": 22.71,
+   "k": null,
+   "end": false,
+   "scene": "gives"
+  },
+  {
+   "w": "to",
+   "s": 22.71,
+   "e": 22.84,
+   "k": null,
+   "end": false,
+   "scene": "gives"
+  },
+  {
+   "w": "Sam",
+   "s": 22.826,
+   "e": 23.106,
+   "k": "y",
+   "end": false,
+   "scene": "gives"
+  },
+  {
+   "w": "and",
+   "s": 23.606,
+   "e": 23.734,
+   "k": null,
+   "end": false,
+   "scene": "gives"
+  },
+  {
+   "w": "the",
+   "s": 23.734,
+   "e": 23.909,
+   "k": null,
+   "end": false,
+   "scene": "gives"
+  },
+  {
+   "w": "dark",
+   "s": 23.909,
+   "e": 24.14,
+   "k": "y",
+   "end": false,
+   "scene": "gives"
+  },
+  {
+   "w": "takes",
+   "s": 24.14,
+   "e": 24.449,
+   "k": "y",
+   "end": false,
+   "scene": "gives"
+  },
+  {
+   "w": "Mia",
+   "s": 24.449,
+   "e": 24.7,
+   "k": "y",
+   "end": true,
+   "scene": "gives"
+  },
+  {
+   "w": "Now",
+   "s": 25.7,
+   "e": 25.83,
+   "k": null,
+   "end": false,
+   "scene": "now"
+  },
+  {
+   "w": "every",
+   "s": 25.83,
+   "e": 26.11,
+   "k": null,
+   "end": false,
+   "scene": "now"
+  },
+  {
+   "w": "night",
+   "s": 26.11,
+   "e": 26.53,
+   "k": null,
+   "end": true,
+   "scene": "now"
+  },
+  {
+   "w": "Sam",
+   "s": 26.53,
+   "e": 26.67,
+   "k": "y",
+   "end": false,
+   "scene": "now"
+  },
+  {
+   "w": "leaves",
+   "s": 26.67,
+   "e": 27.01,
+   "k": "y",
+   "end": false,
+   "scene": "now"
+  },
+  {
+   "w": "it",
+   "s": 27.01,
+   "e": 27.12,
+   "k": null,
+   "end": false,
+   "scene": "now"
+  },
+  {
+   "w": "on",
+   "s": 27.12,
+   "e": 27.23,
+   "k": null,
+   "end": false,
+   "scene": "now"
+  },
+  {
+   "w": "for",
+   "s": 27.23,
+   "e": 27.39,
+   "k": null,
+   "end": false,
+   "scene": "now"
+  },
+  {
+   "w": "her",
+   "s": 27.39,
+   "e": 27.716,
+   "k": null,
+   "end": true,
+   "scene": "now"
+  },
+  {
+   "w": "And",
+   "s": 28.067,
+   "e": 28.237,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "someone",
+   "s": 28.237,
+   "e": 28.737,
+   "k": "y",
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "in",
+   "s": 28.737,
+   "e": 28.877,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "the",
+   "s": 28.877,
+   "e": 29.077,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "dark",
+   "s": 28.97,
+   "e": 29.25,
+   "k": "y",
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "turns",
+   "s": 29.69,
+   "e": 29.96,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "it",
+   "s": 29.96,
+   "e": 30.08,
+   "k": null,
+   "end": false,
+   "scene": "end"
+  },
+  {
+   "w": "off",
+   "s": 30.08,
+   "e": 30.404,
+   "k": "y",
+   "end": true,
+   "scene": "end"
+  }
+ ]
+}
